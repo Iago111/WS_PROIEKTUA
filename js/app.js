@@ -407,21 +407,21 @@ function ezarpenakHasieratu() {
   const etengailua = document.getElementById('modu-iluna');
   if (etengailua) {
     etengailua.checked = localStorage.getItem('gaia') === 'iluna';
-    etengailua.addEventListener('change', () => {
+    etengailua.onchange = () => {
       gaiaAplikatu(etengailua.checked);
       localStorage.setItem('gaia', etengailua.checked ? 'iluna' : 'argia');
-    });
+    };
   }
 
   const gordetakoKolorea = localStorage.getItem("album_kolorea") || "berdea";
   koloreaAplikatu(gordetakoKolorea);
 
   document.querySelectorAll(".kolore-botoia").forEach(btn => {
-    btn.addEventListener("click", () => {
+    btn.onclick = () => {
       const k = btn.dataset.kolorea;
       localStorage.setItem("album_kolorea", k);
       koloreaAplikatu(k);
-    });
+    };
   });
 
   const eguneratuEzarpenDatuak = () => {
@@ -442,39 +442,40 @@ function ezarpenakHasieratu() {
   const jsonMezua = document.getElementById("ezarpen-json-mezua");
 
   if (espBtn) {
-    espBtn.addEventListener("click", () => esportatuBildumaJSON(jsonMezua));
+    espBtn.onclick = () => esportatuBildumaJSON(jsonMezua);
   }
   if (inpBtn && fitxInput) {
-    inpBtn.addEventListener("click", () => fitxInput.click());
-    fitxInput.addEventListener("change", (e) => {
+    inpBtn.onclick = () => fitxInput.click();
+    fitxInput.onchange = (e) => {
       inportatuBildumaJSON(e, () => {
         eguneratuEzarpenDatuak();
         if (jsonMezua) jsonMezua.textContent = "✅ Bilduma ondo inportatu da!";
       }, jsonMezua);
-    });
+    };
   }
 
   const garbituHistBtn = document.getElementById("ezarpen-garbitu-historia");
   if (garbituHistBtn) {
-    garbituHistBtn.addEventListener("click", () => {
+    garbituHistBtn.onclick = () => {
       localStorage.removeItem("historiala_jokalariak");
       localStorage.removeItem("historiala_taldeak");
       eguneratuEzarpenDatuak();
       if (jsonMezua) jsonMezua.textContent = "🧹 Bilaketa historia garbitu da.";
-    });
+    };
   }
 
   const ezabatuDenaBtn = document.getElementById("ezarpen-ezabatu-dena");
   if (ezabatuDenaBtn) {
-    ezabatuDenaBtn.addEventListener("click", () => {
+    ezabatuDenaBtn.onclick = () => {
       if (!confirm("Ziur zaude bilduma eta ezarpen guztiak ezabatu nahi dituzula?")) return;
       bildumaStorage.hustu();
       localStorage.removeItem(HAMAIKAKOA_GAKOA);
       eguneratuEzarpenDatuak();
       if (jsonMezua) jsonMezua.textContent = "🗑️ Datu guztiak ezabatu dira.";
-    });
+    };
   }
 }
+
 
 function esportatuBildumaJSON(mezuaEl) {
   const datuak = JSON.stringify(bildumaStorage.denakLortu(), null, 2);
