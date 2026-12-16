@@ -62,8 +62,7 @@ async function scrape() {
         }
 
         katalogoa.push({
-            cardId: `${p.id}-2024`,
-            id: String(p.id),
+            ApiId: String(p.id),
             izena: p.firstname || p.name,
             abizena: p.lastname || '',
             denboraldia: 2024,

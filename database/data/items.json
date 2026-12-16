@@ -1,7 +1,6 @@
 [
   {
-    "cardId": "278-2024",
-    "id": "278",
+    "apiId": "278",
     "izena": "Kylian",
     "abizena": "Mbappé Lottin",
     "denboraldia": 2024,
@@ -30,8 +29,7 @@
     "faltak": 35
   },
   {
-    "cardId": "372-2024",
-    "id": "372",
+    "apiId": "372",
     "izena": "Éder Gabriel",
     "abizena": "Militão",
     "denboraldia": 2024,
@@ -60,8 +58,7 @@
     "faltak": 21
   },
   {
-    "cardId": "505-2024",
-    "id": "505",
+    "apiId": "505",
     "izena": "David",
     "abizena": "Olatukunbo Alaba",
     "denboraldia": 2024,
@@ -90,8 +87,7 @@
     "faltak": 5
   },
   {
-    "cardId": "653-2024",
-    "id": "653",
+    "apiId": "653",
     "izena": "Ferland Sinna",
     "abizena": "Mendy",
     "denboraldia": 2024,
@@ -120,8 +116,7 @@
     "faltak": 15
   },
   {
-    "cardId": "730-2024",
-    "id": "730",
+    "apiId": "730",
     "izena": "Thibaut Nicolas Marc",
     "abizena": "Courtois",
     "denboraldia": 2024,
@@ -150,8 +145,7 @@
     "faltak": 0
   },
   {
-    "cardId": "733-2024",
-    "id": "733",
+    "apiId": "733",
     "izena": "Daniel",
     "abizena": "Carvajal Ramos",
     "denboraldia": 2024,
@@ -180,8 +174,7 @@
     "faltak": 5
   },
   {
-    "cardId": "735-2024",
-    "id": "735",
+    "apiId": "735",
     "izena": "José Ignacio",
     "abizena": "Fernández Iglesias",
     "denboraldia": 2024,
@@ -210,8 +203,7 @@
     "faltak": 0
   },
   {
-    "cardId": "736-2024",
-    "id": "736",
+    "apiId": "736",
     "izena": "Francisco José",
     "abizena": "García Torres",
     "denboraldia": 2024,
@@ -240,8 +232,7 @@
     "faltak": 16
   },
   {
-    "cardId": "741-2024",
-    "id": "741",
+    "apiId": "741",
     "izena": "Jesús",
     "abizena": "Vallejo Lázaro",
     "denboraldia": 2024,
@@ -270,8 +261,7 @@
     "faltak": 0
   },
   {
-    "cardId": "744-2024",
-    "id": "744",
+    "apiId": "744",
     "izena": "Brahim",
     "abizena": "Abdelkader Díaz",
     "denboraldia": 2024,
@@ -300,8 +290,7 @@
     "faltak": 23
   },
   {
-    "cardId": "748-2024",
-    "id": "748",
+    "apiId": "748",
     "izena": "Daniel",
     "abizena": "Ceballos Fernández",
     "denboraldia": 2024,
@@ -330,8 +319,7 @@
     "faltak": 21
   },
   {
-    "cardId": "752-2024",
-    "id": "752",
+    "apiId": "752",
     "izena": "Toni",
     "abizena": "Kroos",
     "denboraldia": 2024,
@@ -360,8 +348,7 @@
     "faltak": 0
   },
   {
-    "cardId": "754-2024",
-    "id": "754",
+    "apiId": "754",
     "izena": "Luka",
     "abizena": "Modrić",
     "denboraldia": 2024,
@@ -390,8 +377,7 @@
     "faltak": 32
   },
   {
-    "cardId": "756-2024",
-    "id": "756",
+    "apiId": "756",
     "izena": "Federico Santiago",
     "abizena": "Valverde Dipetta",
     "denboraldia": 2024,
@@ -420,8 +406,7 @@
     "faltak": 25
   },
   {
-    "cardId": "757-2024",
-    "id": "757",
+    "apiId": "757",
     "izena": "Lucas",
     "abizena": "Vázquez Iglesias",
     "denboraldia": 2024,
@@ -450,8 +435,7 @@
     "faltak": 45
   },
   {
-    "cardId": "762-2024",
-    "id": "762",
+    "apiId": "762",
     "izena": "Vinícius José",
     "abizena": "Paixão de Oliveira Júnior",
     "denboraldia": 2024,
@@ -480,8 +464,7 @@
     "faltak": 56
   },
   {
-    "cardId": "1271-2024",
-    "id": "1271",
+    "apiId": "1271",
     "izena": "Aurélien Djani",
     "abizena": "Tchouaméni",
     "denboraldia": 2024,
@@ -510,8 +493,7 @@
     "faltak": 35
   },
   {
-    "cardId": "2207-2024",
-    "id": "2207",
+    "apiId": "2207",
     "izena": "Eduardo",
     "abizena": "Celmi Camavinga",
     "denboraldia": 2024,
@@ -540,8 +522,7 @@
     "faltak": 46
   },
   {
-    "cardId": "2273-2024",
-    "id": "2273",
+    "apiId": "2273",
     "izena": "Kepa",
     "abizena": "Arrizabalaga Revuelta",
     "denboraldia": 2024,
@@ -570,8 +551,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2285-2024",
-    "id": "2285",
+    "apiId": "2285",
     "izena": "Antonio",
     "abizena": "Rüdiger",
     "denboraldia": 2024,
@@ -600,8 +580,7 @@
     "faltak": 35
   },
   {
-    "cardId": "10009-2024",
-    "id": "10009",
+    "apiId": "10009",
     "izena": "Rodrygo",
     "abizena": "Silva de Goes",
     "denboraldia": 2024,
@@ -630,8 +609,7 @@
     "faltak": 20
   },
   {
-    "cardId": "10166-2024",
-    "id": "10166",
+    "apiId": "10166",
     "izena": "Reinier Jesus",
     "abizena": "Carvalho",
     "denboraldia": 2024,
@@ -660,8 +638,7 @@
     "faltak": 0
   },
   {
-    "cardId": "18907-2024",
-    "id": "18907",
+    "apiId": "18907",
     "izena": "José Luis",
     "abizena": "Sanmartín Mato",
     "denboraldia": 2024,
@@ -690,8 +667,7 @@
     "faltak": 0
   },
   {
-    "cardId": "46734-2024",
-    "id": "46734",
+    "apiId": "46734",
     "izena": "Pablo",
     "abizena": "Ramón Parra",
     "denboraldia": 2024,
@@ -720,8 +696,7 @@
     "faltak": 0
   },
   {
-    "cardId": "47400-2024",
-    "id": "47400",
+    "apiId": "47400",
     "izena": "Andriy",
     "abizena": "Lunin",
     "denboraldia": 2024,
@@ -750,8 +725,7 @@
     "faltak": 0
   },
   {
-    "cardId": "129718-2024",
-    "id": "129718",
+    "apiId": "129718",
     "izena": "Jude Victor William",
     "abizena": "Bellingham",
     "denboraldia": 2024,
@@ -780,8 +754,7 @@
     "faltak": 64
   },
   {
-    "cardId": "162028-2024",
-    "id": "162028",
+    "apiId": "162028",
     "izena": "Juan Miguel",
     "abizena": "Latasa Fernández Layos",
     "denboraldia": 2024,
@@ -810,8 +783,7 @@
     "faltak": 40
   },
   {
-    "cardId": "162529-2024",
-    "id": "162529",
+    "apiId": "162529",
     "izena": "Luis Federico",
     "abizena": "López Andúgar",
     "denboraldia": 2024,
@@ -840,8 +812,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162547-2024",
-    "id": "162547",
+    "apiId": "162547",
     "izena": "Theo",
     "abizena": "Zidane Fernández",
     "denboraldia": 2024,
@@ -870,8 +841,7 @@
     "faltak": 0
   },
   {
-    "cardId": "189997-2024",
-    "id": "189997",
+    "apiId": "189997",
     "izena": "Mario",
     "abizena": "de Luis Jiménez",
     "denboraldia": 2024,
@@ -900,8 +870,7 @@
     "faltak": 0
   },
   {
-    "cardId": "206260-2024",
-    "id": "206260",
+    "apiId": "206260",
     "izena": "Lucas",
     "abizena": "Cañizares Conchello",
     "denboraldia": 2024,
@@ -930,8 +899,7 @@
     "faltak": 0
   },
   {
-    "cardId": "237066-2024",
-    "id": "237066",
+    "apiId": "237066",
     "izena": "Rafael",
     "abizena": "Marín Zamora",
     "denboraldia": 2024,
@@ -960,8 +928,7 @@
     "faltak": 0
   },
   {
-    "cardId": "237174-2024",
-    "id": "237174",
+    "apiId": "237174",
     "izena": "Álvaro",
     "abizena": "Carrillo Alacid",
     "denboraldia": 2024,
@@ -990,8 +957,7 @@
     "faltak": 0
   },
   {
-    "cardId": "265722-2024",
-    "id": "265722",
+    "apiId": "265722",
     "izena": "Rafael",
     "abizena": "Obrador Burguera",
     "denboraldia": 2024,
@@ -1020,8 +986,7 @@
     "faltak": 0
   },
   {
-    "cardId": "270516-2024",
-    "id": "270516",
+    "apiId": "270516",
     "izena": "Peter Federico",
     "abizena": "González Carmona",
     "denboraldia": 2024,
@@ -1050,8 +1015,7 @@
     "faltak": 0
   },
   {
-    "cardId": "279792-2024",
-    "id": "279792",
+    "apiId": "279792",
     "izena": "Vinícius Augusto",
     "abizena": "Tobias da Silva",
     "denboraldia": 2024,
@@ -1080,8 +1044,7 @@
     "faltak": 0
   },
   {
-    "cardId": "291964-2024",
-    "id": "291964",
+    "apiId": "291964",
     "izena": "Arda",
     "abizena": "Güler",
     "denboraldia": 2024,
@@ -1110,8 +1073,7 @@
     "faltak": 17
   },
   {
-    "cardId": "330436-2024",
-    "id": "330436",
+    "apiId": "330436",
     "izena": "David",
     "abizena": "Jiménez Corredor",
     "denboraldia": 2024,
@@ -1140,8 +1102,7 @@
     "faltak": 0
   },
   {
-    "cardId": "330438-2024",
-    "id": "330438",
+    "apiId": "330438",
     "izena": "Edgar Climent",
     "abizena": "Pujol Portorreal",
     "denboraldia": 2024,
@@ -1170,8 +1131,7 @@
     "faltak": 0
   },
   {
-    "cardId": "334575-2024",
-    "id": "334575",
+    "apiId": "334575",
     "izena": "Diego",
     "abizena": "Piñeiro del Álamo",
     "denboraldia": 2024,
@@ -1200,8 +1160,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336711-2024",
-    "id": "336711",
+    "apiId": "336711",
     "izena": "Gonzalo",
     "abizena": "García Torres",
     "denboraldia": 2024,
@@ -1230,8 +1189,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336988-2024",
-    "id": "336988",
+    "apiId": "336988",
     "izena": "Lorenzo",
     "abizena": "Aguado Herrera",
     "denboraldia": 2024,
@@ -1260,8 +1218,7 @@
     "faltak": 0
   },
   {
-    "cardId": "338751-2024",
-    "id": "338751",
+    "apiId": "338751",
     "izena": "Víctor",
     "abizena": "Muñoz Villanueva",
     "denboraldia": 2024,
@@ -1290,8 +1247,7 @@
     "faltak": 2
   },
   {
-    "cardId": "341640-2024",
-    "id": "341640",
+    "apiId": "341640",
     "izena": "Raúl",
     "abizena": "Asencio del Rosario",
     "denboraldia": 2024,
@@ -1320,8 +1276,7 @@
     "faltak": 20
   },
   {
-    "cardId": "343202-2024",
-    "id": "343202",
+    "apiId": "343202",
     "izena": "Álvaro Daniel",
     "abizena": "Rodríguez Muñoz",
     "denboraldia": 2024,
@@ -1350,8 +1305,7 @@
     "faltak": 30
   },
   {
-    "cardId": "343205-2024",
-    "id": "343205",
+    "apiId": "343205",
     "izena": "Mario",
     "abizena": "Martín Rielves",
     "denboraldia": 2024,
@@ -1380,8 +1334,7 @@
     "faltak": 50
   },
   {
-    "cardId": "350037-2024",
-    "id": "350037",
+    "apiId": "350037",
     "izena": "Nicolás",
     "abizena": "Paz Martínez",
     "denboraldia": 2024,
@@ -1410,8 +1363,7 @@
     "faltak": 0
   },
   {
-    "cardId": "361384-2024",
-    "id": "361384",
+    "apiId": "361384",
     "izena": "Youssef",
     "abizena": "Enríquez Lekhedim",
     "denboraldia": 2024,
@@ -1440,8 +1392,7 @@
     "faltak": 0
   },
   {
-    "cardId": "367706-2024",
-    "id": "367706",
+    "apiId": "367706",
     "izena": "Jeremy André",
     "abizena": "de León Rodríguez",
     "denboraldia": 2024,
@@ -1470,8 +1421,7 @@
     "faltak": 0
   },
   {
-    "cardId": "371913-2024",
-    "id": "371913",
+    "apiId": "371913",
     "izena": "Pol",
     "abizena": "Fortuny Aubareda",
     "denboraldia": 2024,
@@ -1500,8 +1450,7 @@
     "faltak": 0
   },
   {
-    "cardId": "377122-2024",
-    "id": "377122",
+    "apiId": "377122",
     "izena": "Endrick Felipe",
     "abizena": "Moreira de Sousa",
     "denboraldia": 2024,
@@ -1530,8 +1479,7 @@
     "faltak": 16
   },
   {
-    "cardId": "386305-2024",
-    "id": "386305",
+    "apiId": "386305",
     "izena": "Jacobo Ramón",
     "abizena": "Naveros",
     "denboraldia": 2024,
@@ -1560,8 +1508,7 @@
     "faltak": 5
   },
   {
-    "cardId": "386306-2024",
-    "id": "386306",
+    "apiId": "386306",
     "izena": "César",
     "abizena": "Palacios Pérez",
     "denboraldia": 2024,
@@ -1590,8 +1537,7 @@
     "faltak": 0
   },
   {
-    "cardId": "386872-2024",
-    "id": "386872",
+    "apiId": "386872",
     "izena": "Sergio",
     "abizena": "Mestre Sánchez",
     "denboraldia": 2024,
@@ -1620,8 +1566,7 @@
     "faltak": 0
   },
   {
-    "cardId": "388871-2024",
-    "id": "388871",
+    "apiId": "388871",
     "izena": "José María",
     "abizena": "Andrés Baixauli",
     "denboraldia": 2024,
@@ -1650,8 +1595,7 @@
     "faltak": 1
   },
   {
-    "cardId": "396475-2024",
-    "id": "396475",
+    "apiId": "396475",
     "izena": "Francisco Javier",
     "abizena": "González Pérez",
     "denboraldia": 2024,
@@ -1680,8 +1624,7 @@
     "faltak": 0
   },
   {
-    "cardId": "411751-2024",
-    "id": "411751",
+    "apiId": "411751",
     "izena": "Hugo",
     "abizena": "de Llanos García",
     "denboraldia": 2024,
@@ -1710,8 +1653,7 @@
     "faltak": 0
   },
   {
-    "cardId": "441497-2024",
-    "id": "441497",
+    "apiId": "441497",
     "izena": "Daniel",
     "abizena": "Yáñez Barla",
     "denboraldia": 2024,
@@ -1740,8 +1682,7 @@
     "faltak": 0
   },
   {
-    "cardId": "443596-2024",
-    "id": "443596",
+    "apiId": "443596",
     "izena": "Joan",
     "abizena": "Martínez Lozano",
     "denboraldia": 2024,
@@ -1770,8 +1711,7 @@
     "faltak": 0
   },
   {
-    "cardId": "451355-2024",
-    "id": "451355",
+    "apiId": "451355",
     "izena": "Diego",
     "abizena": "Aguado Facio",
     "denboraldia": 2024,
@@ -1800,8 +1740,7 @@
     "faltak": 3
   },
   {
-    "cardId": "126-2024",
-    "id": "126",
+    "apiId": "126",
     "izena": "Ignacio",
     "abizena": "Peña Sotorres",
     "denboraldia": 2024,
@@ -1830,8 +1769,7 @@
     "faltak": 0
   },
   {
-    "cardId": "127-2024",
-    "id": "127",
+    "apiId": "127",
     "izena": "Marc-André",
     "abizena": "ter Stegen",
     "denboraldia": 2024,
@@ -1860,8 +1798,7 @@
     "faltak": 0
   },
   {
-    "cardId": "133-2024",
-    "id": "133",
+    "apiId": "133",
     "izena": "Clément Nicolas Laurent",
     "abizena": "Lenglet",
     "denboraldia": 2024,
@@ -1890,8 +1827,7 @@
     "faltak": 29
   },
   {
-    "cardId": "137-2024",
-    "id": "137",
+    "apiId": "137",
     "izena": "Sergi",
     "abizena": "Roberto Carnicer",
     "denboraldia": 2024,
@@ -1920,8 +1856,7 @@
     "faltak": 0
   },
   {
-    "cardId": "521-2024",
-    "id": "521",
+    "apiId": "521",
     "izena": "Robert",
     "abizena": "Lewandowski",
     "denboraldia": 2024,
@@ -1950,8 +1885,7 @@
     "faltak": 45
   },
   {
-    "cardId": "538-2024",
-    "id": "538",
+    "apiId": "538",
     "izena": "Frenkie",
     "abizena": "de Jong",
     "denboraldia": 2024,
@@ -1980,8 +1914,7 @@
     "faltak": 31
   },
   {
-    "cardId": "583-2024",
-    "id": "583",
+    "apiId": "583",
     "izena": "João",
     "abizena": "Félix Sequeira",
     "denboraldia": 2024,
@@ -2010,8 +1943,7 @@
     "faltak": 0
   },
   {
-    "cardId": "619-2024",
-    "id": "619",
+    "apiId": "619",
     "izena": "Eric",
     "abizena": "García Martret",
     "denboraldia": 2024,
@@ -2040,8 +1972,7 @@
     "faltak": 27
   },
   {
-    "cardId": "633-2024",
-    "id": "633",
+    "apiId": "633",
     "izena": "İlkay",
     "abizena": "Gündoğan",
     "denboraldia": 2024,
@@ -2070,8 +2001,7 @@
     "faltak": 0
   },
   {
-    "cardId": "851-2024",
-    "id": "851",
+    "apiId": "851",
     "izena": "Wojciech Tomasz",
     "abizena": "Szczęsny",
     "denboraldia": 2024,
@@ -2100,8 +2030,7 @@
     "faltak": 4
   },
   {
-    "cardId": "855-2024",
-    "id": "855",
+    "apiId": "855",
     "izena": "João Pedro",
     "abizena": "Cavaco Cancelo",
     "denboraldia": 2024,
@@ -2130,8 +2059,7 @@
     "faltak": 0
   },
   {
-    "cardId": "931-2024",
-    "id": "931",
+    "apiId": "931",
     "izena": "Ferran",
     "abizena": "Torres García",
     "denboraldia": 2024,
@@ -2160,8 +2088,7 @@
     "faltak": 8
   },
   {
-    "cardId": "1257-2024",
-    "id": "1257",
+    "apiId": "1257",
     "izena": "Jules Olivier",
     "abizena": "Koundé",
     "denboraldia": 2024,
@@ -2190,8 +2117,7 @@
     "faltak": 34
   },
   {
-    "cardId": "1323-2024",
-    "id": "1323",
+    "apiId": "1323",
     "izena": "Daniel",
     "abizena": "Olmo Carvajal",
     "denboraldia": 2024,
@@ -2220,8 +2146,7 @@
     "faltak": 27
   },
   {
-    "cardId": "1496-2024",
-    "id": "1496",
+    "apiId": "1496",
     "izena": "Raphael",
     "abizena": "Dias Belloli",
     "denboraldia": 2024,
@@ -2250,8 +2175,7 @@
     "faltak": 22
   },
   {
-    "cardId": "2278-2024",
-    "id": "2278",
+    "apiId": "2278",
     "izena": "Marcos",
     "abizena": "Alonso Mendoza",
     "denboraldia": 2024,
@@ -2280,8 +2204,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2282-2024",
-    "id": "2282",
+    "apiId": "2282",
     "izena": "Andreas",
     "abizena": "Bødtker Christensen",
     "denboraldia": 2024,
@@ -2310,8 +2233,7 @@
     "faltak": 5
   },
   {
-    "cardId": "2670-2024",
-    "id": "2670",
+    "apiId": "2670",
     "izena": "Íñigo",
     "abizena": "Martínez Berridi",
     "denboraldia": 2024,
@@ -2340,8 +2262,7 @@
     "faltak": 27
   },
   {
-    "cardId": "18949-2024",
-    "id": "18949",
+    "apiId": "18949",
     "izena": "Oriol",
     "abizena": "Romeu Vidal",
     "denboraldia": 2024,
@@ -2370,8 +2291,7 @@
     "faltak": 28
   },
   {
-    "cardId": "51051-2024",
-    "id": "51051",
+    "apiId": "51051",
     "izena": "Julián Vicente",
     "abizena": "Araujo Zúñiga",
     "denboraldia": 2024,
@@ -2400,8 +2320,7 @@
     "faltak": 0
   },
   {
-    "cardId": "101814-2024",
-    "id": "101814",
+    "apiId": "101814",
     "izena": "Ronald Federico",
     "abizena": "Araújo da Silva",
     "denboraldia": 2024,
@@ -2430,8 +2349,7 @@
     "faltak": 15
   },
   {
-    "cardId": "133609-2024",
-    "id": "133609",
+    "apiId": "133609",
     "izena": "Pedro",
     "abizena": "González López",
     "denboraldia": 2024,
@@ -2460,8 +2378,7 @@
     "faltak": 12
   },
   {
-    "cardId": "135775-2024",
-    "id": "135775",
+    "apiId": "135775",
     "izena": "Anssumane",
     "abizena": "Fati Vieira",
     "denboraldia": 2024,
@@ -2490,8 +2407,7 @@
     "faltak": 3
   },
   {
-    "cardId": "161928-2024",
-    "id": "161928",
+    "apiId": "161928",
     "izena": "Alejandro",
     "abizena": "Balde Martínez",
     "denboraldia": 2024,
@@ -2520,8 +2436,7 @@
     "faltak": 19
   },
   {
-    "cardId": "181701-2024",
-    "id": "181701",
+    "apiId": "181701",
     "izena": "Gerard",
     "abizena": "Martín Langreo",
     "denboraldia": 2024,
@@ -2550,8 +2465,7 @@
     "faltak": 22
   },
   {
-    "cardId": "182718-2024",
-    "id": "182718",
+    "apiId": "182718",
     "izena": "Joan",
     "abizena": "García Pons",
     "denboraldia": 2024,
@@ -2580,8 +2494,7 @@
     "faltak": 0
   },
   {
-    "cardId": "237249-2024",
-    "id": "237249",
+    "apiId": "237249",
     "izena": "Mikayil Ngor",
     "abizena": "Faye",
     "denboraldia": 2024,
@@ -2610,8 +2523,7 @@
     "faltak": 0
   },
   {
-    "cardId": "263530-2024",
-    "id": "263530",
+    "apiId": "263530",
     "izena": "Pau",
     "abizena": "Victor Delgado",
     "denboraldia": 2024,
@@ -2640,8 +2552,7 @@
     "faltak": 10
   },
   {
-    "cardId": "285909-2024",
-    "id": "285909",
+    "apiId": "285909",
     "izena": "Pablo",
     "abizena": "Torre Carral",
     "denboraldia": 2024,
@@ -2670,8 +2581,7 @@
     "faltak": 7
   },
   {
-    "cardId": "294797-2024",
-    "id": "294797",
+    "apiId": "294797",
     "izena": "Ángel",
     "abizena": "Alarcón Galiot",
     "denboraldia": 2024,
@@ -2700,8 +2610,7 @@
     "faltak": 0
   },
   {
-    "cardId": "296667-2024",
-    "id": "296667",
+    "apiId": "296667",
     "izena": "Pablo Martín",
     "abizena": "Páez Gavira",
     "denboraldia": 2024,
@@ -2730,8 +2639,7 @@
     "faltak": 45
   },
   {
-    "cardId": "329728-2024",
-    "id": "329728",
+    "apiId": "329728",
     "izena": "Marc",
     "abizena": "Casadó Torras",
     "denboraldia": 2024,
@@ -2760,8 +2668,7 @@
     "faltak": 47
   },
   {
-    "cardId": "336557-2024",
-    "id": "336557",
+    "apiId": "336557",
     "izena": "Aleix",
     "abizena": "Garrido Cañizares",
     "denboraldia": 2024,
@@ -2790,8 +2697,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336560-2024",
-    "id": "336560",
+    "apiId": "336560",
     "izena": "Álex",
     "abizena": "Valle Gómez",
     "denboraldia": 2024,
@@ -2820,8 +2726,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336653-2024",
-    "id": "336653",
+    "apiId": "336653",
     "izena": "Ander",
     "abizena": "Astralaga Aranguren",
     "denboraldia": 2024,
@@ -2850,8 +2755,7 @@
     "faltak": 0
   },
   {
-    "cardId": "340279-2024",
-    "id": "340279",
+    "apiId": "340279",
     "izena": "Vitor Hugo",
     "abizena": "Roque Ferreira",
     "denboraldia": 2024,
@@ -2880,8 +2784,7 @@
     "faltak": 30
   },
   {
-    "cardId": "340626-2024",
-    "id": "340626",
+    "apiId": "340626",
     "izena": "Fermín",
     "abizena": "López Martín",
     "denboraldia": 2024,
@@ -2910,8 +2813,7 @@
     "faltak": 39
   },
   {
-    "cardId": "348539-2024",
-    "id": "348539",
+    "apiId": "348539",
     "izena": "Unai",
     "abizena": "Hernández Lorenzo",
     "denboraldia": 2024,
@@ -2940,8 +2842,7 @@
     "faltak": 0
   },
   {
-    "cardId": "371912-2024",
-    "id": "371912",
+    "apiId": "371912",
     "izena": "Daniel",
     "abizena": "Rodríguez Crespo",
     "denboraldia": 2024,
@@ -2970,8 +2871,7 @@
     "faltak": 0
   },
   {
-    "cardId": "383647-2024",
-    "id": "383647",
+    "apiId": "383647",
     "izena": "Diego",
     "abizena": "Kochen",
     "denboraldia": 2024,
@@ -3000,8 +2900,7 @@
     "faltak": 0
   },
   {
-    "cardId": "386828-2024",
-    "id": "386828",
+    "apiId": "386828",
     "izena": "Lamine",
     "abizena": "Yamal Nasraoui Ebana",
     "denboraldia": 2024,
@@ -3030,8 +2929,7 @@
     "faltak": 45
   },
   {
-    "cardId": "386859-2024",
-    "id": "386859",
+    "apiId": "386859",
     "izena": "Héctor",
     "abizena": "Fort García",
     "denboraldia": 2024,
@@ -3060,8 +2958,7 @@
     "faltak": 12
   },
   {
-    "cardId": "391311-2024",
-    "id": "391311",
+    "apiId": "391311",
     "izena": "Áron",
     "abizena": "Yaakobishvili",
     "denboraldia": 2024,
@@ -3090,8 +2987,7 @@
     "faltak": 0
   },
   {
-    "cardId": "392270-2024",
-    "id": "392270",
+    "apiId": "392270",
     "izena": "Marc",
     "abizena": "Guiu Paz",
     "denboraldia": 2024,
@@ -3120,8 +3016,7 @@
     "faltak": 0
   },
   {
-    "cardId": "396623-2024",
-    "id": "396623",
+    "apiId": "396623",
     "izena": "Pau",
     "abizena": "Cubarsí Paredes",
     "denboraldia": 2024,
@@ -3150,8 +3045,7 @@
     "faltak": 39
   },
   {
-    "cardId": "396624-2024",
-    "id": "396624",
+    "apiId": "396624",
     "izena": "Sergi",
     "abizena": "Domínguez Viloria",
     "denboraldia": 2024,
@@ -3180,8 +3074,7 @@
     "faltak": 4
   },
   {
-    "cardId": "396630-2024",
-    "id": "396630",
+    "apiId": "396630",
     "izena": "Pau",
     "abizena": "Prim Coma",
     "denboraldia": 2024,
@@ -3210,8 +3103,7 @@
     "faltak": 0
   },
   {
-    "cardId": "412699-2024",
-    "id": "412699",
+    "apiId": "412699",
     "izena": "Alexis",
     "abizena": "Olmedo Vila",
     "denboraldia": 2024,
@@ -3240,8 +3132,7 @@
     "faltak": 0
   },
   {
-    "cardId": "412704-2024",
-    "id": "412704",
+    "apiId": "412704",
     "izena": "Noah",
     "abizena": "Darvich",
     "denboraldia": 2024,
@@ -3270,8 +3161,7 @@
     "faltak": 0
   },
   {
-    "cardId": "433395-2024",
-    "id": "433395",
+    "apiId": "433395",
     "izena": "Álvaro",
     "abizena": "Cortés Moyano",
     "denboraldia": 2024,
@@ -3300,8 +3190,7 @@
     "faltak": 0
   },
   {
-    "cardId": "433396-2024",
-    "id": "433396",
+    "apiId": "433396",
     "izena": "Marc",
     "abizena": "Bernal Casas",
     "denboraldia": 2024,
@@ -3330,8 +3219,7 @@
     "faltak": 4
   },
   {
-    "cardId": "441232-2024",
-    "id": "441232",
+    "apiId": "441232",
     "izena": "Guillermo",
     "abizena": "Fernández Casino",
     "denboraldia": 2024,
@@ -3360,8 +3248,7 @@
     "faltak": 0
   },
   {
-    "cardId": "441244-2024",
-    "id": "441244",
+    "apiId": "441244",
     "izena": "Andrés",
     "abizena": "Cuenca Cejudo",
     "denboraldia": 2024,
@@ -3390,8 +3277,7 @@
     "faltak": 0
   },
   {
-    "cardId": "445973-2024",
-    "id": "445973",
+    "apiId": "445973",
     "izena": "Antonio",
     "abizena": "Fernández Casino",
     "denboraldia": 2024,
@@ -3420,8 +3306,7 @@
     "faltak": 0
   },
   {
-    "cardId": "446061-2024",
-    "id": "446061",
+    "apiId": "446061",
     "izena": "Landry Céphas",
     "abizena": "Farré Miró",
     "denboraldia": 2024,
@@ -3450,8 +3335,7 @@
     "faltak": 0
   },
   {
-    "cardId": "449128-2024",
-    "id": "449128",
+    "apiId": "449128",
     "izena": "Quim",
     "abizena": "Junyent Casanova",
     "denboraldia": 2024,
@@ -3480,8 +3364,7 @@
     "faltak": 0
   },
   {
-    "cardId": "20-2024",
-    "id": "20",
+    "apiId": "20",
     "izena": "Axel Laurent Angel",
     "abizena": "Lambert Witsel",
     "denboraldia": 2024,
@@ -3510,8 +3393,7 @@
     "faltak": 7
   },
   {
-    "cardId": "29-2024",
-    "id": "29",
+    "apiId": "29",
     "izena": "Jan",
     "abizena": "Oblak",
     "denboraldia": 2024,
@@ -3540,8 +3422,7 @@
     "faltak": 0
   },
   {
-    "cardId": "31-2024",
-    "id": "31",
+    "apiId": "31",
     "izena": "José María",
     "abizena": "Giménez de Vargas",
     "denboraldia": 2024,
@@ -3570,8 +3451,7 @@
     "faltak": 17
   },
   {
-    "cardId": "39-2024",
-    "id": "39",
+    "apiId": "39",
     "izena": "Stefan",
     "abizena": "Savić",
     "denboraldia": 2024,
@@ -3600,8 +3480,7 @@
     "faltak": 0
   },
   {
-    "cardId": "45-2024",
-    "id": "45",
+    "apiId": "45",
     "izena": "Thomas Benoît",
     "abizena": "Lemar",
     "denboraldia": 2024,
@@ -3630,8 +3509,7 @@
     "faltak": 2
   },
   {
-    "cardId": "48-2024",
-    "id": "48",
+    "apiId": "48",
     "izena": "Saúl",
     "abizena": "Ñíguez Esclapez",
     "denboraldia": 2024,
@@ -3660,8 +3538,7 @@
     "faltak": 44
   },
   {
-    "cardId": "50-2024",
-    "id": "50",
+    "apiId": "50",
     "izena": "Jorge",
     "abizena": "Resurrección Merodio",
     "denboraldia": 2024,
@@ -3690,8 +3567,7 @@
     "faltak": 28
   },
   {
-    "cardId": "53-2024",
-    "id": "53",
+    "apiId": "53",
     "izena": "Ángel Martín",
     "abizena": "Correa Martínez",
     "denboraldia": 2024,
@@ -3720,8 +3596,7 @@
     "faltak": 27
   },
   {
-    "cardId": "55-2024",
-    "id": "55",
+    "apiId": "55",
     "izena": "Borja",
     "abizena": "Garcés Moreno",
     "denboraldia": 2024,
@@ -3750,8 +3625,7 @@
     "faltak": 0
   },
   {
-    "cardId": "56-2024",
-    "id": "56",
+    "apiId": "56",
     "izena": "Antoine",
     "abizena": "Griezmann",
     "denboraldia": 2024,
@@ -3780,8 +3654,7 @@
     "faltak": 15
   },
   {
-    "cardId": "58-2024",
-    "id": "58",
+    "apiId": "58",
     "izena": "Víctor",
     "abizena": "Mollejo Carpintero",
     "denboraldia": 2024,
@@ -3810,8 +3683,7 @@
     "faltak": 0
   },
   {
-    "cardId": "59-2024",
-    "id": "59",
+    "apiId": "59",
     "izena": "Álvaro Borja",
     "abizena": "Morata Martín",
     "denboraldia": 2024,
@@ -3840,8 +3712,7 @@
     "faltak": 6
   },
   {
-    "cardId": "667-2024",
-    "id": "667",
+    "apiId": "667",
     "izena": "Memphis",
     "abizena": "Depay",
     "denboraldia": 2024,
@@ -3870,8 +3741,7 @@
     "faltak": 0
   },
   {
-    "cardId": "753-2024",
-    "id": "753",
+    "apiId": "753",
     "izena": "Marcos",
     "abizena": "Llorente Moreno",
     "denboraldia": 2024,
@@ -3900,8 +3770,7 @@
     "faltak": 32
   },
   {
-    "cardId": "915-2024",
-    "id": "915",
+    "apiId": "915",
     "izena": "Gabriel Armando",
     "abizena": "de Abreu",
     "denboraldia": 2024,
@@ -3930,8 +3799,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2280-2024",
-    "id": "2280",
+    "apiId": "2280",
     "izena": "César",
     "abizena": "Azpilicueta Tanco",
     "denboraldia": 2024,
@@ -3960,8 +3828,7 @@
     "faltak": 14
   },
   {
-    "cardId": "2465-2024",
-    "id": "2465",
+    "apiId": "2465",
     "izena": "Juan Agustín",
     "abizena": "Musso",
     "denboraldia": 2024,
@@ -3990,8 +3857,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2472-2024",
-    "id": "2472",
+    "apiId": "2472",
     "izena": "Rodrigo Javier",
     "abizena": "De Paul",
     "denboraldia": 2024,
@@ -4020,8 +3886,7 @@
     "faltak": 36
   },
   {
-    "cardId": "2669-2024",
-    "id": "2669",
+    "apiId": "2669",
     "izena": "Mario",
     "abizena": "Hermoso Canseco",
     "denboraldia": 2024,
@@ -4050,8 +3915,7 @@
     "faltak": 0
   },
   {
-    "cardId": "6009-2024",
-    "id": "6009",
+    "apiId": "6009",
     "izena": "Julián",
     "abizena": "Álvarez",
     "denboraldia": 2024,
@@ -4080,8 +3944,7 @@
     "faltak": 35
   },
   {
-    "cardId": "6503-2024",
-    "id": "6503",
+    "apiId": "6503",
     "izena": "Nahuel",
     "abizena": "Molina Lucero",
     "denboraldia": 2024,
@@ -4110,8 +3973,7 @@
     "faltak": 14
   },
   {
-    "cardId": "8492-2024",
-    "id": "8492",
+    "apiId": "8492",
     "izena": "Alexander",
     "abizena": "Sørloth",
     "denboraldia": 2024,
@@ -4140,8 +4002,7 @@
     "faltak": 35
   },
   {
-    "cardId": "10322-2024",
-    "id": "10322",
+    "apiId": "10322",
     "izena": "Marcos Paulo",
     "abizena": "Costa do Nascimento",
     "denboraldia": 2024,
@@ -4170,8 +4031,7 @@
     "faltak": 0
   },
   {
-    "cardId": "22225-2024",
-    "id": "22225",
+    "apiId": "22225",
     "izena": "Reinildo Isnard",
     "abizena": "Mandava",
     "denboraldia": 2024,
@@ -4200,8 +4060,7 @@
     "faltak": 25
   },
   {
-    "cardId": "30399-2024",
-    "id": "30399",
+    "apiId": "30399",
     "izena": "Dávid",
     "abizena": "Hancko",
     "denboraldia": 2024,
@@ -4230,8 +4089,7 @@
     "faltak": 5
   },
   {
-    "cardId": "42642-2024",
-    "id": "42642",
+    "apiId": "42642",
     "izena": "Horaţiu Alexandru",
     "abizena": "Moldovan",
     "denboraldia": 2024,
@@ -4260,8 +4118,7 @@
     "faltak": 0
   },
   {
-    "cardId": "47301-2024",
-    "id": "47301",
+    "apiId": "47301",
     "izena": "Robin Aime Robert",
     "abizena": "Le Normand",
     "denboraldia": 2024,
@@ -4290,8 +4147,7 @@
     "faltak": 43
   },
   {
-    "cardId": "47566-2024",
-    "id": "47566",
+    "apiId": "47566",
     "izena": "Javier",
     "abizena": "Galán Gil",
     "denboraldia": 2024,
@@ -4320,8 +4176,7 @@
     "faltak": 47
   },
   {
-    "cardId": "67972-2024",
-    "id": "67972",
+    "apiId": "67972",
     "izena": "Conor John",
     "abizena": "Gallagher",
     "denboraldia": 2024,
@@ -4350,8 +4205,7 @@
     "faltak": 44
   },
   {
-    "cardId": "126936-2024",
-    "id": "126936",
+    "apiId": "126936",
     "izena": "Samuel",
     "abizena": "Dias Lino",
     "denboraldia": 2024,
@@ -4380,8 +4234,7 @@
     "faltak": 19
   },
   {
-    "cardId": "133185-2024",
-    "id": "133185",
+    "apiId": "133185",
     "izena": "João Lucas",
     "abizena": "de Souza Cardoso",
     "denboraldia": 2024,
@@ -4410,8 +4263,7 @@
     "faltak": 38
   },
   {
-    "cardId": "136117-2024",
-    "id": "136117",
+    "apiId": "136117",
     "izena": "Rodrigo",
     "abizena": "Riquelme Reche",
     "denboraldia": 2024,
@@ -4440,8 +4292,7 @@
     "faltak": 10
   },
   {
-    "cardId": "161963-2024",
-    "id": "161963",
+    "apiId": "161963",
     "izena": "Germán",
     "abizena": "Valera Karabinaite",
     "denboraldia": 2024,
@@ -4470,8 +4321,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162012-2024",
-    "id": "162012",
+    "apiId": "162012",
     "izena": "Matteo",
     "abizena": "Ruggeri",
     "denboraldia": 2024,
@@ -4500,8 +4350,7 @@
     "faltak": 2
   },
   {
-    "cardId": "162138-2024",
-    "id": "162138",
+    "apiId": "162138",
     "izena": "Marco",
     "abizena": "Moreno Ojeda",
     "denboraldia": 2024,
@@ -4530,8 +4379,7 @@
     "faltak": 0
   },
   {
-    "cardId": "182219-2024",
-    "id": "182219",
+    "apiId": "182219",
     "izena": "Alejandro",
     "abizena": "Baena Rodríguez",
     "denboraldia": 2024,
@@ -4560,8 +4408,7 @@
     "faltak": 86
   },
   {
-    "cardId": "185308-2024",
-    "id": "185308",
+    "apiId": "185308",
     "izena": "Sergio",
     "abizena": "Guerrero Romero",
     "denboraldia": 2024,
@@ -4590,8 +4437,7 @@
     "faltak": 0
   },
   {
-    "cardId": "264469-2024",
-    "id": "264469",
+    "apiId": "264469",
     "izena": "Pablo",
     "abizena": "Pérez Rico",
     "denboraldia": 2024,
@@ -4620,8 +4466,7 @@
     "faltak": 0
   },
   {
-    "cardId": "286038-2024",
-    "id": "286038",
+    "apiId": "286038",
     "izena": "Álex",
     "abizena": "Calatrava Torrado",
     "denboraldia": 2024,
@@ -4650,8 +4495,7 @@
     "faltak": 0
   },
   {
-    "cardId": "287177-2024",
-    "id": "287177",
+    "apiId": "287177",
     "izena": "Adrián",
     "abizena": "Corral Alciturri",
     "denboraldia": 2024,
@@ -4680,8 +4524,7 @@
     "faltak": 0
   },
   {
-    "cardId": "297744-2024",
-    "id": "297744",
+    "apiId": "297744",
     "izena": "Carlos",
     "abizena": "Giménez Bachiller",
     "denboraldia": 2024,
@@ -4710,8 +4553,7 @@
     "faltak": 0
   },
   {
-    "cardId": "303378-2024",
-    "id": "303378",
+    "apiId": "303378",
     "izena": "Javier",
     "abizena": "Serrano Martínez",
     "denboraldia": 2024,
@@ -4740,8 +4582,7 @@
     "faltak": 1
   },
   {
-    "cardId": "311773-2024",
-    "id": "311773",
+    "apiId": "311773",
     "izena": "Álvaro Santiago",
     "abizena": "Mouriño González",
     "denboraldia": 2024,
@@ -4770,8 +4611,7 @@
     "faltak": 32
   },
   {
-    "cardId": "313548-2024",
-    "id": "313548",
+    "apiId": "313548",
     "izena": "Alberto",
     "abizena": "Moreno Rebanal",
     "denboraldia": 2024,
@@ -4800,8 +4640,7 @@
     "faltak": 0
   },
   {
-    "cardId": "315604-2024",
-    "id": "315604",
+    "apiId": "315604",
     "izena": "Alejandro",
     "abizena": "Iturbe Encabo",
     "denboraldia": 2024,
@@ -4830,8 +4669,7 @@
     "faltak": 0
   },
   {
-    "cardId": "323935-2024",
-    "id": "323935",
+    "apiId": "323935",
     "izena": "Giuliano",
     "abizena": "Simeone Baldini",
     "denboraldia": 2024,
@@ -4860,8 +4698,7 @@
     "faltak": 32
   },
   {
-    "cardId": "324750-2024",
-    "id": "324750",
+    "apiId": "324750",
     "izena": "Carlos",
     "abizena": "Martín Domínguez",
     "denboraldia": 2024,
@@ -4890,8 +4727,7 @@
     "faltak": 32
   },
   {
-    "cardId": "333379-2024",
-    "id": "333379",
+    "apiId": "333379",
     "izena": "Antonio",
     "abizena": "Gomis Alemañ",
     "denboraldia": 2024,
@@ -4920,8 +4756,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336587-2024",
-    "id": "336587",
+    "apiId": "336587",
     "izena": "Salim",
     "abizena": "El Jebari El Hannouni",
     "denboraldia": 2024,
@@ -4950,8 +4785,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336590-2024",
-    "id": "336590",
+    "apiId": "336590",
     "izena": "Aitor",
     "abizena": "Gismera Monge",
     "denboraldia": 2024,
@@ -4980,8 +4814,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336594-2024",
-    "id": "336594",
+    "apiId": "336594",
     "izena": "Pablo",
     "abizena": "Barrios Rivas",
     "denboraldia": 2024,
@@ -5010,8 +4843,7 @@
     "faltak": 38
   },
   {
-    "cardId": "336681-2024",
-    "id": "336681",
+    "apiId": "336681",
     "izena": "Sergio",
     "abizena": "Díez Roldán",
     "denboraldia": 2024,
@@ -5040,8 +4872,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336685-2024",
-    "id": "336685",
+    "apiId": "336685",
     "izena": "Javier",
     "abizena": "Boñar Franco",
     "denboraldia": 2024,
@@ -5070,8 +4901,7 @@
     "faltak": 0
   },
   {
-    "cardId": "338508-2024",
-    "id": "338508",
+    "apiId": "338508",
     "izena": "Ilias",
     "abizena": "Kostis",
     "denboraldia": 2024,
@@ -5100,8 +4930,7 @@
     "faltak": 0
   },
   {
-    "cardId": "340154-2024",
-    "id": "340154",
+    "apiId": "340154",
     "izena": "Arthur Denis",
     "abizena": "Vermeeren",
     "denboraldia": 2024,
@@ -5130,8 +4959,7 @@
     "faltak": 2
   },
   {
-    "cardId": "355950-2024",
-    "id": "355950",
+    "apiId": "355950",
     "izena": "Luis Miguel",
     "abizena": "Morales Carnicero",
     "denboraldia": 2024,
@@ -5160,8 +4988,7 @@
     "faltak": 0
   },
   {
-    "cardId": "358628-2024",
-    "id": "358628",
+    "apiId": "358628",
     "izena": "Samuel",
     "abizena": "Omorodion Aghehowa",
     "denboraldia": 2024,
@@ -5190,8 +5017,7 @@
     "faltak": 0
   },
   {
-    "cardId": "361346-2024",
-    "id": "361346",
+    "apiId": "361346",
     "izena": "David",
     "abizena": "Muñoz Torres",
     "denboraldia": 2024,
@@ -5220,8 +5046,7 @@
     "faltak": 0
   },
   {
-    "cardId": "5-2024",
-    "id": "5",
+    "apiId": "5",
     "izena": "Manuel Obafemi",
     "abizena": "Akanji",
     "denboraldia": 2024,
@@ -5250,8 +5075,7 @@
     "faltak": 24
   },
   {
-    "cardId": "23-2024",
-    "id": "23",
+    "apiId": "23",
     "izena": "Sergio",
     "abizena": "Gómez Martín",
     "denboraldia": 2024,
@@ -5280,8 +5104,7 @@
     "faltak": 0
   },
   {
-    "cardId": "44-2024",
-    "id": "44",
+    "apiId": "44",
     "izena": "Rodrigo",
     "abizena": "Hernández Cascante",
     "denboraldia": 2024,
@@ -5310,8 +5133,7 @@
     "faltak": 4
   },
   {
-    "cardId": "567-2024",
-    "id": "567",
+    "apiId": "567",
     "izena": "Rúben",
     "abizena": "dos Santos Gato Alves Dias",
     "denboraldia": 2024,
@@ -5340,8 +5162,7 @@
     "faltak": 21
   },
   {
-    "cardId": "617-2024",
-    "id": "617",
+    "apiId": "617",
     "izena": "Ederson",
     "abizena": "Santana de Moraes",
     "denboraldia": 2024,
@@ -5370,8 +5191,7 @@
     "faltak": 1
   },
   {
-    "cardId": "626-2024",
-    "id": "626",
+    "apiId": "626",
     "izena": "John",
     "abizena": "Stones",
     "denboraldia": 2024,
@@ -5400,8 +5220,7 @@
     "faltak": 5
   },
   {
-    "cardId": "627-2024",
-    "id": "627",
+    "apiId": "627",
     "izena": "Kyle Andrew",
     "abizena": "Walker",
     "denboraldia": 2024,
@@ -5430,8 +5249,7 @@
     "faltak": 7
   },
   {
-    "cardId": "629-2024",
-    "id": "629",
+    "apiId": "629",
     "izena": "Kevin",
     "abizena": "De Bruyne",
     "denboraldia": 2024,
@@ -5460,8 +5278,7 @@
     "faltak": 25
   },
   {
-    "cardId": "631-2024",
-    "id": "631",
+    "apiId": "631",
     "izena": "Philip Walter",
     "abizena": "Foden",
     "denboraldia": 2024,
@@ -5490,8 +5307,7 @@
     "faltak": 6
   },
   {
-    "cardId": "636-2024",
-    "id": "636",
+    "apiId": "636",
     "izena": "Bernardo",
     "abizena": "Mota Veiga de Carvalho e Silva",
     "denboraldia": 2024,
@@ -5520,8 +5336,7 @@
     "faltak": 35
   },
   {
-    "cardId": "1100-2024",
-    "id": "1100",
+    "apiId": "1100",
     "izena": "Erling",
     "abizena": "Braut Haaland",
     "denboraldia": 2024,
@@ -5550,8 +5365,7 @@
     "faltak": 31
   },
   {
-    "cardId": "1422-2024",
-    "id": "1422",
+    "apiId": "1422",
     "izena": "Jérémy Baffour",
     "abizena": "Doku",
     "denboraldia": 2024,
@@ -5580,8 +5394,7 @@
     "faltak": 13
   },
   {
-    "cardId": "2291-2024",
-    "id": "2291",
+    "apiId": "2291",
     "izena": "Mateo",
     "abizena": "Kovačić",
     "denboraldia": 2024,
@@ -5610,8 +5423,7 @@
     "faltak": 27
   },
   {
-    "cardId": "18861-2024",
-    "id": "18861",
+    "apiId": "18861",
     "izena": "Nathan Benjamin",
     "abizena": "Aké",
     "denboraldia": 2024,
@@ -5640,8 +5452,7 @@
     "faltak": 6
   },
   {
-    "cardId": "19130-2024",
-    "id": "19130",
+    "apiId": "19130",
     "izena": "Kalvin Mark",
     "abizena": "Phillips",
     "denboraldia": 2024,
@@ -5670,8 +5481,7 @@
     "faltak": 28
   },
   {
-    "cardId": "19187-2024",
-    "id": "19187",
+    "apiId": "19187",
     "izena": "Jack Peter",
     "abizena": "Grealish",
     "denboraldia": 2024,
@@ -5700,8 +5510,7 @@
     "faltak": 13
   },
   {
-    "cardId": "19197-2024",
-    "id": "19197",
+    "apiId": "19197",
     "izena": "Scott Paul",
     "abizena": "Carson",
     "denboraldia": 2024,
@@ -5730,8 +5539,7 @@
     "faltak": 0
   },
   {
-    "cardId": "21138-2024",
-    "id": "21138",
+    "apiId": "21138",
     "izena": "Rayan",
     "abizena": "Aït-Nouri",
     "denboraldia": 2024,
@@ -5760,8 +5568,7 @@
     "faltak": 31
   },
   {
-    "cardId": "25004-2024",
-    "id": "25004",
+    "apiId": "25004",
     "izena": "Stefan",
     "abizena": "Ortega Moreno",
     "denboraldia": 2024,
@@ -5790,8 +5597,7 @@
     "faltak": 1
   },
   {
-    "cardId": "41621-2024",
-    "id": "41621",
+    "apiId": "41621",
     "izena": "Matheus Luiz",
     "abizena": "Nunes",
     "denboraldia": 2024,
@@ -5820,8 +5626,7 @@
     "faltak": 43
   },
   {
-    "cardId": "81573-2024",
-    "id": "81573",
+    "apiId": "81573",
     "izena": "Omar Khaled Mohamed Abd Elsala",
     "abizena": "Marmoush",
     "denboraldia": 2024,
@@ -5850,8 +5655,7 @@
     "faltak": 19
   },
   {
-    "cardId": "129033-2024",
-    "id": "129033",
+    "apiId": "129033",
     "izena": "Joško",
     "abizena": "Gvardiol",
     "denboraldia": 2024,
@@ -5880,8 +5684,7 @@
     "faltak": 29
   },
   {
-    "cardId": "140947-2024",
-    "id": "140947",
+    "apiId": "140947",
     "izena": "Issa",
     "abizena": "Kaboré",
     "denboraldia": 2024,
@@ -5910,8 +5713,7 @@
     "faltak": 3
   },
   {
-    "cardId": "144729-2024",
-    "id": "144729",
+    "apiId": "144729",
     "izena": "Taylor Jay",
     "abizena": "Harwood-Bellis",
     "denboraldia": 2024,
@@ -5940,8 +5742,7 @@
     "faltak": 0
   },
   {
-    "cardId": "144733-2024",
-    "id": "144733",
+    "apiId": "144733",
     "izena": "Benjamin Leo",
     "abizena": "Knight",
     "denboraldia": 2024,
@@ -5970,8 +5771,7 @@
     "faltak": 0
   },
   {
-    "cardId": "158696-2024",
-    "id": "158696",
+    "apiId": "158696",
     "izena": "Finley Jack",
     "abizena": "Burns",
     "denboraldia": 2024,
@@ -6000,8 +5800,7 @@
     "faltak": 0
   },
   {
-    "cardId": "158697-2024",
-    "id": "158697",
+    "apiId": "158697",
     "izena": "James John",
     "abizena": "McAtee",
     "denboraldia": 2024,
@@ -6030,8 +5829,7 @@
     "faltak": 14
   },
   {
-    "cardId": "161933-2024",
-    "id": "161933",
+    "apiId": "161933",
     "izena": "Nicolás",
     "abizena": "González Iglesias",
     "denboraldia": 2024,
@@ -6060,8 +5858,7 @@
     "faltak": 15
   },
   {
-    "cardId": "161948-2024",
-    "id": "161948",
+    "apiId": "161948",
     "izena": "Liam Rory",
     "abizena": "Delap",
     "denboraldia": 2024,
@@ -6090,8 +5887,7 @@
     "faltak": 0
   },
   {
-    "cardId": "197448-2024",
-    "id": "197448",
+    "apiId": "197448",
     "izena": "Yan",
     "abizena": "Bueno Couto",
     "denboraldia": 2024,
@@ -6120,8 +5916,7 @@
     "faltak": 0
   },
   {
-    "cardId": "266657-2024",
-    "id": "266657",
+    "apiId": "266657",
     "izena": "Sávio",
     "abizena": "Moreira de Oliveira",
     "denboraldia": 2024,
@@ -6150,8 +5945,7 @@
     "faltak": 21
   },
   {
-    "cardId": "278128-2024",
-    "id": "278128",
+    "apiId": "278128",
     "izena": "Joshua Darius",
     "abizena": "Kamani Wilson-Esbrand",
     "denboraldia": 2024,
@@ -6180,8 +5974,7 @@
     "faltak": 1
   },
   {
-    "cardId": "278129-2024",
-    "id": "278129",
+    "apiId": "278129",
     "izena": "Luke",
     "abizena": "Mbete-Tabu",
     "denboraldia": 2024,
@@ -6210,8 +6003,7 @@
     "faltak": 0
   },
   {
-    "cardId": "278133-2024",
-    "id": "278133",
+    "apiId": "278133",
     "izena": "Oscar",
     "abizena": "Bobb",
     "denboraldia": 2024,
@@ -6240,8 +6032,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284228-2024",
-    "id": "284228",
+    "apiId": "284228",
     "izena": "Kian",
     "abizena": "Breckin",
     "denboraldia": 2024,
@@ -6270,8 +6061,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284230-2024",
-    "id": "284230",
+    "apiId": "284230",
     "izena": "Rico Henry Mark",
     "abizena": "Lewis",
     "denboraldia": 2024,
@@ -6300,8 +6090,7 @@
     "faltak": 15
   },
   {
-    "cardId": "284231-2024",
-    "id": "284231",
+    "apiId": "284231",
     "izena": "Micah",
     "abizena": "Hamilton",
     "denboraldia": 2024,
@@ -6330,8 +6119,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284372-2024",
-    "id": "284372",
+    "apiId": "284372",
     "izena": "Callum Craig",
     "abizena": "Doyle",
     "denboraldia": 2024,
@@ -6360,8 +6148,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284409-2024",
-    "id": "284409",
+    "apiId": "284409",
     "izena": "Divin Saku",
     "abizena": "Mubama",
     "denboraldia": 2024,
@@ -6390,8 +6177,7 @@
     "faltak": 1
   },
   {
-    "cardId": "288109-2024",
-    "id": "288109",
+    "apiId": "288109",
     "izena": "Alexander Sean Pablo",
     "abizena": "Robertson",
     "denboraldia": 2024,
@@ -6420,8 +6206,7 @@
     "faltak": 0
   },
   {
-    "cardId": "288699-2024",
-    "id": "288699",
+    "apiId": "288699",
     "izena": "Máximo",
     "abizena": "Perrone",
     "denboraldia": 2024,
@@ -6450,8 +6235,7 @@
     "faltak": 0
   },
   {
-    "cardId": "293168-2024",
-    "id": "293168",
+    "apiId": "293168",
     "izena": "Max",
     "abizena": "Alleyne",
     "denboraldia": 2024,
@@ -6480,8 +6264,7 @@
     "faltak": 0
   },
   {
-    "cardId": "303015-2024",
-    "id": "303015",
+    "apiId": "303015",
     "izena": "Jadel",
     "abizena": "Katongo",
     "denboraldia": 2024,
@@ -6510,8 +6293,7 @@
     "faltak": 0
   },
   {
-    "cardId": "307123-2024",
-    "id": "307123",
+    "apiId": "307123",
     "izena": "Nico",
     "abizena": "O'Reilly",
     "denboraldia": 2024,
@@ -6540,8 +6322,7 @@
     "faltak": 10
   },
   {
-    "cardId": "328096-2024",
-    "id": "328096",
+    "apiId": "328096",
     "izena": "Joel",
     "abizena": "Tshisanga Ndala",
     "denboraldia": 2024,
@@ -6570,8 +6351,7 @@
     "faltak": 0
   },
   {
-    "cardId": "328097-2024",
-    "id": "328097",
+    "apiId": "328097",
     "izena": "Mahamadou",
     "abizena": "Susoho Sissoho",
     "denboraldia": 2024,
@@ -6600,8 +6380,7 @@
     "faltak": 0
   },
   {
-    "cardId": "328120-2024",
-    "id": "328120",
+    "apiId": "328120",
     "izena": "Tomas",
     "abizena": "Galvez",
     "denboraldia": 2024,
@@ -6630,8 +6409,7 @@
     "faltak": 0
   },
   {
-    "cardId": "337936-2024",
-    "id": "337936",
+    "apiId": "337936",
     "izena": "Lakyle",
     "abizena": "Samuel",
     "denboraldia": 2024,
@@ -6660,8 +6438,7 @@
     "faltak": 0
   },
   {
-    "cardId": "337941-2024",
-    "id": "337941",
+    "apiId": "337941",
     "izena": "Justin",
     "abizena": "Oboavwoduo",
     "denboraldia": 2024,
@@ -6690,8 +6467,7 @@
     "faltak": 0
   },
   {
-    "cardId": "345107-2024",
-    "id": "345107",
+    "apiId": "345107",
     "izena": "Amar Abdirahman",
     "abizena": "Ahmed Fatah",
     "denboraldia": 2024,
@@ -6720,8 +6496,7 @@
     "faltak": 0
   },
   {
-    "cardId": "347305-2024",
-    "id": "347305",
+    "apiId": "347305",
     "izena": "Jaden",
     "abizena": "Heskey",
     "denboraldia": 2024,
@@ -6750,8 +6525,7 @@
     "faltak": 0
   },
   {
-    "cardId": "360114-2024",
-    "id": "360114",
+    "apiId": "360114",
     "izena": "Abduqodir",
     "abizena": "Khusanov",
     "denboraldia": 2024,
@@ -6780,8 +6554,7 @@
     "faltak": 7
   },
   {
-    "cardId": "361675-2024",
-    "id": "361675",
+    "apiId": "361675",
     "izena": "True",
     "abizena": "Grant",
     "denboraldia": 2024,
@@ -6810,8 +6583,7 @@
     "faltak": 0
   },
   {
-    "cardId": "382355-2024",
-    "id": "382355",
+    "apiId": "382355",
     "izena": "Jacob",
     "abizena": "Wright",
     "denboraldia": 2024,
@@ -6840,8 +6612,7 @@
     "faltak": 0
   },
   {
-    "cardId": "382358-2024",
-    "id": "382358",
+    "apiId": "382358",
     "izena": "Stephen",
     "abizena": "Mfuni",
     "denboraldia": 2024,
@@ -6870,8 +6641,7 @@
     "faltak": 0
   },
   {
-    "cardId": "389035-2024",
-    "id": "389035",
+    "apiId": "389035",
     "izena": "Farid",
     "abizena": "Alfa-Ruprecht",
     "denboraldia": 2024,
@@ -6900,8 +6670,7 @@
     "faltak": 0
   },
   {
-    "cardId": "404656-2024",
-    "id": "404656",
+    "apiId": "404656",
     "izena": "Jahmai",
     "abizena": "Simpson-Pusey",
     "denboraldia": 2024,
@@ -6930,8 +6699,7 @@
     "faltak": 0
   },
   {
-    "cardId": "247-2024",
-    "id": "247",
+    "apiId": "247",
     "izena": "Cody Mathès",
     "abizena": "Gakpo",
     "denboraldia": 2024,
@@ -6960,8 +6728,7 @@
     "faltak": 35
   },
   {
-    "cardId": "280-2024",
-    "id": "280",
+    "apiId": "280",
     "izena": "Alisson Ramsés",
     "abizena": "Becker",
     "denboraldia": 2024,
@@ -6990,8 +6757,7 @@
     "faltak": 0
   },
   {
-    "cardId": "281-2024",
-    "id": "281",
+    "apiId": "281",
     "izena": "Caoimhín Odhrán",
     "abizena": "Kelleher",
     "denboraldia": 2024,
@@ -7020,8 +6786,7 @@
     "faltak": 0
   },
   {
-    "cardId": "283-2024",
-    "id": "283",
+    "apiId": "283",
     "izena": "Trent John",
     "abizena": "Alexander-Arnold",
     "denboraldia": 2024,
@@ -7050,8 +6815,7 @@
     "faltak": 13
   },
   {
-    "cardId": "284-2024",
-    "id": "284",
+    "apiId": "284",
     "izena": "Joseph Dave",
     "abizena": "Gomez",
     "denboraldia": 2024,
@@ -7080,8 +6844,7 @@
     "faltak": 4
   },
   {
-    "cardId": "286-2024",
-    "id": "286",
+    "apiId": "286",
     "izena": "Job Joël André",
     "abizena": "Matip",
     "denboraldia": 2024,
@@ -7110,8 +6873,7 @@
     "faltak": 0
   },
   {
-    "cardId": "289-2024",
-    "id": "289",
+    "apiId": "289",
     "izena": "Andrew Henry",
     "abizena": "Robertson",
     "denboraldia": 2024,
@@ -7140,8 +6902,7 @@
     "faltak": 19
   },
   {
-    "cardId": "290-2024",
-    "id": "290",
+    "apiId": "290",
     "izena": "Virgil",
     "abizena": "van Dijk",
     "denboraldia": 2024,
@@ -7170,8 +6931,7 @@
     "faltak": 25
   },
   {
-    "cardId": "293-2024",
-    "id": "293",
+    "apiId": "293",
     "izena": "Curtis Julian",
     "abizena": "Jones",
     "denboraldia": 2024,
@@ -7200,8 +6960,7 @@
     "faltak": 30
   },
   {
-    "cardId": "306-2024",
-    "id": "306",
+    "apiId": "306",
     "izena": "Mohamed",
     "abizena": "Salah Hamed Mahrous Ghaly",
     "denboraldia": 2024,
@@ -7230,8 +6989,7 @@
     "faltak": 32
   },
   {
-    "cardId": "507-2024",
-    "id": "507",
+    "apiId": "507",
     "izena": "Thiago",
     "abizena": "Alcântara do Nascimento",
     "denboraldia": 2024,
@@ -7260,8 +7018,7 @@
     "faltak": 0
   },
   {
-    "cardId": "542-2024",
-    "id": "542",
+    "apiId": "542",
     "izena": "Ryan Jiro",
     "abizena": "Gravenberch",
     "denboraldia": 2024,
@@ -7290,8 +7047,7 @@
     "faltak": 62
   },
   {
-    "cardId": "1096-2024",
-    "id": "1096",
+    "apiId": "1096",
     "izena": "Dominik",
     "abizena": "Szoboszlai",
     "denboraldia": 2024,
@@ -7320,8 +7076,7 @@
     "faltak": 61
   },
   {
-    "cardId": "1145-2024",
-    "id": "1145",
+    "apiId": "1145",
     "izena": "Ibrahima",
     "abizena": "Konaté",
     "denboraldia": 2024,
@@ -7350,8 +7105,7 @@
     "faltak": 37
   },
   {
-    "cardId": "1600-2024",
-    "id": "1600",
+    "apiId": "1600",
     "izena": "Konstantinos",
     "abizena": "Tsimikas",
     "denboraldia": 2024,
@@ -7380,8 +7134,7 @@
     "faltak": 15
   },
   {
-    "cardId": "2489-2024",
-    "id": "2489",
+    "apiId": "2489",
     "izena": "Luis Fernando",
     "abizena": "Díaz Marulanda",
     "denboraldia": 2024,
@@ -7410,8 +7163,7 @@
     "faltak": 71
   },
   {
-    "cardId": "2678-2024",
-    "id": "2678",
+    "apiId": "2678",
     "izena": "Diogo José",
     "abizena": "Teixeira da Silva",
     "denboraldia": 2024,
@@ -7440,8 +7192,7 @@
     "faltak": 37
   },
   {
-    "cardId": "6716-2024",
-    "id": "6716",
+    "apiId": "6716",
     "izena": "Alexis",
     "abizena": "Mac Allister",
     "denboraldia": 2024,
@@ -7470,8 +7221,7 @@
     "faltak": 77
   },
   {
-    "cardId": "8500-2024",
-    "id": "8500",
+    "apiId": "8500",
     "izena": "Wataru",
     "abizena": "Endo",
     "denboraldia": 2024,
@@ -7500,8 +7250,7 @@
     "faltak": 23
   },
   {
-    "cardId": "18812-2024",
-    "id": "18812",
+    "apiId": "18812",
     "izena": "Adrián",
     "abizena": "San Miguel del Castillo",
     "denboraldia": 2024,
@@ -7530,8 +7279,7 @@
     "faltak": 0
   },
   {
-    "cardId": "18889-2024",
-    "id": "18889",
+    "apiId": "18889",
     "izena": "Frederick John",
     "abizena": "Woodman",
     "denboraldia": 2024,
@@ -7560,8 +7308,7 @@
     "faltak": 0
   },
   {
-    "cardId": "19035-2024",
-    "id": "19035",
+    "apiId": "19035",
     "izena": "Harvey Daniel James",
     "abizena": "Elliott",
     "denboraldia": 2024,
@@ -7590,8 +7337,7 @@
     "faltak": 4
   },
   {
-    "cardId": "24760-2024",
-    "id": "24760",
+    "apiId": "24760",
     "izena": "Giorgi",
     "abizena": "Mamardashvili",
     "denboraldia": 2024,
@@ -7620,8 +7366,7 @@
     "faltak": 0
   },
   {
-    "cardId": "30410-2024",
-    "id": "30410",
+    "apiId": "30410",
     "izena": "Federico",
     "abizena": "Chiesa",
     "denboraldia": 2024,
@@ -7650,8 +7395,7 @@
     "faltak": 4
   },
   {
-    "cardId": "36922-2024",
-    "id": "36922",
+    "apiId": "36922",
     "izena": "Sepp",
     "abizena": "van den Berg",
     "denboraldia": 2024,
@@ -7680,8 +7424,7 @@
     "faltak": 23
   },
   {
-    "cardId": "51617-2024",
-    "id": "51617",
+    "apiId": "51617",
     "izena": "Darwin Gabriel",
     "abizena": "Núñez Ribeiro",
     "denboraldia": 2024,
@@ -7710,8 +7453,7 @@
     "faltak": 40
   },
   {
-    "cardId": "127472-2024",
-    "id": "127472",
+    "apiId": "127472",
     "izena": "Nathaniel Harry",
     "abizena": "Phillips",
     "denboraldia": 2024,
@@ -7740,8 +7482,7 @@
     "faltak": 0
   },
   {
-    "cardId": "135525-2024",
-    "id": "135525",
+    "apiId": "135525",
     "izena": "Calvin William",
     "abizena": "Ramsay",
     "denboraldia": 2024,
@@ -7770,8 +7511,7 @@
     "faltak": 0
   },
   {
-    "cardId": "152654-2024",
-    "id": "152654",
+    "apiId": "152654",
     "izena": "Jeremie Agyekum",
     "abizena": "Frimpong",
     "denboraldia": 2024,
@@ -7800,8 +7540,7 @@
     "faltak": 12
   },
   {
-    "cardId": "152976-2024",
-    "id": "152976",
+    "apiId": "152976",
     "izena": "Thomas Daniel",
     "abizena": "Hill",
     "denboraldia": 2024,
@@ -7830,8 +7569,7 @@
     "faltak": 0
   },
   {
-    "cardId": "152979-2024",
-    "id": "152979",
+    "apiId": "152979",
     "izena": "James Barry",
     "abizena": "Norris",
     "denboraldia": 2024,
@@ -7860,8 +7598,7 @@
     "faltak": 0
   },
   {
-    "cardId": "153066-2024",
-    "id": "153066",
+    "apiId": "153066",
     "izena": "Fábio Leandro",
     "abizena": "Freitas Gouveia de Carvalho",
     "denboraldia": 2024,
@@ -7890,8 +7627,7 @@
     "faltak": 7
   },
   {
-    "cardId": "158693-2024",
-    "id": "158693",
+    "apiId": "158693",
     "izena": "Owen Michael",
     "abizena": "Beck",
     "denboraldia": 2024,
@@ -7920,8 +7656,7 @@
     "faltak": 0
   },
   {
-    "cardId": "158698-2024",
-    "id": "158698",
+    "apiId": "158698",
     "izena": "Jarell",
     "abizena": "Amorin Quansah",
     "denboraldia": 2024,
@@ -7950,8 +7685,7 @@
     "faltak": 15
   },
   {
-    "cardId": "162590-2024",
-    "id": "162590",
+    "apiId": "162590",
     "izena": "Tyler Scott",
     "abizena": "Morton",
     "denboraldia": 2024,
@@ -7980,8 +7714,7 @@
     "faltak": 6
   },
   {
-    "cardId": "162687-2024",
-    "id": "162687",
+    "apiId": "162687",
     "izena": "Vítězslav",
     "abizena": "Jaroš",
     "denboraldia": 2024,
@@ -8010,8 +7743,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162904-2024",
-    "id": "162904",
+    "apiId": "162904",
     "izena": "Rhys",
     "abizena": "Williams",
     "denboraldia": 2024,
@@ -8040,8 +7772,7 @@
     "faltak": 0
   },
   {
-    "cardId": "180316-2024",
-    "id": "180316",
+    "apiId": "180316",
     "izena": "Harvey",
     "abizena": "Davies",
     "denboraldia": 2024,
@@ -8070,8 +7801,7 @@
     "faltak": 0
   },
   {
-    "cardId": "180317-2024",
-    "id": "180317",
+    "apiId": "180317",
     "izena": "Conor",
     "abizena": "Bradley",
     "denboraldia": 2024,
@@ -8100,8 +7830,7 @@
     "faltak": 18
   },
   {
-    "cardId": "180866-2024",
-    "id": "180866",
+    "apiId": "180866",
     "izena": "Marcelo",
     "abizena": "de Araújo Pitaluga Filho",
     "denboraldia": 2024,
@@ -8130,8 +7859,7 @@
     "faltak": 0
   },
   {
-    "cardId": "203224-2024",
-    "id": "203224",
+    "apiId": "203224",
     "izena": "Florian Richard",
     "abizena": "Wirtz",
     "denboraldia": 2024,
@@ -8160,8 +7888,7 @@
     "faltak": 10
   },
   {
-    "cardId": "206254-2024",
-    "id": "206254",
+    "apiId": "206254",
     "izena": "Miloš",
     "abizena": "Kerkez",
     "denboraldia": 2024,
@@ -8190,8 +7917,7 @@
     "faltak": 5
   },
   {
-    "cardId": "280683-2024",
-    "id": "280683",
+    "apiId": "280683",
     "izena": "James",
     "abizena": "Balagizi",
     "denboraldia": 2024,
@@ -8220,8 +7946,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284247-2024",
-    "id": "284247",
+    "apiId": "284247",
     "izena": "Harvey",
     "abizena": "Blair",
     "denboraldia": 2024,
@@ -8250,8 +7975,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284286-2024",
-    "id": "284286",
+    "apiId": "284286",
     "izena": "Isaac",
     "abizena": "Mabaya",
     "denboraldia": 2024,
@@ -8280,8 +8004,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284287-2024",
-    "id": "284287",
+    "apiId": "284287",
     "izena": "Mateusz Konrad",
     "abizena": "Musiałowski",
     "denboraldia": 2024,
@@ -8310,8 +8033,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284366-2024",
-    "id": "284366",
+    "apiId": "284366",
     "izena": "Luke",
     "abizena": "Chambers",
     "denboraldia": 2024,
@@ -8340,8 +8062,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284367-2024",
-    "id": "284367",
+    "apiId": "284367",
     "izena": "Luca",
     "abizena": "Stephenson",
     "denboraldia": 2024,
@@ -8370,8 +8091,7 @@
     "faltak": 0
   },
   {
-    "cardId": "286764-2024",
-    "id": "286764",
+    "apiId": "286764",
     "izena": "Kaide",
     "abizena": "Gordon",
     "denboraldia": 2024,
@@ -8400,8 +8120,7 @@
     "faltak": 0
   },
   {
-    "cardId": "287109-2024",
-    "id": "287109",
+    "apiId": "287109",
     "izena": "James",
     "abizena": "McConnell",
     "denboraldia": 2024,
@@ -8430,8 +8149,7 @@
     "faltak": 2
   },
   {
-    "cardId": "287111-2024",
-    "id": "287111",
+    "apiId": "287111",
     "izena": "Fabian",
     "abizena": "Mrozek",
     "denboraldia": 2024,
@@ -8460,8 +8178,7 @@
     "faltak": 0
   },
   {
-    "cardId": "310186-2024",
-    "id": "310186",
+    "apiId": "310186",
     "izena": "Calum",
     "abizena": "Scanlon",
     "denboraldia": 2024,
@@ -8490,8 +8207,7 @@
     "faltak": 0
   },
   {
-    "cardId": "310187-2024",
-    "id": "310187",
+    "apiId": "310187",
     "izena": "Stefan",
     "abizena": "Bajčetić Maquieira",
     "denboraldia": 2024,
@@ -8520,8 +8236,7 @@
     "faltak": 0
   },
   {
-    "cardId": "314661-2024",
-    "id": "314661",
+    "apiId": "314661",
     "izena": "Jayden",
     "abizena": "Danns",
     "denboraldia": 2024,
@@ -8550,8 +8265,7 @@
     "faltak": 2
   },
   {
-    "cardId": "328107-2024",
-    "id": "328107",
+    "apiId": "328107",
     "izena": "Lewis",
     "abizena": "Koumas",
     "denboraldia": 2024,
@@ -8580,8 +8294,7 @@
     "faltak": 3
   },
   {
-    "cardId": "334729-2024",
-    "id": "334729",
+    "apiId": "334729",
     "izena": "Bobby Lamont",
     "abizena": "Clark",
     "denboraldia": 2024,
@@ -8610,8 +8323,7 @@
     "faltak": 0
   },
   {
-    "cardId": "340246-2024",
-    "id": "340246",
+    "apiId": "340246",
     "izena": "Trent",
     "abizena": "Toure Kone Doherty",
     "denboraldia": 2024,
@@ -8640,8 +8352,7 @@
     "faltak": 0
   },
   {
-    "cardId": "342467-2024",
-    "id": "342467",
+    "apiId": "342467",
     "izena": "Ármin",
     "abizena": "Pécsi",
     "denboraldia": 2024,
@@ -8670,8 +8381,7 @@
     "faltak": 0
   },
   {
-    "cardId": "343576-2024",
-    "id": "343576",
+    "apiId": "343576",
     "izena": "Ben",
     "abizena": "Gannon Doak",
     "denboraldia": 2024,
@@ -8700,8 +8410,7 @@
     "faltak": 0
   },
   {
-    "cardId": "380657-2024",
-    "id": "380657",
+    "apiId": "380657",
     "izena": "Ranel Jerva",
     "abizena": "Young",
     "denboraldia": 2024,
@@ -8730,8 +8439,7 @@
     "faltak": 0
   },
   {
-    "cardId": "49-2024",
-    "id": "49",
+    "apiId": "49",
     "izena": "Thomas",
     "abizena": "Teye Partey",
     "denboraldia": 2024,
@@ -8760,8 +8468,7 @@
     "faltak": 56
   },
   {
-    "cardId": "190-2024",
-    "id": "190",
+    "apiId": "190",
     "izena": "Cédric Ricardo",
     "abizena": "Alves Soares",
     "denboraldia": 2024,
@@ -8790,8 +8497,7 @@
     "faltak": 0
   },
   {
-    "cardId": "641-2024",
-    "id": "641",
+    "apiId": "641",
     "izena": "Oleksandr",
     "abizena": "Zinchenko",
     "denboraldia": 2024,
@@ -8820,8 +8526,7 @@
     "faltak": 9
   },
   {
-    "cardId": "643-2024",
-    "id": "643",
+    "apiId": "643",
     "izena": "Gabriel Fernando",
     "abizena": "de Jesus",
     "denboraldia": 2024,
@@ -8850,8 +8555,7 @@
     "faltak": 30
   },
   {
-    "cardId": "645-2024",
-    "id": "645",
+    "apiId": "645",
     "izena": "Raheem Shaquille",
     "abizena": "Sterling",
     "denboraldia": 2024,
@@ -8880,8 +8584,7 @@
     "faltak": 26
   },
   {
-    "cardId": "727-2024",
-    "id": "727",
+    "apiId": "727",
     "izena": "Reiss Luke",
     "abizena": "Nelson",
     "denboraldia": 2024,
@@ -8910,8 +8613,7 @@
     "faltak": 1
   },
   {
-    "cardId": "912-2024",
-    "id": "912",
+    "apiId": "912",
     "izena": "Norberto",
     "abizena": "Murara Neto",
     "denboraldia": 2024,
@@ -8940,8 +8642,7 @@
     "faltak": 0
   },
   {
-    "cardId": "978-2024",
-    "id": "978",
+    "apiId": "978",
     "izena": "Kai Lukas",
     "abizena": "Havertz",
     "denboraldia": 2024,
@@ -8970,8 +8671,7 @@
     "faltak": 69
   },
   {
-    "cardId": "1117-2024",
-    "id": "1117",
+    "apiId": "1117",
     "izena": "Kieran",
     "abizena": "Tierney",
     "denboraldia": 2024,
@@ -9000,8 +8700,7 @@
     "faltak": 2
   },
   {
-    "cardId": "1161-2024",
-    "id": "1161",
+    "apiId": "1161",
     "izena": "Emile",
     "abizena": "Smith Rowe",
     "denboraldia": 2024,
@@ -9030,8 +8729,7 @@
     "faltak": 19
   },
   {
-    "cardId": "1427-2024",
-    "id": "1427",
+    "apiId": "1427",
     "izena": "Albert-Mboyo",
     "abizena": "Sambi Lokonga",
     "denboraldia": 2024,
@@ -9060,8 +8758,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1452-2024",
-    "id": "1452",
+    "apiId": "1452",
     "izena": "Mohamed Naser",
     "abizena": "Elsayed Elneny",
     "denboraldia": 2024,
@@ -9090,8 +8787,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1460-2024",
-    "id": "1460",
+    "apiId": "1460",
     "izena": "Bukayo Ayoyinka Temidayo",
     "abizena": "Saka",
     "denboraldia": 2024,
@@ -9120,8 +8816,7 @@
     "faltak": 47
   },
   {
-    "cardId": "1468-2024",
-    "id": "1468",
+    "apiId": "1468",
     "izena": "Edward",
     "abizena": "Keddar Nketiah",
     "denboraldia": 2024,
@@ -9150,8 +8845,7 @@
     "faltak": 2
   },
   {
-    "cardId": "1946-2024",
-    "id": "1946",
+    "apiId": "1946",
     "izena": "Leandro",
     "abizena": "Trossard",
     "denboraldia": 2024,
@@ -9180,8 +8874,7 @@
     "faltak": 44
   },
   {
-    "cardId": "2289-2024",
-    "id": "2289",
+    "apiId": "2289",
     "izena": "Jorge Luiz",
     "abizena": "Frello Filho",
     "denboraldia": 2024,
@@ -9210,8 +8903,7 @@
     "faltak": 18
   },
   {
-    "cardId": "2597-2024",
-    "id": "2597",
+    "apiId": "2597",
     "izena": "Takehiro",
     "abizena": "Tomiyasu",
     "denboraldia": 2024,
@@ -9240,8 +8932,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2937-2024",
-    "id": "2937",
+    "apiId": "2937",
     "izena": "Declan",
     "abizena": "Rice",
     "denboraldia": 2024,
@@ -9270,8 +8961,7 @@
     "faltak": 35
   },
   {
-    "cardId": "19465-2024",
-    "id": "19465",
+    "apiId": "19465",
     "izena": "David",
     "abizena": "Raya Martin",
     "denboraldia": 2024,
@@ -9300,8 +8990,7 @@
     "faltak": 1
   },
   {
-    "cardId": "19959-2024",
-    "id": "19959",
+    "apiId": "19959",
     "izena": "Benjamin William",
     "abizena": "White",
     "denboraldia": 2024,
@@ -9330,8 +9019,7 @@
     "faltak": 20
   },
   {
-    "cardId": "20355-2024",
-    "id": "20355",
+    "apiId": "20355",
     "izena": "Aaron Christopher",
     "abizena": "Ramsdale",
     "denboraldia": 2024,
@@ -9360,8 +9048,7 @@
     "faltak": 0
   },
   {
-    "cardId": "22090-2024",
-    "id": "22090",
+    "apiId": "22090",
     "izena": "William Alain André Gabriel",
     "abizena": "Saliba",
     "denboraldia": 2024,
@@ -9390,8 +9077,7 @@
     "faltak": 37
   },
   {
-    "cardId": "22224-2024",
-    "id": "22224",
+    "apiId": "22224",
     "izena": "Gabriel",
     "abizena": "dos Santos Magalhães",
     "denboraldia": 2024,
@@ -9420,8 +9106,7 @@
     "faltak": 37
   },
   {
-    "cardId": "37127-2024",
-    "id": "37127",
+    "apiId": "37127",
     "izena": "Martin",
     "abizena": "Ødegaard",
     "denboraldia": 2024,
@@ -9450,8 +9135,7 @@
     "faltak": 22
   },
   {
-    "cardId": "38746-2024",
-    "id": "38746",
+    "apiId": "38746",
     "izena": "Jurriën David Norman",
     "abizena": "Timber",
     "denboraldia": 2024,
@@ -9480,8 +9164,7 @@
     "faltak": 52
   },
   {
-    "cardId": "41577-2024",
-    "id": "41577",
+    "apiId": "41577",
     "izena": "Nuno Albertino",
     "abizena": "Varela Tavares",
     "denboraldia": 2024,
@@ -9510,8 +9193,7 @@
     "faltak": 0
   },
   {
-    "cardId": "41725-2024",
-    "id": "41725",
+    "apiId": "41725",
     "izena": "Fábio Daniel",
     "abizena": "Ferreira Vieira",
     "denboraldia": 2024,
@@ -9540,8 +9222,7 @@
     "faltak": 0
   },
   {
-    "cardId": "47311-2024",
-    "id": "47311",
+    "apiId": "47311",
     "izena": "Mikel",
     "abizena": "Merino Zazón",
     "denboraldia": 2024,
@@ -9570,8 +9251,7 @@
     "faltak": 58
   },
   {
-    "cardId": "61431-2024",
-    "id": "61431",
+    "apiId": "61431",
     "izena": "Jakub Piotr",
     "abizena": "Kiwior",
     "denboraldia": 2024,
@@ -9600,8 +9280,7 @@
     "faltak": 21
   },
   {
-    "cardId": "127769-2024",
-    "id": "127769",
+    "apiId": "127769",
     "izena": "Gabriel Teodoro",
     "abizena": "Martinelli Silva",
     "denboraldia": 2024,
@@ -9630,8 +9309,7 @@
     "faltak": 40
   },
   {
-    "cardId": "153407-2024",
-    "id": "153407",
+    "apiId": "153407",
     "izena": "Nathan Jerome Chatoyer",
     "abizena": "Butler-Oyedeji",
     "denboraldia": 2024,
@@ -9660,8 +9338,7 @@
     "faltak": 0
   },
   {
-    "cardId": "157052-2024",
-    "id": "157052",
+    "apiId": "157052",
     "izena": "Riccardo",
     "abizena": "Calafiori",
     "denboraldia": 2024,
@@ -9690,8 +9367,7 @@
     "faltak": 29
   },
   {
-    "cardId": "163068-2024",
-    "id": "163068",
+    "apiId": "163068",
     "izena": "Omar",
     "abizena": "Rekik",
     "denboraldia": 2024,
@@ -9720,8 +9396,7 @@
     "faltak": 0
   },
   {
-    "cardId": "169295-2024",
-    "id": "169295",
+    "apiId": "169295",
     "izena": "Karl Jakob",
     "abizena": "Hein",
     "denboraldia": 2024,
@@ -9750,8 +9425,7 @@
     "faltak": 0
   },
   {
-    "cardId": "278074-2024",
-    "id": "278074",
+    "apiId": "278074",
     "izena": "Salah",
     "abizena": "Oulad M'Hand",
     "denboraldia": 2024,
@@ -9780,8 +9454,7 @@
     "faltak": 0
   },
   {
-    "cardId": "283026-2024",
-    "id": "283026",
+    "apiId": "283026",
     "izena": "Mika",
     "abizena": "Miles Biereth",
     "denboraldia": 2024,
@@ -9810,8 +9483,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284463-2024",
-    "id": "284463",
+    "apiId": "284463",
     "izena": "Jack",
     "abizena": "Henry-Francis",
     "denboraldia": 2024,
@@ -9840,8 +9512,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284502-2024",
-    "id": "284502",
+    "apiId": "284502",
     "izena": "James",
     "abizena": "Lannin-Sweet",
     "denboraldia": 2024,
@@ -9870,8 +9541,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284540-2024",
-    "id": "284540",
+    "apiId": "284540",
     "izena": "Mauro",
     "abizena": "Gomes Bandeira",
     "denboraldia": 2024,
@@ -9900,8 +9570,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284557-2024",
-    "id": "284557",
+    "apiId": "284557",
     "izena": "Zane",
     "abizena": "Monlouis",
     "denboraldia": 2024,
@@ -9930,8 +9599,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284571-2024",
-    "id": "284571",
+    "apiId": "284571",
     "izena": "Charles Kwame",
     "abizena": "Sagoe Junior",
     "denboraldia": 2024,
@@ -9960,8 +9628,7 @@
     "faltak": 0
   },
   {
-    "cardId": "309501-2024",
-    "id": "309501",
+    "apiId": "309501",
     "izena": "Amario",
     "abizena": "Cozier-Duberry",
     "denboraldia": 2024,
@@ -9990,8 +9657,7 @@
     "faltak": 0
   },
   {
-    "cardId": "309505-2024",
-    "id": "309505",
+    "apiId": "309505",
     "izena": "Reuell",
     "abizena": "Walters",
     "denboraldia": 2024,
@@ -10020,8 +9686,7 @@
     "faltak": 0
   },
   {
-    "cardId": "309506-2024",
-    "id": "309506",
+    "apiId": "309506",
     "izena": "Josh Noah",
     "abizena": "Lynnford Robinson",
     "denboraldia": 2024,
@@ -10050,8 +9715,7 @@
     "faltak": 0
   },
   {
-    "cardId": "311520-2024",
-    "id": "311520",
+    "apiId": "311520",
     "izena": "Marcus Vinícius",
     "abizena": "Oliveira Alencar",
     "denboraldia": 2024,
@@ -10080,8 +9744,7 @@
     "faltak": 0
   },
   {
-    "cardId": "313229-2024",
-    "id": "313229",
+    "apiId": "313229",
     "izena": "Jimi",
     "abizena": "Gower",
     "denboraldia": 2024,
@@ -10110,8 +9773,7 @@
     "faltak": 0
   },
   {
-    "cardId": "313236-2024",
-    "id": "313236",
+    "apiId": "313236",
     "izena": "Ethan Chidiebere",
     "abizena": "Nwaneri",
     "denboraldia": 2024,
@@ -10140,8 +9802,7 @@
     "faltak": 14
   },
   {
-    "cardId": "313245-2024",
-    "id": "313245",
+    "apiId": "313245",
     "izena": "Myles Anthony",
     "abizena": "Lewis-Skelly",
     "denboraldia": 2024,
@@ -10170,8 +9831,7 @@
     "faltak": 31
   },
   {
-    "cardId": "337933-2024",
-    "id": "337933",
+    "apiId": "337933",
     "izena": "Alexei",
     "abizena": "Rojas Fedorushchenko",
     "denboraldia": 2024,
@@ -10200,8 +9860,7 @@
     "faltak": 0
   },
   {
-    "cardId": "339175-2024",
-    "id": "339175",
+    "apiId": "339175",
     "izena": "Michał",
     "abizena": "Rosiak",
     "denboraldia": 2024,
@@ -10230,8 +9889,7 @@
     "faltak": 0
   },
   {
-    "cardId": "342243-2024",
-    "id": "342243",
+    "apiId": "342243",
     "izena": "Tommy",
     "abizena": "Hogan Setford",
     "denboraldia": 2024,
@@ -10260,8 +9918,7 @@
     "faltak": 0
   },
   {
-    "cardId": "348818-2024",
-    "id": "348818",
+    "apiId": "348818",
     "izena": "Brayden",
     "abizena": "Clarke",
     "denboraldia": 2024,
@@ -10290,8 +9947,7 @@
     "faltak": 0
   },
   {
-    "cardId": "380696-2024",
-    "id": "380696",
+    "apiId": "380696",
     "izena": "Joshua",
     "abizena": "Nichols",
     "denboraldia": 2024,
@@ -10320,8 +9976,7 @@
     "faltak": 0
   },
   {
-    "cardId": "380697-2024",
-    "id": "380697",
+    "apiId": "380697",
     "izena": "Maldini",
     "abizena": "Kacurri",
     "denboraldia": 2024,
@@ -10350,8 +10005,7 @@
     "faltak": 0
   },
   {
-    "cardId": "396206-2024",
-    "id": "396206",
+    "apiId": "396206",
     "izena": "Lucas",
     "abizena": "Martin Nygaard",
     "denboraldia": 2024,
@@ -10380,8 +10034,7 @@
     "faltak": 0
   },
   {
-    "cardId": "402329-2024",
-    "id": "402329",
+    "apiId": "402329",
     "izena": "Ayden",
     "abizena": "Heaven",
     "denboraldia": 2024,
@@ -10410,8 +10063,7 @@
     "faltak": 1
   },
   {
-    "cardId": "407033-2024",
-    "id": "407033",
+    "apiId": "407033",
     "izena": "Ismeal",
     "abizena": "Kabia",
     "denboraldia": 2024,
@@ -10440,8 +10092,7 @@
     "faltak": 0
   },
   {
-    "cardId": "416697-2024",
-    "id": "416697",
+    "apiId": "416697",
     "izena": "Jack",
     "abizena": "Porter",
     "denboraldia": 2024,
@@ -10470,8 +10121,7 @@
     "faltak": 0
   },
   {
-    "cardId": "18-2024",
-    "id": "18",
+    "apiId": "18",
     "izena": "Jadon Malik",
     "abizena": "Sancho",
     "denboraldia": 2024,
@@ -10500,8 +10150,7 @@
     "faltak": 6
   },
   {
-    "cardId": "74-2024",
-    "id": "74",
+    "apiId": "74",
     "izena": "Sofyan",
     "abizena": "Amrabat",
     "denboraldia": 2024,
@@ -10530,8 +10179,7 @@
     "faltak": 0
   },
   {
-    "cardId": "174-2024",
-    "id": "174",
+    "apiId": "174",
     "izena": "Christian",
     "abizena": "Dannemann Eriksen",
     "denboraldia": 2024,
@@ -10560,8 +10208,7 @@
     "faltak": 9
   },
   {
-    "cardId": "526-2024",
-    "id": "526",
+    "apiId": "526",
     "izena": "André",
     "abizena": "Onana Onana",
     "denboraldia": 2024,
@@ -10590,8 +10237,7 @@
     "faltak": 0
   },
   {
-    "cardId": "532-2024",
-    "id": "532",
+    "apiId": "532",
     "izena": "Matthijs",
     "abizena": "de Ligt",
     "denboraldia": 2024,
@@ -10620,8 +10266,7 @@
     "faltak": 23
   },
   {
-    "cardId": "545-2024",
-    "id": "545",
+    "apiId": "545",
     "izena": "Noussair",
     "abizena": "Mazraoui",
     "denboraldia": 2024,
@@ -10650,8 +10295,7 @@
     "faltak": 67
   },
   {
-    "cardId": "547-2024",
-    "id": "547",
+    "apiId": "547",
     "izena": "Donny",
     "abizena": "van de Beek",
     "denboraldia": 2024,
@@ -10680,8 +10324,7 @@
     "faltak": 0
   },
   {
-    "cardId": "739-2024",
-    "id": "739",
+    "apiId": "739",
     "izena": "Sergio",
     "abizena": "Reguilón Rodríguez",
     "denboraldia": 2024,
@@ -10710,8 +10353,7 @@
     "faltak": 0
   },
   {
-    "cardId": "742-2024",
-    "id": "742",
+    "apiId": "742",
     "izena": "Raphaël Xavier",
     "abizena": "Varane",
     "denboraldia": 2024,
@@ -10740,8 +10382,7 @@
     "faltak": 0
   },
   {
-    "cardId": "747-2024",
-    "id": "747",
+    "apiId": "747",
     "izena": "Carlos Henrique",
     "abizena": "Casimiro",
     "denboraldia": 2024,
@@ -10770,8 +10411,7 @@
     "faltak": 31
   },
   {
-    "cardId": "886-2024",
-    "id": "886",
+    "apiId": "886",
     "izena": "José Diogo",
     "abizena": "Dalot Teixeira",
     "denboraldia": 2024,
@@ -10800,8 +10440,7 @@
     "faltak": 62
   },
   {
-    "cardId": "889-2024",
-    "id": "889",
+    "apiId": "889",
     "izena": "Victor Jörgen",
     "abizena": "Nilsson Lindelöf",
     "denboraldia": 2024,
@@ -10830,8 +10469,7 @@
     "faltak": 10
   },
   {
-    "cardId": "891-2024",
-    "id": "891",
+    "apiId": "891",
     "izena": "Luke Paul Hoare",
     "abizena": "Shaw",
     "denboraldia": 2024,
@@ -10860,8 +10498,7 @@
     "faltak": 5
   },
   {
-    "cardId": "897-2024",
-    "id": "897",
+    "apiId": "897",
     "izena": "Mason Will John",
     "abizena": "Greenwood",
     "denboraldia": 2024,
@@ -10890,8 +10527,7 @@
     "faltak": 0
   },
   {
-    "cardId": "903-2024",
-    "id": "903",
+    "apiId": "903",
     "izena": "Scott Francis",
     "abizena": "McTominay",
     "denboraldia": 2024,
@@ -10920,8 +10556,7 @@
     "faltak": 0
   },
   {
-    "cardId": "908-2024",
-    "id": "908",
+    "apiId": "908",
     "izena": "Anthony Jordan",
     "abizena": "Martial",
     "denboraldia": 2024,
@@ -10950,8 +10585,7 @@
     "faltak": 0
   },
   {
-    "cardId": "909-2024",
-    "id": "909",
+    "apiId": "909",
     "izena": "Marcus",
     "abizena": "Rashford",
     "denboraldia": 2024,
@@ -10980,8 +10614,7 @@
     "faltak": 7
   },
   {
-    "cardId": "1165-2024",
-    "id": "1165",
+    "apiId": "1165",
     "izena": "Matheus Santos",
     "abizena": "Carneiro da Cunha",
     "denboraldia": 2024,
@@ -11010,8 +10643,7 @@
     "faltak": 45
   },
   {
-    "cardId": "1485-2024",
-    "id": "1485",
+    "apiId": "1485",
     "izena": "Bruno Miguel",
     "abizena": "Borges Fernandes",
     "denboraldia": 2024,
@@ -11040,8 +10672,7 @@
     "faltak": 53
   },
   {
-    "cardId": "2467-2024",
-    "id": "2467",
+    "apiId": "2467",
     "izena": "Lisandro",
     "abizena": "Martínez",
     "denboraldia": 2024,
@@ -11070,8 +10701,7 @@
     "faltak": 31
   },
   {
-    "cardId": "2931-2024",
-    "id": "2931",
+    "apiId": "2931",
     "izena": "Thomas David",
     "abizena": "Heaton",
     "denboraldia": 2024,
@@ -11100,8 +10730,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2935-2024",
-    "id": "2935",
+    "apiId": "2935",
     "izena": "Jacob Harry",
     "abizena": "Maguire",
     "denboraldia": 2024,
@@ -11130,8 +10759,7 @@
     "faltak": 29
   },
   {
-    "cardId": "9971-2024",
-    "id": "9971",
+    "apiId": "9971",
     "izena": "Antony Matheus",
     "abizena": "dos Santos",
     "denboraldia": 2024,
@@ -11160,8 +10788,7 @@
     "faltak": 3
   },
   {
-    "cardId": "18772-2024",
-    "id": "18772",
+    "apiId": "18772",
     "izena": "Jonathan Grant",
     "abizena": "Evans",
     "denboraldia": 2024,
@@ -11190,8 +10817,7 @@
     "faltak": 6
   },
   {
-    "cardId": "18846-2024",
-    "id": "18846",
+    "apiId": "18846",
     "izena": "Aaron",
     "abizena": "Wan-Bissaka",
     "denboraldia": 2024,
@@ -11220,8 +10846,7 @@
     "faltak": 25
   },
   {
-    "cardId": "19220-2024",
-    "id": "19220",
+    "apiId": "19220",
     "izena": "Mason Tony",
     "abizena": "Mount",
     "denboraldia": 2024,
@@ -11250,8 +10875,7 @@
     "faltak": 20
   },
   {
-    "cardId": "37145-2024",
-    "id": "37145",
+    "apiId": "37145",
     "izena": "Tyrell Johannes Chicco",
     "abizena": "Malacia",
     "denboraldia": 2024,
@@ -11280,8 +10904,7 @@
     "faltak": 6
   },
   {
-    "cardId": "50132-2024",
-    "id": "50132",
+    "apiId": "50132",
     "izena": "Altay",
     "abizena": "Bayındır",
     "denboraldia": 2024,
@@ -11310,8 +10933,7 @@
     "faltak": 0
   },
   {
-    "cardId": "51494-2024",
-    "id": "51494",
+    "apiId": "51494",
     "izena": "Manuel",
     "abizena": "Ugarte Ribeiro",
     "denboraldia": 2024,
@@ -11340,8 +10962,7 @@
     "faltak": 69
   },
   {
-    "cardId": "70078-2024",
-    "id": "70078",
+    "apiId": "70078",
     "izena": "Facundo",
     "abizena": "Pellistri Rebollo",
     "denboraldia": 2024,
@@ -11370,8 +10991,7 @@
     "faltak": 0
   },
   {
-    "cardId": "70100-2024",
-    "id": "70100",
+    "apiId": "70100",
     "izena": "Joshua Orobosa",
     "abizena": "Zirkzee",
     "denboraldia": 2024,
@@ -11400,8 +11020,7 @@
     "faltak": 21
   },
   {
-    "cardId": "153434-2024",
-    "id": "153434",
+    "apiId": "153434",
     "izena": "William Thomas",
     "abizena": "Fish",
     "denboraldia": 2024,
@@ -11430,8 +11049,7 @@
     "faltak": 3
   },
   {
-    "cardId": "157997-2024",
-    "id": "157997",
+    "apiId": "157997",
     "izena": "Amad",
     "abizena": "Diallo Traoré",
     "denboraldia": 2024,
@@ -11460,8 +11078,7 @@
     "faltak": 27
   },
   {
-    "cardId": "163054-2024",
-    "id": "163054",
+    "apiId": "163054",
     "izena": "Shola Maxwell",
     "abizena": "Shoretire",
     "denboraldia": 2024,
@@ -11490,8 +11107,7 @@
     "faltak": 0
   },
   {
-    "cardId": "180560-2024",
-    "id": "180560",
+    "apiId": "180560",
     "izena": "Hannibal",
     "abizena": "Mejbri",
     "denboraldia": 2024,
@@ -11520,8 +11136,7 @@
     "faltak": 2
   },
   {
-    "cardId": "282133-2024",
-    "id": "282133",
+    "apiId": "282133",
     "izena": "Joseph",
     "abizena": "Brennen Hugill",
     "denboraldia": 2024,
@@ -11550,8 +11165,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284242-2024",
-    "id": "284242",
+    "apiId": "284242",
     "izena": "Omari Nathan",
     "abizena": "Forson",
     "denboraldia": 2024,
@@ -11580,8 +11194,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284307-2024",
-    "id": "284307",
+    "apiId": "284307",
     "izena": "Ethan",
     "abizena": "Ennis",
     "denboraldia": 2024,
@@ -11610,8 +11223,7 @@
     "faltak": 1
   },
   {
-    "cardId": "284322-2024",
-    "id": "284322",
+    "apiId": "284322",
     "izena": "Kobbie Boateng",
     "abizena": "Mainoo",
     "denboraldia": 2024,
@@ -11640,8 +11252,7 @@
     "faltak": 33
   },
   {
-    "cardId": "284324-2024",
-    "id": "284324",
+    "apiId": "284324",
     "izena": "Alejandro",
     "abizena": "Garnacho Ferreyra",
     "denboraldia": 2024,
@@ -11670,8 +11281,7 @@
     "faltak": 22
   },
   {
-    "cardId": "284361-2024",
-    "id": "284361",
+    "apiId": "284361",
     "izena": "Radek",
     "abizena": "Vítek",
     "denboraldia": 2024,
@@ -11700,8 +11310,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284363-2024",
-    "id": "284363",
+    "apiId": "284363",
     "izena": "Rhys Joseph",
     "abizena": "Wright Bennett",
     "denboraldia": 2024,
@@ -11730,8 +11339,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284382-2024",
-    "id": "284382",
+    "apiId": "284382",
     "izena": "Dermot William",
     "abizena": "Mee",
     "denboraldia": 2024,
@@ -11760,8 +11368,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284391-2024",
-    "id": "284391",
+    "apiId": "284391",
     "izena": "Sam",
     "abizena": "Murray",
     "denboraldia": 2024,
@@ -11790,8 +11397,7 @@
     "faltak": 0
   },
   {
-    "cardId": "284400-2024",
-    "id": "284400",
+    "apiId": "284400",
     "izena": "Tobias Christopher",
     "abizena": "Collyer",
     "denboraldia": 2024,
@@ -11820,8 +11426,7 @@
     "faltak": 10
   },
   {
-    "cardId": "284539-2024",
-    "id": "284539",
+    "apiId": "284539",
     "izena": "Hubert",
     "abizena": "Graczyk",
     "denboraldia": 2024,
@@ -11850,8 +11455,7 @@
     "faltak": 0
   },
   {
-    "cardId": "288006-2024",
-    "id": "288006",
+    "apiId": "288006",
     "izena": "Rasmus",
     "abizena": "Winther Højlund",
     "denboraldia": 2024,
@@ -11880,8 +11484,7 @@
     "faltak": 29
   },
   {
-    "cardId": "288112-2024",
-    "id": "288112",
+    "apiId": "288112",
     "izena": "Willy",
     "abizena": "Kambwala Ndengushi",
     "denboraldia": 2024,
@@ -11910,8 +11513,7 @@
     "faltak": 0
   },
   {
-    "cardId": "298062-2024",
-    "id": "298062",
+    "apiId": "298062",
     "izena": "Louis",
     "abizena": "Jackson",
     "denboraldia": 2024,
@@ -11940,8 +11542,7 @@
     "faltak": 0
   },
   {
-    "cardId": "303010-2024",
-    "id": "303010",
+    "apiId": "303010",
     "izena": "Daniel",
     "abizena": "Gore",
     "denboraldia": 2024,
@@ -11970,8 +11571,7 @@
     "faltak": 0
   },
   {
-    "cardId": "303016-2024",
-    "id": "303016",
+    "apiId": "303016",
     "izena": "Maximillian",
     "abizena": "Oyedele",
     "denboraldia": 2024,
@@ -12000,8 +11600,7 @@
     "faltak": 0
   },
   {
-    "cardId": "303017-2024",
-    "id": "303017",
+    "apiId": "303017",
     "izena": "Samuel",
     "abizena": "Mather",
     "denboraldia": 2024,
@@ -12030,8 +11629,7 @@
     "faltak": 0
   },
   {
-    "cardId": "328098-2024",
-    "id": "328098",
+    "apiId": "328098",
     "izena": "Habeeb",
     "abizena": "Ogunneye",
     "denboraldia": 2024,
@@ -12060,8 +11658,7 @@
     "faltak": 0
   },
   {
-    "cardId": "328101-2024",
-    "id": "328101",
+    "apiId": "328101",
     "izena": "Tyler",
     "abizena": "Fredricson",
     "denboraldia": 2024,
@@ -12090,8 +11687,7 @@
     "faltak": 0
   },
   {
-    "cardId": "330636-2024",
-    "id": "330636",
+    "apiId": "330636",
     "izena": "Sonny",
     "abizena": "Aljofree",
     "denboraldia": 2024,
@@ -12120,8 +11716,7 @@
     "faltak": 0
   },
   {
-    "cardId": "342970-2024",
-    "id": "342970",
+    "apiId": "342970",
     "izena": "Leny",
     "abizena": "Yoro",
     "denboraldia": 2024,
@@ -12150,8 +11745,7 @@
     "faltak": 20
   },
   {
-    "cardId": "344229-2024",
-    "id": "344229",
+    "apiId": "344229",
     "izena": "Jack Lee",
     "abizena": "Moorhouse",
     "denboraldia": 2024,
@@ -12180,8 +11774,7 @@
     "faltak": 0
   },
   {
-    "cardId": "362270-2024",
-    "id": "362270",
+    "apiId": "362270",
     "izena": "Ethan Joseph",
     "abizena": "Wheatley",
     "denboraldia": 2024,
@@ -12210,8 +11803,7 @@
     "faltak": 0
   },
   {
-    "cardId": "365664-2024",
-    "id": "365664",
+    "apiId": "365664",
     "izena": "Ethan",
     "abizena": "Williams",
     "denboraldia": 2024,
@@ -12240,8 +11832,7 @@
     "faltak": 0
   },
   {
-    "cardId": "378981-2024",
-    "id": "378981",
+    "apiId": "378981",
     "izena": "Elyh",
     "abizena": "Harrison",
     "denboraldia": 2024,
@@ -12270,8 +11861,7 @@
     "faltak": 0
   },
   {
-    "cardId": "9-2024",
-    "id": "9",
+    "apiId": "9",
     "izena": "Achraf",
     "abizena": "Hakimi Mouh",
     "denboraldia": 2024,
@@ -12300,8 +11890,7 @@
     "faltak": 54
   },
   {
-    "cardId": "33-2024",
-    "id": "33",
+    "apiId": "33",
     "izena": "Lucas François Bernard",
     "abizena": "Hernández",
     "denboraldia": 2024,
@@ -12330,8 +11919,7 @@
     "faltak": 11
   },
   {
-    "cardId": "153-2024",
-    "id": "153",
+    "apiId": "153",
     "izena": "Masour Ousmane",
     "abizena": "Dembélé",
     "denboraldia": 2024,
@@ -12360,8 +11948,7 @@
     "faltak": 23
   },
   {
-    "cardId": "198-2024",
-    "id": "198",
+    "apiId": "198",
     "izena": "Milan",
     "abizena": "Škriniar",
     "denboraldia": 2024,
@@ -12390,8 +11977,7 @@
     "faltak": 4
   },
   {
-    "cardId": "257-2024",
-    "id": "257",
+    "apiId": "257",
     "izena": "Marcos",
     "abizena": "Aoás Corrêa",
     "denboraldia": 2024,
@@ -12420,8 +12006,7 @@
     "faltak": 29
   },
   {
-    "cardId": "258-2024",
-    "id": "258",
+    "apiId": "258",
     "izena": "Juan",
     "abizena": "Bernat Velasco",
     "denboraldia": 2024,
@@ -12450,8 +12035,7 @@
     "faltak": 0
   },
   {
-    "cardId": "260-2024",
-    "id": "260",
+    "apiId": "260",
     "izena": "Colin",
     "abizena": "Obasanya Dagba",
     "denboraldia": 2024,
@@ -12480,8 +12064,7 @@
     "faltak": 0
   },
   {
-    "cardId": "262-2024",
-    "id": "262",
+    "apiId": "262",
     "izena": "Presnel",
     "abizena": "Kimpembe",
     "denboraldia": 2024,
@@ -12510,8 +12093,7 @@
     "faltak": 2
   },
   {
-    "cardId": "263-2024",
-    "id": "263",
+    "apiId": "263",
     "izena": "Layvin Marc",
     "abizena": "Kurzawa",
     "denboraldia": 2024,
@@ -12540,8 +12122,7 @@
     "faltak": 0
   },
   {
-    "cardId": "328-2024",
-    "id": "328",
+    "apiId": "328",
     "izena": "Fabián",
     "abizena": "Ruiz Peña",
     "denboraldia": 2024,
@@ -12570,8 +12151,7 @@
     "faltak": 15
   },
   {
-    "cardId": "381-2024",
-    "id": "381",
+    "apiId": "381",
     "izena": "Danilo Luís Hélio",
     "abizena": "Pereira",
     "denboraldia": 2024,
@@ -12600,8 +12180,7 @@
     "faltak": 0
   },
   {
-    "cardId": "483-2024",
-    "id": "483",
+    "apiId": "483",
     "izena": "Khvicha",
     "abizena": "Kvaratskhelia",
     "denboraldia": 2024,
@@ -12630,8 +12209,7 @@
     "faltak": 20
   },
   {
-    "cardId": "513-2024",
-    "id": "513",
+    "apiId": "513",
     "izena": "Renato Júnior",
     "abizena": "Luz Sanches",
     "denboraldia": 2024,
@@ -12660,8 +12238,7 @@
     "faltak": 1
   },
   {
-    "cardId": "731-2024",
-    "id": "731",
+    "apiId": "731",
     "izena": "Keylor Antonio",
     "abizena": "Navas Gamboa",
     "denboraldia": 2024,
@@ -12690,8 +12267,7 @@
     "faltak": 0
   },
   {
-    "cardId": "746-2024",
-    "id": "746",
+    "apiId": "746",
     "izena": "Marco",
     "abizena": "Asensio Willemsen",
     "denboraldia": 2024,
@@ -12720,8 +12296,7 @@
     "faltak": 3
   },
   {
-    "cardId": "927-2024",
-    "id": "927",
+    "apiId": "927",
     "izena": "Kang-In",
     "abizena": "Lee",
     "denboraldia": 2024,
@@ -12750,8 +12325,7 @@
     "faltak": 29
   },
   {
-    "cardId": "930-2024",
-    "id": "930",
+    "apiId": "930",
     "izena": "Carlos",
     "abizena": "Soler Barragán",
     "denboraldia": 2024,
@@ -12780,8 +12354,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1146-2024",
-    "id": "1146",
+    "apiId": "1146",
     "izena": "Nordi",
     "abizena": "Mukiele Mulere",
     "denboraldia": 2024,
@@ -12810,8 +12383,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1622-2024",
-    "id": "1622",
+    "apiId": "1622",
     "izena": "Gianluigi",
     "abizena": "Donnarumma",
     "denboraldia": 2024,
@@ -12840,8 +12412,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2068-2024",
-    "id": "2068",
+    "apiId": "2068",
     "izena": "Matvey",
     "abizena": "Safonov",
     "denboraldia": 2024,
@@ -12870,8 +12441,7 @@
     "faltak": 1
   },
   {
-    "cardId": "16367-2024",
-    "id": "16367",
+    "apiId": "16367",
     "izena": "Willian Joel",
     "abizena": "Pacho Tenorio",
     "denboraldia": 2024,
@@ -12900,8 +12470,7 @@
     "faltak": 40
   },
   {
-    "cardId": "19014-2024",
-    "id": "19014",
+    "apiId": "19014",
     "izena": "Sergio",
     "abizena": "Rico González",
     "denboraldia": 2024,
@@ -12930,8 +12499,7 @@
     "faltak": 0
   },
   {
-    "cardId": "20568-2024",
-    "id": "20568",
+    "apiId": "20568",
     "izena": "Alexandre",
     "abizena": "Letellier",
     "denboraldia": 2024,
@@ -12960,8 +12528,7 @@
     "faltak": 0
   },
   {
-    "cardId": "21104-2024",
-    "id": "21104",
+    "apiId": "21104",
     "izena": "Randal",
     "abizena": "Kolo Muani",
     "denboraldia": 2024,
@@ -12990,8 +12557,7 @@
     "faltak": 9
   },
   {
-    "cardId": "41585-2024",
-    "id": "41585",
+    "apiId": "41585",
     "izena": "Gonçalo",
     "abizena": "Matias Ramos",
     "denboraldia": 2024,
@@ -13020,8 +12586,7 @@
     "faltak": 13
   },
   {
-    "cardId": "128384-2024",
-    "id": "128384",
+    "apiId": "128384",
     "izena": "Vítor",
     "abizena": "Machado Ferreira",
     "denboraldia": 2024,
@@ -13050,8 +12615,7 @@
     "faltak": 16
   },
   {
-    "cardId": "161904-2024",
-    "id": "161904",
+    "apiId": "161904",
     "izena": "Bradley",
     "abizena": "Barcola",
     "denboraldia": 2024,
@@ -13080,8 +12644,7 @@
     "faltak": 41
   },
   {
-    "cardId": "162016-2024",
-    "id": "162016",
+    "apiId": "162016",
     "izena": "Xavier Quentin Shay",
     "abizena": "Simons",
     "denboraldia": 2024,
@@ -13110,8 +12673,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162453-2024",
-    "id": "162453",
+    "apiId": "162453",
     "izena": "Lucas",
     "abizena": "Chevalier",
     "denboraldia": 2024,
@@ -13140,8 +12702,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162473-2024",
-    "id": "162473",
+    "apiId": "162473",
     "izena": "Arnau",
     "abizena": "Tenas Ureña",
     "denboraldia": 2024,
@@ -13170,8 +12731,7 @@
     "faltak": 0
   },
   {
-    "cardId": "198398-2024",
-    "id": "198398",
+    "apiId": "198398",
     "izena": "Lucas Michel Daniel",
     "abizena": "Lavallée",
     "denboraldia": 2024,
@@ -13200,8 +12760,7 @@
     "faltak": 0
   },
   {
-    "cardId": "263482-2024",
-    "id": "263482",
+    "apiId": "263482",
     "izena": "Nuno Alexandre",
     "abizena": "Tavares Mendes",
     "denboraldia": 2024,
@@ -13230,8 +12789,7 @@
     "faltak": 36
   },
   {
-    "cardId": "307835-2024",
-    "id": "307835",
+    "apiId": "307835",
     "izena": "Lucas",
     "abizena": "Lopes Beraldo",
     "denboraldia": 2024,
@@ -13260,8 +12818,7 @@
     "faltak": 24
   },
   {
-    "cardId": "310196-2024",
-    "id": "310196",
+    "apiId": "310196",
     "izena": "Ismaël Seifallah",
     "abizena": "Gharbi",
     "denboraldia": 2024,
@@ -13290,8 +12847,7 @@
     "faltak": 0
   },
   {
-    "cardId": "311083-2024",
-    "id": "311083",
+    "apiId": "311083",
     "izena": "Cher",
     "abizena": "Ndour",
     "denboraldia": 2024,
@@ -13320,8 +12876,7 @@
     "faltak": 0
   },
   {
-    "cardId": "335051-2024",
-    "id": "335051",
+    "apiId": "335051",
     "izena": "João Pedro",
     "abizena": "Gonçalves Neves",
     "denboraldia": 2024,
@@ -13350,8 +12905,7 @@
     "faltak": 48
   },
   {
-    "cardId": "336561-2024",
-    "id": "336561",
+    "apiId": "336561",
     "izena": "Ayman",
     "abizena": "Kari",
     "denboraldia": 2024,
@@ -13380,8 +12934,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336657-2024",
-    "id": "336657",
+    "apiId": "336657",
     "izena": "Warren",
     "abizena": "Zaïre-Emery",
     "denboraldia": 2024,
@@ -13410,8 +12963,7 @@
     "faltak": 32
   },
   {
-    "cardId": "338856-2024",
-    "id": "338856",
+    "apiId": "338856",
     "izena": "Pascal Noha",
     "abizena": "Lemina",
     "denboraldia": 2024,
@@ -13440,8 +12992,7 @@
     "faltak": 0
   },
   {
-    "cardId": "343027-2024",
-    "id": "343027",
+    "apiId": "343027",
     "izena": "Désiré",
     "abizena": "Doué",
     "denboraldia": 2024,
@@ -13470,8 +13021,7 @@
     "faltak": 50
   },
   {
-    "cardId": "349189-2024",
-    "id": "349189",
+    "apiId": "349189",
     "izena": "Louis Moise",
     "abizena": "Nascimento Mouquet",
     "denboraldia": 2024,
@@ -13500,8 +13050,7 @@
     "faltak": 0
   },
   {
-    "cardId": "386275-2024",
-    "id": "386275",
+    "apiId": "386275",
     "izena": "Ilyes",
     "abizena": "Housni",
     "denboraldia": 2024,
@@ -13530,8 +13079,7 @@
     "faltak": 0
   },
   {
-    "cardId": "386285-2024",
-    "id": "386285",
+    "apiId": "386285",
     "izena": "Yoram",
     "abizena": "Zague",
     "denboraldia": 2024,
@@ -13560,8 +13108,7 @@
     "faltak": 6
   },
   {
-    "cardId": "386287-2024",
-    "id": "386287",
+    "apiId": "386287",
     "izena": "Ethan",
     "abizena": "Mbappé Lottin",
     "denboraldia": 2024,
@@ -13590,8 +13137,7 @@
     "faltak": 0
   },
   {
-    "cardId": "409215-2024",
-    "id": "409215",
+    "apiId": "409215",
     "izena": "Kouakou Joane",
     "abizena": "Gadou",
     "denboraldia": 2024,
@@ -13620,8 +13166,7 @@
     "faltak": 0
   },
   {
-    "cardId": "409216-2024",
-    "id": "409216",
+    "apiId": "409216",
     "izena": "Senny",
     "abizena": "Mayulu",
     "denboraldia": 2024,
@@ -13650,8 +13195,7 @@
     "faltak": 30
   },
   {
-    "cardId": "409217-2024",
-    "id": "409217",
+    "apiId": "409217",
     "izena": "Serif",
     "abizena": "Nhaga",
     "denboraldia": 2024,
@@ -13680,8 +13224,7 @@
     "faltak": 0
   },
   {
-    "cardId": "415089-2024",
-    "id": "415089",
+    "apiId": "415089",
     "izena": "Gabriel Silva",
     "abizena": "Moscardo de Salles",
     "denboraldia": 2024,
@@ -13710,8 +13253,7 @@
     "faltak": 1
   },
   {
-    "cardId": "441284-2024",
-    "id": "441284",
+    "apiId": "441284",
     "izena": "Naoufel",
     "abizena": "El Hannach",
     "denboraldia": 2024,
@@ -13740,8 +13282,7 @@
     "faltak": 0
   },
   {
-    "cardId": "446249-2024",
-    "id": "446249",
+    "apiId": "446249",
     "izena": "Ibrahim",
     "abizena": "Mbaye",
     "denboraldia": 2024,
@@ -13770,8 +13311,7 @@
     "faltak": 6
   },
   {
-    "cardId": "471107-2024",
-    "id": "471107",
+    "apiId": "471107",
     "izena": "Quentin",
     "abizena": "Ndjantou Mbitcha",
     "denboraldia": 2024,
@@ -13800,8 +13340,7 @@
     "faltak": 0
   },
   {
-    "cardId": "491103-2024",
-    "id": "491103",
+    "apiId": "491103",
     "izena": "Axel",
     "abizena": "Tape-Kobrissa",
     "denboraldia": 2024,
@@ -13830,8 +13369,7 @@
     "faltak": 2
   },
   {
-    "cardId": "493026-2024",
-    "id": "493026",
+    "apiId": "493026",
     "izena": "Noham",
     "abizena": "Kamara",
     "denboraldia": 2024,
@@ -13860,8 +13398,7 @@
     "faltak": 0
   },
   {
-    "cardId": "493032-2024",
-    "id": "493032",
+    "apiId": "493032",
     "izena": "Wassim",
     "abizena": "Slama",
     "denboraldia": 2024,
@@ -13890,8 +13427,7 @@
     "faltak": 0
   },
   {
-    "cardId": "8-2024",
-    "id": "8",
+    "apiId": "8",
     "izena": "Raphaël Adelino José",
     "abizena": "Guerreiro",
     "denboraldia": 2024,
@@ -13920,8 +13456,7 @@
     "faltak": 11
   },
   {
-    "cardId": "175-2024",
-    "id": "175",
+    "apiId": "175",
     "izena": "Eric Jeremy Edgar",
     "abizena": "Dier",
     "denboraldia": 2024,
@@ -13950,8 +13485,7 @@
     "faltak": 22
   },
   {
-    "cardId": "184-2024",
-    "id": "184",
+    "apiId": "184",
     "izena": "Harry Edward",
     "abizena": "Kane",
     "denboraldia": 2024,
@@ -13980,8 +13514,7 @@
     "faltak": 20
   },
   {
-    "cardId": "275-2024",
-    "id": "275",
+    "apiId": "275",
     "izena": "Eric Maxim",
     "abizena": "Choupo-Moting",
     "denboraldia": 2024,
@@ -14010,8 +13543,7 @@
     "faltak": 0
   },
   {
-    "cardId": "399-2024",
-    "id": "399",
+    "apiId": "399",
     "izena": "Alexander",
     "abizena": "Nübel",
     "denboraldia": 2024,
@@ -14040,8 +13572,7 @@
     "faltak": 0
   },
   {
-    "cardId": "497-2024",
-    "id": "497",
+    "apiId": "497",
     "izena": "Manuel Peter",
     "abizena": "Neuer",
     "denboraldia": 2024,
@@ -14070,8 +13601,7 @@
     "faltak": 1
   },
   {
-    "cardId": "498-2024",
-    "id": "498",
+    "apiId": "498",
     "izena": "Sven",
     "abizena": "Ulreich",
     "denboraldia": 2024,
@@ -14100,8 +13630,7 @@
     "faltak": 0
   },
   {
-    "cardId": "502-2024",
-    "id": "502",
+    "apiId": "502",
     "izena": "Joshua Walter",
     "abizena": "Kimmich",
     "denboraldia": 2024,
@@ -14130,8 +13659,7 @@
     "faltak": 22
   },
   {
-    "cardId": "508-2024",
-    "id": "508",
+    "apiId": "508",
     "izena": "Kingsley Junior",
     "abizena": "Coman",
     "denboraldia": 2024,
@@ -14160,8 +13688,7 @@
     "faltak": 19
   },
   {
-    "cardId": "509-2024",
-    "id": "509",
+    "apiId": "509",
     "izena": "Alphonso Boyle",
     "abizena": "Davies",
     "denboraldia": 2024,
@@ -14190,8 +13717,7 @@
     "faltak": 13
   },
   {
-    "cardId": "510-2024",
-    "id": "510",
+    "apiId": "510",
     "izena": "Serge David",
     "abizena": "Gnabry",
     "denboraldia": 2024,
@@ -14220,8 +13746,7 @@
     "faltak": 26
   },
   {
-    "cardId": "511-2024",
-    "id": "511",
+    "apiId": "511",
     "izena": "Leon Christoph",
     "abizena": "Goretzka",
     "denboraldia": 2024,
@@ -14250,8 +13775,7 @@
     "faltak": 26
   },
   {
-    "cardId": "522-2024",
-    "id": "522",
+    "apiId": "522",
     "izena": "Thomas",
     "abizena": "Müller",
     "denboraldia": 2024,
@@ -14280,8 +13804,7 @@
     "faltak": 21
   },
   {
-    "cardId": "644-2024",
-    "id": "644",
+    "apiId": "644",
     "izena": "Leroy Aziz",
     "abizena": "Sané",
     "denboraldia": 2024,
@@ -14310,8 +13833,7 @@
     "faltak": 24
   },
   {
-    "cardId": "972-2024",
-    "id": "972",
+    "apiId": "972",
     "izena": "Jonathan",
     "abizena": "Glao Tah",
     "denboraldia": 2024,
@@ -14340,8 +13862,7 @@
     "faltak": 24
   },
   {
-    "cardId": "1149-2024",
-    "id": "1149",
+    "apiId": "1149",
     "izena": "Dayotchanculle Oswald",
     "abizena": "Upamecano",
     "denboraldia": 2024,
@@ -14370,8 +13891,7 @@
     "faltak": 27
   },
   {
-    "cardId": "1157-2024",
-    "id": "1157",
+    "apiId": "1157",
     "izena": "Konrad",
     "abizena": "Laimer",
     "denboraldia": 2024,
@@ -14400,8 +13920,7 @@
     "faltak": 53
   },
   {
-    "cardId": "1915-2024",
-    "id": "1915",
+    "apiId": "1915",
     "izena": "Bouna Junior",
     "abizena": "Sarr",
     "denboraldia": 2024,
@@ -14430,8 +13949,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2195-2024",
-    "id": "2195",
+    "apiId": "2195",
     "izena": "Sacha",
     "abizena": "Boey",
     "denboraldia": 2024,
@@ -14460,8 +13978,7 @@
     "faltak": 10
   },
   {
-    "cardId": "2897-2024",
-    "id": "2897",
+    "apiId": "2897",
     "izena": "Min-Jae",
     "abizena": "Kim",
     "denboraldia": 2024,
@@ -14490,8 +14007,7 @@
     "faltak": 35
   },
   {
-    "cardId": "19617-2024",
-    "id": "19617",
+    "apiId": "19617",
     "izena": "Michael Akpovie",
     "abizena": "Olise",
     "denboraldia": 2024,
@@ -14520,8 +14036,7 @@
     "faltak": 37
   },
   {
-    "cardId": "32893-2024",
-    "id": "32893",
+    "apiId": "32893",
     "izena": "Hiroki",
     "abizena": "Ito",
     "denboraldia": 2024,
@@ -14550,8 +14065,7 @@
     "faltak": 3
   },
   {
-    "cardId": "41104-2024",
-    "id": "41104",
+    "apiId": "41104",
     "izena": "João Maria",
     "abizena": "Lobo Alves Palhinha Gonçalves",
     "denboraldia": 2024,
@@ -14580,8 +14094,7 @@
     "faltak": 16
   },
   {
-    "cardId": "125171-2024",
-    "id": "125171",
+    "apiId": "125171",
     "izena": "Josip",
     "abizena": "Stanišić",
     "denboraldia": 2024,
@@ -14610,8 +14123,7 @@
     "faltak": 4
   },
   {
-    "cardId": "126530-2024",
-    "id": "126530",
+    "apiId": "126530",
     "izena": "Daniel",
     "abizena": "Peretz",
     "denboraldia": 2024,
@@ -14640,8 +14152,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162037-2024",
-    "id": "162037",
+    "apiId": "162037",
     "izena": "Malik Leon",
     "abizena": "Tillman",
     "denboraldia": 2024,
@@ -14670,8 +14181,7 @@
     "faltak": 0
   },
   {
-    "cardId": "181812-2024",
-    "id": "181812",
+    "apiId": "181812",
     "izena": "Jamal",
     "abizena": "Musiala",
     "denboraldia": 2024,
@@ -14700,8 +14210,7 @@
     "faltak": 27
   },
   {
-    "cardId": "203331-2024",
-    "id": "203331",
+    "apiId": "203331",
     "izena": "Johannes",
     "abizena": "Schenk",
     "denboraldia": 2024,
@@ -14730,8 +14239,7 @@
     "faltak": 0
   },
   {
-    "cardId": "203332-2024",
-    "id": "203332",
+    "apiId": "203332",
     "izena": "Luca",
     "abizena": "Denk",
     "denboraldia": 2024,
@@ -14760,8 +14268,7 @@
     "faltak": 0
   },
   {
-    "cardId": "203376-2024",
-    "id": "203376",
+    "apiId": "203376",
     "izena": "Jonas Kurt",
     "abizena": "Urbig",
     "denboraldia": 2024,
@@ -14790,8 +14297,7 @@
     "faltak": 0
   },
   {
-    "cardId": "270510-2024",
-    "id": "270510",
+    "apiId": "270510",
     "izena": "Mathys Henri",
     "abizena": "Tel",
     "denboraldia": 2024,
@@ -14820,8 +14326,7 @@
     "faltak": 14
   },
   {
-    "cardId": "280334-2024",
-    "id": "280334",
+    "apiId": "280334",
     "izena": "Gabriel",
     "abizena": "Vidović",
     "denboraldia": 2024,
@@ -14850,8 +14355,7 @@
     "faltak": 0
   },
   {
-    "cardId": "280335-2024",
-    "id": "280335",
+    "apiId": "280335",
     "izena": "Frans",
     "abizena": "Krätzig",
     "denboraldia": 2024,
@@ -14880,8 +14384,7 @@
     "faltak": 0
   },
   {
-    "cardId": "280339-2024",
-    "id": "280339",
+    "apiId": "280339",
     "izena": "Armindo",
     "abizena": "Sieb",
     "denboraldia": 2024,
@@ -14910,8 +14413,7 @@
     "faltak": 14
   },
   {
-    "cardId": "280429-2024",
-    "id": "280429",
+    "apiId": "280429",
     "izena": "Tom Ritzy",
     "abizena": "Hülsmann",
     "denboraldia": 2024,
@@ -14940,8 +14442,7 @@
     "faltak": 0
   },
   {
-    "cardId": "286639-2024",
-    "id": "286639",
+    "apiId": "286639",
     "izena": "Bryan",
     "abizena": "Zaragoza Martínez",
     "denboraldia": 2024,
@@ -14970,8 +14471,7 @@
     "faltak": 0
   },
   {
-    "cardId": "306615-2024",
-    "id": "306615",
+    "apiId": "306615",
     "izena": "Taichi",
     "abizena": "Fukui",
     "denboraldia": 2024,
@@ -15000,8 +14500,7 @@
     "faltak": 0
   },
   {
-    "cardId": "314226-2024",
-    "id": "314226",
+    "apiId": "314226",
     "izena": "Lovro",
     "abizena": "Zvonarek",
     "denboraldia": 2024,
@@ -15030,8 +14529,7 @@
     "faltak": 0
   },
   {
-    "cardId": "322507-2024",
-    "id": "322507",
+    "apiId": "322507",
     "izena": "Justin Pascal",
     "abizena": "Janitzek",
     "denboraldia": 2024,
@@ -15060,8 +14558,7 @@
     "faltak": 0
   },
   {
-    "cardId": "325975-2024",
-    "id": "325975",
+    "apiId": "325975",
     "izena": "Tom",
     "abizena": "Bischof",
     "denboraldia": 2024,
@@ -15090,8 +14587,7 @@
     "faltak": 46
   },
   {
-    "cardId": "327895-2024",
-    "id": "327895",
+    "apiId": "327895",
     "izena": "Paul",
     "abizena": "Wanner",
     "denboraldia": 2024,
@@ -15120,8 +14616,7 @@
     "faltak": 0
   },
   {
-    "cardId": "327897-2024",
-    "id": "327897",
+    "apiId": "327897",
     "izena": "Arijon",
     "abizena": "Ibrahimović",
     "denboraldia": 2024,
@@ -15150,8 +14645,7 @@
     "faltak": 0
   },
   {
-    "cardId": "328033-2024",
-    "id": "328033",
+    "apiId": "328033",
     "izena": "Aleksandar",
     "abizena": "Pavlović",
     "denboraldia": 2024,
@@ -15180,8 +14674,7 @@
     "faltak": 28
   },
   {
-    "cardId": "328037-2024",
-    "id": "328037",
+    "apiId": "328037",
     "izena": "Liam",
     "abizena": "Morrison",
     "denboraldia": 2024,
@@ -15210,8 +14703,7 @@
     "faltak": 0
   },
   {
-    "cardId": "330612-2024",
-    "id": "330612",
+    "apiId": "330612",
     "izena": "Tarek",
     "abizena": "Buchmann",
     "denboraldia": 2024,
@@ -15240,8 +14732,7 @@
     "faltak": 0
   },
   {
-    "cardId": "338014-2024",
-    "id": "338014",
+    "apiId": "338014",
     "izena": "Nestory",
     "abizena": "Irankunda",
     "denboraldia": 2024,
@@ -15270,8 +14761,7 @@
     "faltak": 0
   },
   {
-    "cardId": "338947-2024",
-    "id": "338947",
+    "apiId": "338947",
     "izena": "Olof Matteo",
     "abizena": "Perez Vinlöf",
     "denboraldia": 2024,
@@ -15300,8 +14790,7 @@
     "faltak": 0
   },
   {
-    "cardId": "342170-2024",
-    "id": "342170",
+    "apiId": "342170",
     "izena": "Maurice",
     "abizena": "Krattenmacher",
     "denboraldia": 2024,
@@ -15330,8 +14819,7 @@
     "faltak": 0
   },
   {
-    "cardId": "342171-2024",
-    "id": "342171",
+    "apiId": "342171",
     "izena": "Noël",
     "abizena": "Aséko Nkili",
     "denboraldia": 2024,
@@ -15360,8 +14848,7 @@
     "faltak": 0
   },
   {
-    "cardId": "344290-2024",
-    "id": "344290",
+    "apiId": "344290",
     "izena": "Max",
     "abizena": "Schmitt",
     "denboraldia": 2024,
@@ -15390,8 +14877,7 @@
     "faltak": 0
   },
   {
-    "cardId": "354754-2024",
-    "id": "354754",
+    "apiId": "354754",
     "izena": "Jonathan",
     "abizena": "Asp Jensen",
     "denboraldia": 2024,
@@ -15420,8 +14906,7 @@
     "faltak": 0
   },
   {
-    "cardId": "356353-2024",
-    "id": "356353",
+    "apiId": "356353",
     "izena": "Vincent",
     "abizena": "Manuba",
     "denboraldia": 2024,
@@ -15450,8 +14935,7 @@
     "faltak": 0
   },
   {
-    "cardId": "366062-2024",
-    "id": "366062",
+    "apiId": "366062",
     "izena": "Benedikt",
     "abizena": "Wimmer",
     "denboraldia": 2024,
@@ -15480,8 +14964,7 @@
     "faltak": 0
   },
   {
-    "cardId": "380625-2024",
-    "id": "380625",
+    "apiId": "380625",
     "izena": "Grayson",
     "abizena": "Dettoni",
     "denboraldia": 2024,
@@ -15510,8 +14993,7 @@
     "faltak": 0
   },
   {
-    "cardId": "380626-2024",
-    "id": "380626",
+    "apiId": "380626",
     "izena": "Max",
     "abizena": "Scholze",
     "denboraldia": 2024,
@@ -15540,8 +15022,7 @@
     "faltak": 0
   },
   {
-    "cardId": "394664-2024",
-    "id": "394664",
+    "apiId": "394664",
     "izena": "Maximilian",
     "abizena": "Hennig",
     "denboraldia": 2024,
@@ -15570,8 +15051,7 @@
     "faltak": 0
   },
   {
-    "cardId": "411755-2024",
-    "id": "411755",
+    "apiId": "411755",
     "izena": "Anthony",
     "abizena": "Pavlešić",
     "denboraldia": 2024,
@@ -15600,8 +15080,7 @@
     "faltak": 0
   },
   {
-    "cardId": "412700-2024",
-    "id": "412700",
+    "apiId": "412700",
     "izena": "Javier",
     "abizena": "Fernández González",
     "denboraldia": 2024,
@@ -15630,8 +15109,7 @@
     "faltak": 0
   },
   {
-    "cardId": "17-2024",
-    "id": "17",
+    "apiId": "17",
     "izena": "Christian Mate",
     "abizena": "Pulišić",
     "denboraldia": 2024,
@@ -15660,8 +15138,7 @@
     "faltak": 30
   },
   {
-    "cardId": "105-2024",
-    "id": "105",
+    "apiId": "105",
     "izena": "Fodé",
     "abizena": "Ballo-Touré",
     "denboraldia": 2024,
@@ -15690,8 +15167,7 @@
     "faltak": 0
   },
   {
-    "cardId": "305-2024",
-    "id": "305",
+    "apiId": "305",
     "izena": "Divock",
     "abizena": "Okoth Origi",
     "denboraldia": 2024,
@@ -15720,8 +15196,7 @@
     "faltak": 0
   },
   {
-    "cardId": "765-2024",
-    "id": "765",
+    "apiId": "765",
     "izena": "Antonio",
     "abizena": "Mirante",
     "denboraldia": 2024,
@@ -15750,8 +15225,7 @@
     "faltak": 0
   },
   {
-    "cardId": "769-2024",
-    "id": "769",
+    "apiId": "769",
     "izena": "Alessandro",
     "abizena": "Florenzi",
     "denboraldia": 2024,
@@ -15780,8 +15254,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1265-2024",
-    "id": "1265",
+    "apiId": "1265",
     "izena": "Yacine Zinedine",
     "abizena": "Adli",
     "denboraldia": 2024,
@@ -15810,8 +15283,7 @@
     "faltak": 9
   },
   {
-    "cardId": "1417-2024",
-    "id": "1417",
+    "apiId": "1417",
     "izena": "Alexis Jesse",
     "abizena": "Saelemaekers",
     "denboraldia": 2024,
@@ -15840,8 +15312,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1566-2024",
-    "id": "1566",
+    "apiId": "1566",
     "izena": "Emerson Aparecido",
     "abizena": "Leite de Souza Júnior",
     "denboraldia": 2024,
@@ -15870,8 +15341,7 @@
     "faltak": 37
   },
   {
-    "cardId": "1627-2024",
-    "id": "1627",
+    "apiId": "1627",
     "izena": "Davide",
     "abizena": "Calabria",
     "denboraldia": 2024,
@@ -15900,8 +15370,7 @@
     "faltak": 12
   },
   {
-    "cardId": "1628-2024",
-    "id": "1628",
+    "apiId": "1628",
     "izena": "Mattia",
     "abizena": "Caldara",
     "denboraldia": 2024,
@@ -15930,8 +15399,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1696-2024",
-    "id": "1696",
+    "apiId": "1696",
     "izena": "Samuel Chimerenka",
     "abizena": "Chukwueze",
     "denboraldia": 2024,
@@ -15960,8 +15428,7 @@
     "faltak": 6
   },
   {
-    "cardId": "1828-2024",
-    "id": "1828",
+    "apiId": "1828",
     "izena": "Luka",
     "abizena": "Jović",
     "denboraldia": 2024,
@@ -15990,8 +15457,7 @@
     "faltak": 4
   },
   {
-    "cardId": "2045-2024",
-    "id": "2045",
+    "apiId": "2045",
     "izena": "Simon",
     "abizena": "Thorup Kjær",
     "denboraldia": 2024,
@@ -16020,8 +15486,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2292-2024",
-    "id": "2292",
+    "apiId": "2292",
     "izena": "Ruben Ira",
     "abizena": "Loftus-Cheek",
     "denboraldia": 2024,
@@ -16050,8 +15515,7 @@
     "faltak": 27
   },
   {
-    "cardId": "2295-2024",
-    "id": "2295",
+    "apiId": "2295",
     "izena": "Olivier Jonathan",
     "abizena": "Giroud",
     "denboraldia": 2024,
@@ -16080,8 +15544,7 @@
     "faltak": 0
   },
   {
-    "cardId": "3173-2024",
-    "id": "3173",
+    "apiId": "3173",
     "izena": "Ismaël",
     "abizena": "Bennacer",
     "denboraldia": 2024,
@@ -16110,8 +15573,7 @@
     "faltak": 7
   },
   {
-    "cardId": "19194-2024",
-    "id": "19194",
+    "apiId": "19194",
     "izena": "Tammy",
     "abizena": "Bakumo-Abraham",
     "denboraldia": 2024,
@@ -16140,8 +15602,7 @@
     "faltak": 30
   },
   {
-    "cardId": "19209-2024",
-    "id": "19209",
+    "apiId": "19209",
     "izena": "Oluwafikayomi Oluwadamilola",
     "abizena": "Tomori",
     "denboraldia": 2024,
@@ -16170,8 +15631,7 @@
     "faltak": 24
   },
   {
-    "cardId": "22221-2024",
-    "id": "22221",
+    "apiId": "22221",
     "izena": "Mike Peterson",
     "abizena": "Maignan",
     "denboraldia": 2024,
@@ -16200,8 +15660,7 @@
     "faltak": 1
   },
   {
-    "cardId": "22236-2024",
-    "id": "22236",
+    "apiId": "22236",
     "izena": "Rafael Alexandre",
     "abizena": "da Conceição Leão",
     "denboraldia": 2024,
@@ -16230,8 +15689,7 @@
     "faltak": 30
   },
   {
-    "cardId": "22254-2024",
-    "id": "22254",
+    "apiId": "22254",
     "izena": "Youssouf",
     "abizena": "Fofana",
     "denboraldia": 2024,
@@ -16260,8 +15718,7 @@
     "faltak": 47
   },
   {
-    "cardId": "30394-2024",
-    "id": "30394",
+    "apiId": "30394",
     "izena": "Pietro",
     "abizena": "Terracciano",
     "denboraldia": 2024,
@@ -16290,8 +15747,7 @@
     "faltak": 0
   },
   {
-    "cardId": "31054-2024",
-    "id": "31054",
+    "apiId": "31054",
     "izena": "Rade",
     "abizena": "Krunić",
     "denboraldia": 2024,
@@ -16320,8 +15776,7 @@
     "faltak": 0
   },
   {
-    "cardId": "31056-2024",
-    "id": "31056",
+    "apiId": "31056",
     "izena": "Samuele",
     "abizena": "Ricci",
     "denboraldia": 2024,
@@ -16350,8 +15805,7 @@
     "faltak": 38
   },
   {
-    "cardId": "31069-2024",
-    "id": "31069",
+    "apiId": "31069",
     "izena": "Marco",
     "abizena": "Sportiello",
     "denboraldia": 2024,
@@ -16380,8 +15834,7 @@
     "faltak": 0
   },
   {
-    "cardId": "31273-2024",
-    "id": "31273",
+    "apiId": "31273",
     "izena": "Tommaso",
     "abizena": "Pobega",
     "denboraldia": 2024,
@@ -16410,8 +15863,7 @@
     "faltak": 39
   },
   {
-    "cardId": "31507-2024",
-    "id": "31507",
+    "apiId": "31507",
     "izena": "Riccardo",
     "abizena": "Sottil",
     "denboraldia": 2024,
@@ -16440,8 +15892,7 @@
     "faltak": 7
   },
   {
-    "cardId": "36902-2024",
-    "id": "36902",
+    "apiId": "36902",
     "izena": "Tijjani",
     "abizena": "Reijnders",
     "denboraldia": 2024,
@@ -16470,8 +15921,7 @@
     "faltak": 38
   },
   {
-    "cardId": "45826-2024",
-    "id": "45826",
+    "apiId": "45826",
     "izena": "Strahinja",
     "abizena": "Pavlović",
     "denboraldia": 2024,
@@ -16500,8 +15950,7 @@
     "faltak": 29
   },
   {
-    "cardId": "47300-2024",
-    "id": "47300",
+    "apiId": "47300",
     "izena": "Théo Bernard François",
     "abizena": "Hernández",
     "denboraldia": 2024,
@@ -16530,8 +15979,7 @@
     "faltak": 24
   },
   {
-    "cardId": "48389-2024",
-    "id": "48389",
+    "apiId": "48389",
     "izena": "Noah Arinzechukwu",
     "abizena": "Okafor",
     "denboraldia": 2024,
@@ -16560,8 +16008,7 @@
     "faltak": 8
   },
   {
-    "cardId": "56473-2024",
-    "id": "56473",
+    "apiId": "56473",
     "izena": "Matteo",
     "abizena": "Gabbia",
     "denboraldia": 2024,
@@ -16590,8 +16037,7 @@
     "faltak": 26
   },
   {
-    "cardId": "81012-2024",
-    "id": "81012",
+    "apiId": "81012",
     "izena": "Devis Estiven",
     "abizena": "Vásquez Llach",
     "denboraldia": 2024,
@@ -16620,8 +16066,7 @@
     "faltak": 0
   },
   {
-    "cardId": "94562-2024",
-    "id": "94562",
+    "apiId": "94562",
     "izena": "Santiago Tomás",
     "abizena": "Giménez",
     "denboraldia": 2024,
@@ -16650,8 +16095,7 @@
     "faltak": 13
   },
   {
-    "cardId": "134926-2024",
-    "id": "134926",
+    "apiId": "134926",
     "izena": "Daniel",
     "abizena": "Maldini",
     "denboraldia": 2024,
@@ -16680,8 +16124,7 @@
     "faltak": 0
   },
   {
-    "cardId": "135510-2024",
-    "id": "135510",
+    "apiId": "135510",
     "izena": "Emil Pakebba",
     "abizena": "Joof Roback",
     "denboraldia": 2024,
@@ -16710,8 +16153,7 @@
     "faltak": 0
   },
   {
-    "cardId": "147859-2024",
-    "id": "147859",
+    "apiId": "147859",
     "izena": "Charles Marc",
     "abizena": "De Ketelaere",
     "denboraldia": 2024,
@@ -16740,8 +16182,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162045-2024",
-    "id": "162045",
+    "apiId": "162045",
     "izena": "Marko",
     "abizena": "Lazetić",
     "denboraldia": 2024,
@@ -16770,8 +16211,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162106-2024",
-    "id": "162106",
+    "apiId": "162106",
     "izena": "Yunus Dimoara",
     "abizena": "Musah",
     "denboraldia": 2024,
@@ -16800,8 +16240,7 @@
     "faltak": 45
   },
   {
-    "cardId": "162141-2024",
-    "id": "162141",
+    "apiId": "162141",
     "izena": "Koni",
     "abizena": "De Winter",
     "denboraldia": 2024,
@@ -16830,8 +16269,7 @@
     "faltak": 43
   },
   {
-    "cardId": "162188-2024",
-    "id": "162188",
+    "apiId": "162188",
     "izena": "Pierre Kazeye Rommel",
     "abizena": "Kalulu Kyatengwa",
     "denboraldia": 2024,
@@ -16860,8 +16298,7 @@
     "faltak": 32
   },
   {
-    "cardId": "163189-2024",
-    "id": "163189",
+    "apiId": "163189",
     "izena": "Malick Laye",
     "abizena": "Thiaw",
     "denboraldia": 2024,
@@ -16890,8 +16327,7 @@
     "faltak": 32
   },
   {
-    "cardId": "212842-2024",
-    "id": "212842",
+    "apiId": "212842",
     "izena": "Marco",
     "abizena": "Pellegrino",
     "denboraldia": 2024,
@@ -16920,8 +16356,7 @@
     "faltak": 0
   },
   {
-    "cardId": "263481-2024",
-    "id": "263481",
+    "apiId": "263481",
     "izena": "Lorenzo",
     "abizena": "Colombo",
     "denboraldia": 2024,
@@ -16950,8 +16385,7 @@
     "faltak": 46
   },
   {
-    "cardId": "263812-2024",
-    "id": "263812",
+    "apiId": "263812",
     "izena": "Luka",
     "abizena": "Romero Bezzana",
     "denboraldia": 2024,
@@ -16980,8 +16414,7 @@
     "faltak": 0
   },
   {
-    "cardId": "264472-2024",
-    "id": "264472",
+    "apiId": "264472",
     "izena": "Filippo",
     "abizena": "Terracciano",
     "denboraldia": 2024,
@@ -17010,8 +16443,7 @@
     "faltak": 13
   },
   {
-    "cardId": "264705-2024",
-    "id": "264705",
+    "apiId": "264705",
     "izena": "Ardon",
     "abizena": "Jashari",
     "denboraldia": 2024,
@@ -17040,8 +16472,7 @@
     "faltak": 11
   },
   {
-    "cardId": "266813-2024",
-    "id": "266813",
+    "apiId": "266813",
     "izena": "Warren Pierre",
     "abizena": "Bondo",
     "denboraldia": 2024,
@@ -17070,8 +16501,7 @@
     "faltak": 2
   },
   {
-    "cardId": "297579-2024",
-    "id": "297579",
+    "apiId": "297579",
     "izena": "Chaka",
     "abizena": "Traorè",
     "denboraldia": 2024,
@@ -17100,8 +16530,7 @@
     "faltak": 0
   },
   {
-    "cardId": "330437-2024",
-    "id": "330437",
+    "apiId": "330437",
     "izena": "Alejandro",
     "abizena": "Jiménez Sánchez",
     "denboraldia": 2024,
@@ -17130,8 +16559,7 @@
     "faltak": 15
   },
   {
-    "cardId": "336580-2024",
-    "id": "336580",
+    "apiId": "336580",
     "izena": "Silvano Cliff Robbie",
     "abizena": "Vos",
     "denboraldia": 2024,
@@ -17160,8 +16588,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336687-2024",
-    "id": "336687",
+    "apiId": "336687",
     "izena": "Andrei",
     "abizena": "Coubiș",
     "denboraldia": 2024,
@@ -17190,8 +16617,7 @@
     "faltak": 0
   },
   {
-    "cardId": "338507-2024",
-    "id": "338507",
+    "apiId": "338507",
     "izena": "Clinton",
     "abizena": "Nsiala-Makengo",
     "denboraldia": 2024,
@@ -17220,8 +16646,7 @@
     "faltak": 0
   },
   {
-    "cardId": "339598-2024",
-    "id": "339598",
+    "apiId": "339598",
     "izena": "Noah",
     "abizena": "Raveyre",
     "denboraldia": 2024,
@@ -17250,8 +16675,7 @@
     "faltak": 0
   },
   {
-    "cardId": "342995-2024",
-    "id": "342995",
+    "apiId": "342995",
     "izena": "Lapo Francesco Maria",
     "abizena": "Nava",
     "denboraldia": 2024,
@@ -17280,8 +16704,7 @@
     "faltak": 0
   },
   {
-    "cardId": "345467-2024",
-    "id": "345467",
+    "apiId": "345467",
     "izena": "Marco",
     "abizena": "Nasti",
     "denboraldia": 2024,
@@ -17310,8 +16733,7 @@
     "faltak": 1
   },
   {
-    "cardId": "345817-2024",
-    "id": "345817",
+    "apiId": "345817",
     "izena": "Victor Ehuwa",
     "abizena": "Eletu",
     "denboraldia": 2024,
@@ -17340,8 +16762,7 @@
     "faltak": 0
   },
   {
-    "cardId": "194-2024",
-    "id": "194",
+    "apiId": "194",
     "izena": "Stefan",
     "abizena": "de Vrij",
     "denboraldia": 2024,
@@ -17370,8 +16791,7 @@
     "faltak": 16
   },
   {
-    "cardId": "215-2024",
-    "id": "215",
+    "apiId": "215",
     "izena": "Sebastiano",
     "abizena": "Esposito",
     "denboraldia": 2024,
@@ -17400,8 +16820,7 @@
     "faltak": 47
   },
   {
-    "cardId": "217-2024",
-    "id": "217",
+    "apiId": "217",
     "izena": "Lautaro Javier",
     "abizena": "Martínez",
     "denboraldia": 2024,
@@ -17430,8 +16849,7 @@
     "faltak": 54
   },
   {
-    "cardId": "220-2024",
-    "id": "220",
+    "apiId": "220",
     "izena": "Eddie Anthony",
     "abizena": "Salcedo Mora",
     "denboraldia": 2024,
@@ -17460,8 +16878,7 @@
     "faltak": 0
   },
   {
-    "cardId": "226-2024",
-    "id": "226",
+    "apiId": "226",
     "izena": "Denzel Justus Morris",
     "abizena": "Dumfries",
     "denboraldia": 2024,
@@ -17490,8 +16907,7 @@
     "faltak": 79
   },
   {
-    "cardId": "329-2024",
-    "id": "329",
+    "apiId": "329",
     "izena": "Piotr Sebastian",
     "abizena": "Zieliński",
     "denboraldia": 2024,
@@ -17520,8 +16936,7 @@
     "faltak": 9
   },
   {
-    "cardId": "887-2024",
-    "id": "887",
+    "apiId": "887",
     "izena": "Matteo",
     "abizena": "Darmian",
     "denboraldia": 2024,
@@ -17550,8 +16965,7 @@
     "faltak": 32
   },
   {
-    "cardId": "1457-2024",
-    "id": "1457",
+    "apiId": "1457",
     "izena": "Henrikh",
     "abizena": "Hamlet Mkhitaryan",
     "denboraldia": 2024,
@@ -17580,8 +16994,7 @@
     "faltak": 48
   },
   {
-    "cardId": "1640-2024",
-    "id": "1640",
+    "apiId": "1640",
     "izena": "Hakan",
     "abizena": "Çalhanoğlu",
     "denboraldia": 2024,
@@ -17610,8 +17023,7 @@
     "faltak": 34
   },
   {
-    "cardId": "1836-2024",
-    "id": "1836",
+    "apiId": "1836",
     "izena": "Francesco",
     "abizena": "Acerbi",
     "denboraldia": 2024,
@@ -17640,8 +17052,7 @@
     "faltak": 17
   },
   {
-    "cardId": "1854-2024",
-    "id": "1854",
+    "apiId": "1854",
     "izena": "Carlos Joaquín",
     "abizena": "Correa",
     "denboraldia": 2024,
@@ -17670,8 +17081,7 @@
     "faltak": 8
   },
   {
-    "cardId": "2107-2024",
-    "id": "2107",
+    "apiId": "2107",
     "izena": "Zinho",
     "abizena": "Vanheusden",
     "denboraldia": 2024,
@@ -17700,8 +17110,7 @@
     "faltak": 0
   },
   {
-    "cardId": "2725-2024",
-    "id": "2725",
+    "apiId": "2725",
     "izena": "Benjamin Jacques Marcel",
     "abizena": "Pavard",
     "denboraldia": 2024,
@@ -17730,8 +17139,7 @@
     "faltak": 26
   },
   {
-    "cardId": "2802-2024",
-    "id": "2802",
+    "apiId": "2802",
     "izena": "Yann",
     "abizena": "Sommer",
     "denboraldia": 2024,
@@ -17760,8 +17168,7 @@
     "faltak": 0
   },
   {
-    "cardId": "10238-2024",
-    "id": "10238",
+    "apiId": "10238",
     "izena": "Carlos Augusto",
     "abizena": "Zopolato Neves",
     "denboraldia": 2024,
@@ -17790,8 +17197,7 @@
     "faltak": 15
   },
   {
-    "cardId": "18830-2024",
-    "id": "18830",
+    "apiId": "18830",
     "izena": "Marko",
     "abizena": "Arnautović",
     "denboraldia": 2024,
@@ -17820,8 +17226,7 @@
     "faltak": 12
   },
   {
-    "cardId": "21004-2024",
-    "id": "21004",
+    "apiId": "21004",
     "izena": "Lucien Jefferson",
     "abizena": "Agoumé",
     "denboraldia": 2024,
@@ -17850,8 +17255,7 @@
     "faltak": 0
   },
   {
-    "cardId": "21509-2024",
-    "id": "21509",
+    "apiId": "21509",
     "izena": "Marcus Lilian",
     "abizena": "Thuram-Ulien",
     "denboraldia": 2024,
@@ -17880,8 +17284,7 @@
     "faltak": 41
   },
   {
-    "cardId": "24953-2024",
-    "id": "24953",
+    "apiId": "24953",
     "izena": "Yann Aurel Ludger",
     "abizena": "Bisseck",
     "denboraldia": 2024,
@@ -17910,8 +17313,7 @@
     "faltak": 24
   },
   {
-    "cardId": "30558-2024",
-    "id": "30558",
+    "apiId": "30558",
     "izena": "Nicolò",
     "abizena": "Barella",
     "denboraldia": 2024,
@@ -17940,8 +17342,7 @@
     "faltak": 36
   },
   {
-    "cardId": "30765-2024",
-    "id": "30765",
+    "apiId": "30765",
     "izena": "Ionuț Andrei",
     "abizena": "Radu",
     "denboraldia": 2024,
@@ -17970,8 +17371,7 @@
     "faltak": 0
   },
   {
-    "cardId": "31009-2024",
-    "id": "31009",
+    "apiId": "31009",
     "izena": "Alessandro",
     "abizena": "Bastoni",
     "denboraldia": 2024,
@@ -18000,8 +17400,7 @@
     "faltak": 63
   },
   {
-    "cardId": "31010-2024",
-    "id": "31010",
+    "apiId": "31010",
     "izena": "Federico",
     "abizena": "Dimarco",
     "denboraldia": 2024,
@@ -18030,8 +17429,7 @@
     "faltak": 26
   },
   {
-    "cardId": "31173-2024",
-    "id": "31173",
+    "apiId": "31173",
     "izena": "Davide",
     "abizena": "Frattesi",
     "denboraldia": 2024,
@@ -18060,8 +17458,7 @@
     "faltak": 19
   },
   {
-    "cardId": "42315-2024",
-    "id": "42315",
+    "apiId": "42315",
     "izena": "Mehdi",
     "abizena": "Taremi",
     "denboraldia": 2024,
@@ -18090,8 +17487,7 @@
     "faltak": 16
   },
   {
-    "cardId": "46988-2024",
-    "id": "46988",
+    "apiId": "46988",
     "izena": "Josep",
     "abizena": "Martínez Riera",
     "denboraldia": 2024,
@@ -18120,8 +17516,7 @@
     "faltak": 0
   },
   {
-    "cardId": "51016-2024",
-    "id": "51016",
+    "apiId": "51016",
     "izena": "Tajon Trevor",
     "abizena": "Buchanan",
     "denboraldia": 2024,
@@ -18150,8 +17545,7 @@
     "faltak": 2
   },
   {
-    "cardId": "91488-2024",
-    "id": "91488",
+    "apiId": "91488",
     "izena": "Raffaele",
     "abizena": "Di Gennaro",
     "denboraldia": 2024,
@@ -18180,8 +17574,7 @@
     "faltak": 0
   },
   {
-    "cardId": "161859-2024",
-    "id": "161859",
+    "apiId": "161859",
     "izena": "Gaetano Pio",
     "abizena": "Oristanio",
     "denboraldia": 2024,
@@ -18210,8 +17603,7 @@
     "faltak": 0
   },
   {
-    "cardId": "161861-2024",
-    "id": "161861",
+    "apiId": "161861",
     "izena": "Jacopo",
     "abizena": "Gianelli",
     "denboraldia": 2024,
@@ -18240,8 +17632,7 @@
     "faltak": 0
   },
   {
-    "cardId": "162445-2024",
-    "id": "162445",
+    "apiId": "162445",
     "izena": "Filip",
     "abizena": "Stanković",
     "denboraldia": 2024,
@@ -18270,8 +17661,7 @@
     "faltak": 0
   },
   {
-    "cardId": "195512-2024",
-    "id": "195512",
+    "apiId": "195512",
     "izena": "Martín Adrián",
     "abizena": "Satriano Costa",
     "denboraldia": 2024,
@@ -18300,8 +17690,7 @@
     "faltak": 0
   },
   {
-    "cardId": "203474-2024",
-    "id": "203474",
+    "apiId": "203474",
     "izena": "Nicola",
     "abizena": "Zalewski",
     "denboraldia": 2024,
@@ -18330,8 +17719,7 @@
     "faltak": 10
   },
   {
-    "cardId": "275776-2024",
-    "id": "275776",
+    "apiId": "275776",
     "izena": "Kristjan",
     "abizena": "Asllani",
     "denboraldia": 2024,
@@ -18360,8 +17748,7 @@
     "faltak": 15
   },
   {
-    "cardId": "286473-2024",
-    "id": "286473",
+    "apiId": "286473",
     "izena": "Franco Ezequiel",
     "abizena": "Carboni",
     "denboraldia": 2024,
@@ -18390,8 +17777,7 @@
     "faltak": 3
   },
   {
-    "cardId": "311360-2024",
-    "id": "311360",
+    "apiId": "311360",
     "izena": "Tiago Tomás",
     "abizena": "Palacios",
     "denboraldia": 2024,
@@ -18420,8 +17806,7 @@
     "faltak": 0
   },
   {
-    "cardId": "322626-2024",
-    "id": "322626",
+    "apiId": "322626",
     "izena": "Mattia",
     "abizena": "Zanotti",
     "denboraldia": 2024,
@@ -18450,8 +17835,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336704-2024",
-    "id": "336704",
+    "apiId": "336704",
     "izena": "Alessandro",
     "abizena": "Fontanarosa",
     "denboraldia": 2024,
@@ -18480,8 +17864,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336707-2024",
-    "id": "336707",
+    "apiId": "336707",
     "izena": "Alessandro",
     "abizena": "Calligaris",
     "denboraldia": 2024,
@@ -18510,8 +17893,7 @@
     "faltak": 0
   },
   {
-    "cardId": "341646-2024",
-    "id": "341646",
+    "apiId": "341646",
     "izena": "Valentín",
     "abizena": "Carboni",
     "denboraldia": 2024,
@@ -18540,8 +17922,7 @@
     "faltak": 0
   },
   {
-    "cardId": "341823-2024",
-    "id": "341823",
+    "apiId": "341823",
     "izena": "Alessandro",
     "abizena": "Silvestro",
     "denboraldia": 2024,
@@ -18570,8 +17951,7 @@
     "faltak": 0
   },
   {
-    "cardId": "343345-2024",
-    "id": "343345",
+    "apiId": "343345",
     "izena": "Christos",
     "abizena": "Alexiou",
     "denboraldia": 2024,
@@ -18600,8 +17980,7 @@
     "faltak": 0
   },
   {
-    "cardId": "348205-2024",
-    "id": "348205",
+    "apiId": "348205",
     "izena": "Petar",
     "abizena": "Sučić",
     "denboraldia": 2024,
@@ -18630,8 +18009,7 @@
     "faltak": 11
   },
   {
-    "cardId": "364643-2024",
-    "id": "364643",
+    "apiId": "364643",
     "izena": "Daniele",
     "abizena": "Quieto",
     "denboraldia": 2024,
@@ -18660,8 +18038,7 @@
     "faltak": 0
   },
   {
-    "cardId": "367878-2024",
-    "id": "367878",
+    "apiId": "367878",
     "izena": "Luka",
     "abizena": "Topalović",
     "denboraldia": 2024,
@@ -18690,8 +18067,7 @@
     "faltak": 0
   },
   {
-    "cardId": "383000-2024",
-    "id": "383000",
+    "apiId": "383000",
     "izena": "Issiaka",
     "abizena": "Kamate",
     "denboraldia": 2024,
@@ -18720,8 +18096,7 @@
     "faltak": 0
   },
   {
-    "cardId": "386867-2024",
-    "id": "386867",
+    "apiId": "386867",
     "izena": "Francesco",
     "abizena": "Stante",
     "denboraldia": 2024,
@@ -18750,8 +18125,7 @@
     "faltak": 0
   },
   {
-    "cardId": "392493-2024",
-    "id": "392493",
+    "apiId": "392493",
     "izena": "Matteo",
     "abizena": "Cocchi",
     "denboraldia": 2024,
@@ -18780,8 +18154,7 @@
     "faltak": 0
   },
   {
-    "cardId": "395849-2024",
-    "id": "395849",
+    "apiId": "395849",
     "izena": "Thomas",
     "abizena": "Berenbruch",
     "denboraldia": 2024,
@@ -18810,8 +18183,7 @@
     "faltak": 0
   },
   {
-    "cardId": "419620-2024",
-    "id": "419620",
+    "apiId": "419620",
     "izena": "Giacomo",
     "abizena": "De Pieri",
     "denboraldia": 2024,
@@ -18840,8 +18212,7 @@
     "faltak": 0
   },
   {
-    "cardId": "436238-2024",
-    "id": "436238",
+    "apiId": "436238",
     "izena": "Matteo",
     "abizena": "Spinaccè",
     "denboraldia": 2024,
@@ -18870,8 +18241,7 @@
     "faltak": 0
   },
   {
-    "cardId": "436240-2024",
-    "id": "436240",
+    "apiId": "436240",
     "izena": "Mattia",
     "abizena": "Zanchetta",
     "denboraldia": 2024,
@@ -18900,8 +18270,7 @@
     "faltak": 0
   },
   {
-    "cardId": "436263-2024",
-    "id": "436263",
+    "apiId": "436263",
     "izena": "Mike",
     "abizena": "Aidoo",
     "denboraldia": 2024,
@@ -18930,8 +18299,7 @@
     "faltak": 0
   },
   {
-    "cardId": "441132-2024",
-    "id": "441132",
+    "apiId": "441132",
     "izena": "Matteo",
     "abizena": "Motta",
     "denboraldia": 2024,
@@ -18960,8 +18328,7 @@
     "faltak": 0
   },
   {
-    "cardId": "449683-2024",
-    "id": "449683",
+    "apiId": "449683",
     "izena": "Alain",
     "abizena": "Taho",
     "denboraldia": 2024,
@@ -18990,8 +18357,7 @@
     "faltak": 0
   },
   {
-    "cardId": "451348-2024",
-    "id": "451348",
+    "apiId": "451348",
     "izena": "Dilan Andrés",
     "abizena": "Zárate Hidalgo",
     "denboraldia": 2024,
@@ -19020,8 +18386,7 @@
     "faltak": 0
   },
   {
-    "cardId": "461830-2024",
-    "id": "461830",
+    "apiId": "461830",
     "izena": "Matteo",
     "abizena": "Lavelli",
     "denboraldia": 2024,
@@ -19050,8 +18415,7 @@
     "faltak": 0
   },
   {
-    "cardId": "470581-2024",
-    "id": "470581",
+    "apiId": "470581",
     "izena": "Gabriele",
     "abizena": "Re Cecconi",
     "denboraldia": 2024,
@@ -19080,8 +18444,7 @@
     "faltak": 0
   },
   {
-    "cardId": "116-2024",
-    "id": "116",
+    "apiId": "116",
     "izena": "Khéphren",
     "abizena": "Thuram-Ulien",
     "denboraldia": 2024,
@@ -19110,8 +18473,7 @@
     "faltak": 43
   },
   {
-    "cardId": "150-2024",
-    "id": "150",
+    "apiId": "150",
     "izena": "Arthur Henrique",
     "abizena": "Ramos de Oliveira Melo",
     "denboraldia": 2024,
@@ -19140,8 +18502,7 @@
     "faltak": 0
   },
   {
-    "cardId": "333-2024",
-    "id": "333",
+    "apiId": "333",
     "izena": "Arkadiusz Krystian",
     "abizena": "Milik",
     "denboraldia": 2024,
@@ -19170,8 +18531,7 @@
     "faltak": 0
   },
   {
-    "cardId": "415-2024",
-    "id": "415",
+    "apiId": "415",
     "izena": "Weston James Earl",
     "abizena": "McKennie",
     "denboraldia": 2024,
@@ -19200,8 +18560,7 @@
     "faltak": 44
   },
   {
-    "cardId": "618-2024",
-    "id": "618",
+    "apiId": "618",
     "izena": "Danilo Luiz",
     "abizena": "da Silva",
     "denboraldia": 2024,
@@ -19230,8 +18589,7 @@
     "faltak": 14
   },
   {
-    "cardId": "849-2024",
-    "id": "849",
+    "apiId": "849",
     "izena": "Mattia",
     "abizena": "Perin",
     "denboraldia": 2024,
@@ -19260,8 +18618,7 @@
     "faltak": 0
   },
   {
-    "cardId": "850-2024",
-    "id": "850",
+    "apiId": "850",
     "izena": "Carlo",
     "abizena": "Pinsoglio",
     "denboraldia": 2024,
@@ -19290,8 +18647,7 @@
     "faltak": 0
   },
   {
-    "cardId": "858-2024",
-    "id": "858",
+    "apiId": "858",
     "izena": "Mattia",
     "abizena": "De Sciglio",
     "denboraldia": 2024,
@@ -19320,8 +18676,7 @@
     "faltak": 16
   },
   {
-    "cardId": "861-2024",
-    "id": "861",
+    "apiId": "861",
     "izena": "Daniele",
     "abizena": "Rugani",
     "denboraldia": 2024,
@@ -19350,8 +18705,7 @@
     "faltak": 0
   },
   {
-    "cardId": "876-2024",
-    "id": "876",
+    "apiId": "876",
     "izena": "Nicolò",
     "abizena": "Fagioli",
     "denboraldia": 2024,
@@ -19380,8 +18734,7 @@
     "faltak": 9
   },
   {
-    "cardId": "877-2024",
-    "id": "877",
+    "apiId": "877",
     "izena": "Moise Bioty",
     "abizena": "Kean",
     "denboraldia": 2024,
@@ -19410,8 +18763,7 @@
     "faltak": 0
   },
   {
-    "cardId": "881-2024",
-    "id": "881",
+    "apiId": "881",
     "izena": "Hans",
     "abizena": "Nicolussi Caviglia",
     "denboraldia": 2024,
@@ -19440,8 +18792,7 @@
     "faltak": 50
   },
   {
-    "cardId": "904-2024",
-    "id": "904",
+    "apiId": "904",
     "izena": "Paul Labile",
     "abizena": "Pogba",
     "denboraldia": 2024,
@@ -19470,8 +18821,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1138-2024",
-    "id": "1138",
+    "apiId": "1138",
     "izena": "Timothy",
     "abizena": "Tarpeh Weah",
     "denboraldia": 2024,
@@ -19500,8 +18850,7 @@
     "faltak": 28
   },
   {
-    "cardId": "1479-2024",
-    "id": "1479",
+    "apiId": "1479",
     "izena": "Tiago Emanuel",
     "abizena": "Embaló Djaló",
     "denboraldia": 2024,
@@ -19530,8 +18879,7 @@
     "faltak": 0
   },
   {
-    "cardId": "1821-2024",
-    "id": "1821",
+    "apiId": "1821",
     "izena": "Filip",
     "abizena": "Kostić",
     "denboraldia": 2024,
@@ -19560,8 +18908,7 @@
     "faltak": 0
   },
   {
-    "cardId": "8489-2024",
-    "id": "8489",
+    "apiId": "8489",
     "izena": "Jonathan Christian",
     "abizena": "David",
     "denboraldia": 2024,
@@ -19590,8 +18937,7 @@
     "faltak": 13
   },
   {
-    "cardId": "19263-2024",
-    "id": "19263",
+    "apiId": "19263",
     "izena": "Lloyd Casius",
     "abizena": "Kelly",
     "denboraldia": 2024,
@@ -19620,8 +18966,7 @@
     "faltak": 21
   },
   {
-    "cardId": "26315-2024",
-    "id": "26315",
+    "apiId": "26315",
     "izena": "Nicolás Iván",
     "abizena": "González",
     "denboraldia": 2024,
@@ -19650,8 +18995,7 @@
     "faltak": 31
   },
   {
-    "cardId": "30415-2024",
-    "id": "30415",
+    "apiId": "30415",
     "izena": "Dušan",
     "abizena": "Vlahović",
     "denboraldia": 2024,
@@ -19680,8 +19024,7 @@
     "faltak": 43
   },
   {
-    "cardId": "30497-2024",
-    "id": "30497",
+    "apiId": "30497",
     "izena": "Gleison Bremer",
     "abizena": "Silva Nascimento",
     "denboraldia": 2024,
@@ -19710,8 +19053,7 @@
     "faltak": 9
   },
   {
-    "cardId": "30533-2024",
-    "id": "30533",
+    "apiId": "30533",
     "izena": "Manuel",
     "abizena": "Locatelli",
     "denboraldia": 2024,
@@ -19740,8 +19082,7 @@
     "faltak": 61
   },
   {
-    "cardId": "30670-2024",
-    "id": "30670",
+    "apiId": "30670",
     "izena": "Michele",
     "abizena": "Di Gregorio",
     "denboraldia": 2024,
@@ -19770,8 +19111,7 @@
     "faltak": 1
   },
   {
-    "cardId": "30704-2024",
-    "id": "30704",
+    "apiId": "30704",
     "izena": "Stefano",
     "abizena": "Gori",
     "denboraldia": 2024,
@@ -19800,8 +19140,7 @@
     "faltak": 0
   },
   {
-    "cardId": "31517-2024",
-    "id": "31517",
+    "apiId": "31517",
     "izena": "Gianluca",
     "abizena": "Frabotta",
     "denboraldia": 2024,
@@ -19830,8 +19169,7 @@
     "faltak": 0
   },
   {
-    "cardId": "32194-2024",
-    "id": "32194",
+    "apiId": "32194",
     "izena": "Alessandro",
     "abizena": "Sersanti",
     "denboraldia": 2024,
@@ -19860,8 +19198,7 @@
     "faltak": 0
   },
   {
-    "cardId": "36899-2024",
-    "id": "36899",
+    "apiId": "36899",
     "izena": "Teun",
     "abizena": "Koopmeiners",
     "denboraldia": 2024,
@@ -19890,8 +19227,7 @@
     "faltak": 47
   },
   {
-    "cardId": "47522-2024",
-    "id": "47522",
+    "apiId": "47522",
     "izena": "Douglas Luiz",
     "abizena": "Soares de Paulo",
     "denboraldia": 2024,
@@ -19920,8 +19256,7 @@
     "faltak": 19
   },
   {
-    "cardId": "48392-2024",
-    "id": "48392",
+    "apiId": "48392",
     "izena": "Edon",
     "abizena": "Zhegrova",
     "denboraldia": 2024,
@@ -19950,8 +19285,7 @@
     "faltak": 4
   },
   {
-    "cardId": "56300-2024",
-    "id": "56300",
+    "apiId": "56300",
     "izena": "Marco",
     "abizena": "Olivieri",
     "denboraldia": 2024,
@@ -19980,8 +19314,7 @@
     "faltak": 0
   },
   {
-    "cardId": "125674-2024",
-    "id": "125674",
+    "apiId": "125674",
     "izena": "Juan David",
     "abizena": "Cabal Murillo",
     "denboraldia": 2024,
@@ -20010,8 +19343,7 @@
     "faltak": 10
   },
   {
-    "cardId": "126980-2024",
-    "id": "126980",
+    "apiId": "126980",
     "izena": "Tommaso",
     "abizena": "Barbieri",
     "denboraldia": 2024,
@@ -20040,8 +19372,7 @@
     "faltak": 0
   },
   {
-    "cardId": "127011-2024",
-    "id": "127011",
+    "apiId": "127011",
     "izena": "Andrea",
     "abizena": "Cambiaso",
     "denboraldia": 2024,
@@ -20070,8 +19401,7 @@
     "faltak": 31
   },
   {
-    "cardId": "129687-2024",
-    "id": "129687",
+    "apiId": "129687",
     "izena": "Marley Martin Mickaël Justin",
     "abizena": "Aké",
     "denboraldia": 2024,
@@ -20100,8 +19430,7 @@
     "faltak": 0
   },
   {
-    "cardId": "161585-2024",
-    "id": "161585",
+    "apiId": "161585",
     "izena": "Francisco",
     "abizena": "Fernandes da Conceição",
     "denboraldia": 2024,
@@ -20130,8 +19459,7 @@
     "faltak": 33
   },
   {
-    "cardId": "161973-2024",
-    "id": "161973",
+    "apiId": "161973",
     "izena": "Nikola",
     "abizena": "Sekulov",
     "denboraldia": 2024,
@@ -20160,8 +19488,7 @@
     "faltak": 0
   },
   {
-    "cardId": "181806-2024",
-    "id": "181806",
+    "apiId": "181806",
     "izena": "Nicolò",
     "abizena": "Savona",
     "denboraldia": 2024,
@@ -20190,8 +19517,7 @@
     "faltak": 16
   },
   {
-    "cardId": "181808-2024",
-    "id": "181808",
+    "apiId": "181808",
     "izena": "Fabio",
     "abizena": "Miretti",
     "denboraldia": 2024,
@@ -20220,8 +19546,7 @@
     "faltak": 23
   },
   {
-    "cardId": "266185-2024",
-    "id": "266185",
+    "apiId": "266185",
     "izena": "Mattia",
     "abizena": "Compagnon",
     "denboraldia": 2024,
@@ -20250,8 +19575,7 @@
     "faltak": 0
   },
   {
-    "cardId": "268341-2024",
-    "id": "268341",
+    "apiId": "268341",
     "izena": "Federico",
     "abizena": "Gatti",
     "denboraldia": 2024,
@@ -20280,8 +19604,7 @@
     "faltak": 31
   },
   {
-    "cardId": "271350-2024",
-    "id": "271350",
+    "apiId": "271350",
     "izena": "Tarik",
     "abizena": "Muharemović",
     "denboraldia": 2024,
@@ -20310,8 +19633,7 @@
     "faltak": 0
   },
   {
-    "cardId": "286595-2024",
-    "id": "286595",
+    "apiId": "286595",
     "izena": "Facundo",
     "abizena": "González Molino",
     "denboraldia": 2024,
@@ -20340,8 +19662,7 @@
     "faltak": 0
   },
   {
-    "cardId": "309763-2024",
-    "id": "309763",
+    "apiId": "309763",
     "izena": "Livano",
     "abizena": "Comenencia",
     "denboraldia": 2024,
@@ -20370,8 +19691,7 @@
     "faltak": 0
   },
   {
-    "cardId": "323936-2024",
-    "id": "323936",
+    "apiId": "323936",
     "izena": "Matías",
     "abizena": "Soulé Malvano",
     "denboraldia": 2024,
@@ -20400,8 +19720,7 @@
     "faltak": 12
   },
   {
-    "cardId": "330419-2024",
-    "id": "330419",
+    "apiId": "330419",
     "izena": "Alberto",
     "abizena": "Oliveira Baio",
     "denboraldia": 2024,
@@ -20430,8 +19749,7 @@
     "faltak": 8
   },
   {
-    "cardId": "335101-2024",
-    "id": "335101",
+    "apiId": "335101",
     "izena": "Jonas Jakob",
     "abizena": "Rouhi",
     "denboraldia": 2024,
@@ -20460,8 +19778,7 @@
     "faltak": 4
   },
   {
-    "cardId": "335102-2024",
-    "id": "335102",
+    "apiId": "335102",
     "izena": "Luis",
     "abizena": "Hasa",
     "denboraldia": 2024,
@@ -20490,8 +19807,7 @@
     "faltak": 0
   },
   {
-    "cardId": "335117-2024",
-    "id": "335117",
+    "apiId": "335117",
     "izena": "Giovanni",
     "abizena": "Daffara",
     "denboraldia": 2024,
@@ -20520,8 +19836,7 @@
     "faltak": 0
   },
   {
-    "cardId": "336671-2024",
-    "id": "336671",
+    "apiId": "336671",
     "izena": "Renato",
     "abizena": "da Palma Veiga",
     "denboraldia": 2024,
@@ -20550,8 +19865,7 @@
     "faltak": 9
   },
   {
-    "cardId": "339872-2024",
-    "id": "339872",
+    "apiId": "339872",
     "izena": "Vasilije",
     "abizena": "Adžić",
     "denboraldia": 2024,
@@ -20580,8 +19894,7 @@
     "faltak": 2
   },
   {
-    "cardId": "339883-2024",
-    "id": "339883",
+    "apiId": "339883",
     "izena": "Kenan",
     "abizena": "Yıldız",
     "denboraldia": 2024,
@@ -20610,8 +19923,7 @@
     "faltak": 35
   },
   {
-    "cardId": "340628-2024",
-    "id": "340628",
+    "apiId": "340628",
     "izena": "Riccardo",
     "abizena": "Turicchia",
     "denboraldia": 2024,
@@ -20640,8 +19952,7 @@
     "faltak": 0
   },
   {
-    "cardId": "344773-2024",
-    "id": "344773",
+    "apiId": "344773",
     "izena": "Alessandro",
     "abizena": "Pietrelli",
     "denboraldia": 2024,
@@ -20670,8 +19981,7 @@
     "faltak": 0
   },
   {
-    "cardId": "346866-2024",
-    "id": "346866",
+    "apiId": "346866",
     "izena": "Samuel-Germain",
     "abizena": "Kinduelu Mbangula Tshifunda",
     "denboraldia": 2024,
@@ -20700,8 +20010,7 @@
     "faltak": 8
   },
   {
-    "cardId": "349218-2024",
-    "id": "349218",
+    "apiId": "349218",
     "izena": "Lorenzo",
     "abizena": "Anghelè",
     "denboraldia": 2024,
@@ -20730,8 +20039,7 @@
     "faltak": 0
   },
   {
-    "cardId": "361497-2024",
-    "id": "361497",
+    "apiId": "361497",
     "izena": "Dean Donny",
     "abizena": "Huijsen",
     "denboraldia": 2024,
