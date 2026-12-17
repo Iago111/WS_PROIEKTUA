@@ -1,0 +1,38 @@
+services:
+  database:
+    image: mongo:8
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - MONGODB_URI=mongodb://database:27017/katalogoa
+    depends_on:
+      database:
+        condition: service_healthy
+    volumes:
+      - images-data:/app/backend/public/images
+    networks:
+      - app-network
+
+volumes:
+  mongo-data:
+  images-data:
+
+networks:
+  app-network:
