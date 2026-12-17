@@ -1,6 +1,3 @@
-const API_BASE_URL = 'https://v3.football.api-sports.io';
-const API_KEY = "d15b472138b0586ea6366674402e1aaf";
-
 async function bilatuApi() {
   const jokalariFormularioa = document.getElementById("form-bilatzaile");
   const jokalariInput = document.getElementById("jokalari-bilaketa"); 
@@ -49,34 +46,25 @@ async function bilatuApi() {
 
     
     try {
-      const erantzuna = await fetch(
-        `${API_BASE_URL}/players?search=${encodeURIComponent(jokalaria)}&season=${denboraldia}&team=${taldeBilaketa.value}`,
-        {
-          method: "GET",
-          headers: {
-            'x-apisports-key': API_KEY 
-          }
-        }
-      );
+      const erantzuna = await fetch(`/api/items?izena=${encodeURIComponent(jokalaria)}&denboraldia=${denboraldia}&taldea=${encodeURIComponent(taldeBilaketa.value)}`); //URL berria
 
       const data = await erantzuna.json();
 
-      if (Object.keys(data.errors).length > 0) {
+      if (!data.success) {
         egoera.textContent = "Errorea jokalaria bilatzen";
-        console.log(data.errors);
+        console.log(data.error);
         return;
       }
 
-      if (data.response.length === 0) {
+      if (data.data.length===0) {
         egoera.textContent = "Ez da jokalaririk aurkitu";
         return;
       }
 
-      const denboraldiaUrtea = data.parameters;
       console.log(data);
       
-      data.response.map(player => {
-        return new Item({...denboraldiaUrtea, ...player.player, estadistikak: player.statistics});
+      data.data.map(player => {
+        return new Item(player);
       }).forEach(player => {
         emaitzak.insertAdjacentHTML("beforeend", player.toHTML(false));
         const datuak = document.querySelector(`[data-id="${player.cardId}"]`);
@@ -139,37 +127,40 @@ async function bilatuApi() {
     taldeEmaitzak.innerHTML = "";
     console.log(taldea);
     try {
-      const url = `${API_BASE_URL}/teams?search=${encodeURIComponent(taldea)}`;
-
-      const erantzuna = await fetch(url, {
-        headers: {
-          'x-apisports-key': API_KEY
-        }
-      });
+      const erantzuna = await fetch(`/api/items?taldea=${encodeURIComponent(taldea)}`);
 
       const taldeData = await erantzuna.json();
 
-      if (Object.keys(taldeData.errors).length > 0) {
+      if (!taldeData.success) {
         taldeEgoera.textContent = "Errorea taldea bilatzen";
-        console.log(taldeData.errors);
+        console.log(taldeData.error);
         return;
       }
 
-      if (taldeData.response.length === 0) {
+      if (taldeData.data.length === 0) {
         taldeEgoera.textContent = "Ez da talderik aurkitu";
         return;
       }
 
-      taldeData.response.sort((a,b) => b.venue.capacity - a.venue.capacity).slice(0,10).map(talde => {
-        return new Item(talde.team);
-      }).forEach(talde => {
-        taldeEmaitzak.insertAdjacentHTML("beforeend", talde.toHTML(false));
+      const taldeak = taldeData.data
+        .map(item => ({ izena: item.taldea, logo: item.taldeLogo }))
+        .filter((talde, index, arr) =>
+          index === arr.findIndex(t => t.izena === talde.izena)
+      );
+
+      taldeak.forEach(talde => {
+        taldeEmaitzak.insertAdjacentHTML("beforeend", `
+          <div class="item-card">
+            <img src="${talde.logo}" alt="${talde.izena}">
+            <h3>${talde.izena}</h3>
+          </div>
+        `);
       });
 
       taldeEmaitzak.querySelectorAll(".item-card").forEach(talde => {
         talde.addEventListener("click", function() {
-          taldeBilaketa.value = talde.getAttribute("data-id");
           const taldeIzena = talde.querySelector("h3").textContent; 
+          taldeBilaketa.value = taldeIzena;
           taldeEmaitzak.innerHTML = `<p id="talde-egoera"> ${taldeIzena} aukeratu da</p>`;
         });
       });
@@ -180,33 +171,29 @@ async function bilatuApi() {
   });
 
   //HARRITU NAZAZU
-  const jokalariakID = [154, 874, 1100, 278, 184, 15795, 762, 629, 521, 1460];
-  const denboraldiak = [2022, 2023, 2024];
 
   harrituBotoia.addEventListener("click", async function () {
-    const randomId = jokalariakID[Math.floor(Math.random() * jokalariakID.length)];
-    const randomDenboraldi = denboraldiak[Math.floor(Math.random() * denboraldiak.length)];
-
     harrituEgoera.textContent = `Ausazko jokalaria bilatzen...`;
 
     try {
-      const erantzuna = await fetch(
-        `${API_BASE_URL}/players?id=${randomId}&season=${randomDenboraldi}`,
-        {
-          method: "GET",
-          headers: {
-            "x-apisports-key": API_KEY
-          }
-        }
-      );
+      const erantzuna = await fetch(`/api/items`);
 
       const data = await erantzuna.json();
+      if (!data.success) {
+        harrituEgoera.textContent = "Errorea jokalaria bilatzen";
+        console.log(data.error);
+        return;
+      }
 
-      const emaitza = data.response[0];
+      if (data.data.length === 0) {
+        harrituEgoera.textContent = "Ez dira aurkitu jokalariak";
+        return;
+      }
+      
+      const jokalaria = data.data[Math.floor(Math.random() * data.data.length)]
+
       const player = new Item({
-        season: randomDenboraldi,
-        ...emaitza.player,
-        estadistikak: emaitza.statistics,
+        ...jokalaria,
         balorazioa: "3",
         iruzkina: "Harritu nazazu bidez gehituta"
       });
@@ -216,9 +203,9 @@ async function bilatuApi() {
 
       const gordeta = bildumaStorage.gorde(player);
       if (gordeta) {
-        harrituEgoera.textContent = `${player.izena} ${player.abizena || ""} (${randomDenboraldi}) bilduman gorde da.`;
+        harrituEgoera.textContent = `${player.izena} ${player.abizena || ""} (${player.denboraldia || ""}) bilduman gorde da.`;
       } else {
-        harrituEgoera.textContent = `${player.izena} ${player.abizena || ""} (${randomDenboraldi}) jada bilduman zegoen.`;
+        harrituEgoera.textContent = `${player.izena} ${player.abizena || ""} (${player.denboraldia || ""}) jada bilduman zegoen.`;
       }
     } catch (error) {
       console.error("error", error);

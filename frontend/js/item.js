@@ -1,40 +1,52 @@
-
 class Item {
   constructor(ApiDatuak) {
-    //kartaren id denboralditan bereizteko
-    this.cardId=ApiDatuak.season ? `${ApiDatuak.id}-${ApiDatuak.season}` : null;
-    //denbboraldia
-    this.denb=ApiDatuak.season
+    // Kartaren ID denboralditan bereizteko
+    const idBase = ApiDatuak.apiId || ApiDatuak._id;
+    this.denb = ApiDatuak.denboraldia;
+    this.cardId = ApiDatuak.cardId || (this.denb ? `${idBase}-${this.denb}` : idBase);
+
     // Informazio orokorra
-    this.id = ApiDatuak.id;
-    this.izena = ApiDatuak.firstname || ApiDatuak.name;
-    this.abizena = ApiDatuak.lastname;
-    this.irudia = ApiDatuak.photo || ApiDatuak.logo;
-    this.adina = ApiDatuak.age;
-    this.nazionalitatea = ApiDatuak.nationality;
+    this.id = idBase;
+    this.izena = ApiDatuak.izena;
+    this.abizena = ApiDatuak.abizena;
+    this.irudia = ApiDatuak.irudia;
+    this.adina = ApiDatuak.adina;
+    this.nazionalitatea = ApiDatuak.nazionalitatea;
 
     // Jaiotzaren informazioa
-    this.jaiotzeData = ApiDatuak.birth?.date;
-    this.jaiotzeLekua = ApiDatuak.birth?.place;
-    this.jaiotzeHerrialdea = ApiDatuak.birth?.country;
+    this.jaiotzeData = ApiDatuak.jaiotzeData;
+    this.jaiotzeLekua = ApiDatuak.jaiotzeLekua;
+    this.jaiotzeHerrialdea = ApiDatuak.jaiotzeHerrialdea;
 
     // Ezaugarri fisikoak
-    this.altuera = ApiDatuak.height;
-    this.pisua = ApiDatuak.weight;
-    this.lesionatuta = ApiDatuak.injured;
+    this.altuera = ApiDatuak.altuera;
+    this.pisua = ApiDatuak.pisua;
+    this.lesionatuta = ApiDatuak.lesionatuta;
 
-    // Taldearen informazioa (estatistiketatik)
-    this.taldea = ApiDatuak.estadistikak?.[0].team.name;
-    this.taldeLogo = ApiDatuak.estadistikak?.[0].team.logo;
-    // Estatistikak
-    this.estatistikak = ApiDatuak.estadistikak || [];
+    // Taldearen informazioa
+    this.taldea = ApiDatuak.taldea;
+    this.taldeLogo = ApiDatuak.taldeLogo;
 
-    // Gordetako data
+    // Estatistikak (orain MongoDB-tik zuzenean datoz)
+    this.posizioa = ApiDatuak.posizioa;
+    this.partidak = ApiDatuak.partidak ?? 0;
+    this.hamaikakoa = ApiDatuak.hamaikakoa ?? 0;
+    this.minutuak = ApiDatuak.minutuak ?? 0;
+    this.golak = ApiDatuak.golak ?? 0;
+    this.tiroak = ApiDatuak.tiroak ?? 0;
+    this.asistentziak = ApiDatuak.asistentziak ?? 0;
+    this.txartelHoriak = ApiDatuak.txartelHoriak ?? 0;
+    this.txartelGorriak = ApiDatuak.txartelGorriak ?? 0;
+    this.paseak = ApiDatuak.paseak ?? 0;
+    this.paseGiltzarriak = ApiDatuak.paseGiltzarriak ?? 0;
+    this.faltak = ApiDatuak.faltak ?? 0;
+
+    // Gordetako data eta erabiltzailearen datuak
     this.gordetakoData = ApiDatuak.gordetakoData
       ? new Date(ApiDatuak.gordetakoData)
       : new Date();
-    this.balorazioa = ApiDatuak.balorazioa || ""
-    this.iruzkina = ApiDatuak.iruzkina || ""
+    this.balorazioa = ApiDatuak.balorazioa || "";
+    this.iruzkina = ApiDatuak.iruzkina || "";
   }
 
   // Bilaketako txartela
@@ -45,7 +57,7 @@ class Item {
         <h3>${this.izena} ${this.abizena || ""} ${this.denb || ""}</h3>
         <p>${this.taldea || ""}</p>
         <p>${this.adina ? `${this.adina} urte` : ""}</p>
-        ${balorazioa ? `<p><Strong>Balorazioa:</Strong> ${this.balorazioa}/5</p>`: ""}
+        ${balorazioa ? `<p><strong>Balorazioa:</strong> ${this.balorazioa}/5</p>` : ""}
       </div>
     `;
   }
@@ -73,70 +85,85 @@ class Item {
 
         <h3>${this.denb} Denboraldiko estatistikak</h3>
           
-          <p><strong>Partidak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.games.appearences},0) ?? 0}</p>
-          <p><strong>Hasierako hamaikakoa:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.games.lineups},0) ?? 0}</p>
-          <p><strong>Minutuak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.games.minutes},0) ?? 0}</p>
-          <p><strong>Posizioa:</strong> ${this.estatistikak[0].games.position || "Ez dago eskuragarri"}</p>
+        <p><strong>Partidak:</strong> ${this.partidak}</p>
+        <p><strong>Hasierako hamaikakoa:</strong> ${this.hamaikakoa}</p>
+        <p><strong>Minutuak:</strong> ${this.minutuak}</p>
+        <p><strong>Posizioa:</strong> ${this.posizioa || "Ez dago eskuragarri"}</p>
 
-          <p><strong>Golak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.goals.total},0) ?? 0}</p>
-          <p><strong>Tiroak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.shots.total},0) ?? 0}</p>
-          <p><strong>Asistentziak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.goals.assists},0) ?? 0}</p>
+        <p><strong>Golak:</strong> ${this.golak}</p>
+        <p><strong>Tiroak:</strong> ${this.tiroak}</p>
+        <p><strong>Asistentziak:</strong> ${this.asistentziak}</p>
 
-          <p><strong>Txartel horiak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.cards.yellow},0) ?? 0}</p>
-          <p><strong>Txartel gorriak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.cards.red},0) ?? 0}</p>
+        <p><strong>Txartel horiak:</strong> ${this.txartelHoriak}</p>
+        <p><strong>Txartel gorriak:</strong> ${this.txartelGorriak}</p>
 
-          <p><strong>Paseak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.passes.total},0) ?? 0}</p>
-          <p><strong>Pase giltzarriak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.passes.key},0) ?? 0}</p>
-          <p><strong>Partidako faltak:</strong> ${this.estatistikak.reduce((acc,x)=>{return acc+x.fouls.committed},0) ?? 0}</p>
+        <p><strong>Paseak:</strong> ${this.paseak}</p>
+        <p><strong>Pase giltzarriak:</strong> ${this.paseGiltzarriak}</p>
+        <p><strong>Partidako faltak:</strong> ${this.faltak}</p>
           
-          <label for="nota">Balorazioa (1-5):</label>
+        <label for="nota">Balorazioa (1-5):</label>
         
         ${!gordetaDago ? `<input type="number" id="nota" name="nota" min="1" max="5" required>
           <p></p>` : `<p>${this.balorazioa}/5</p>`}
         
-          <label for="editor">IRUZKINA</label><br>
+        <label for="iruzkina">IRUZKINA</label><br>
         
-        ${!gordetaDago ? ` <textarea id="iruzkina" rows="6" cols="50" placeholder="Iruzkina"></textarea>
+        ${!gordetaDago ? `<textarea id="iruzkina" rows="6" cols="50" placeholder="Iruzkina"></textarea>
           <p></p>
-          <button type="button" id="gordeBiltegian"> Gorde biltegian</button>` : `<p>${this.iruzkina}</p>`}
-        `
-    ;
+          <button type="button" id="gordeBiltegian">Gorde biltegian</button>
+          <div id="gorde"></div>` : `<p>${this.iruzkina}</p>`}
+      </div>
+    `;
   }
 
   toBildumaKudeatu() {
-  const unekoId = this.cardId
-  return `<div class="kudeatu" data-id="${unekoId}">
-    <h2>${this.izena} ${this.abizena || ""} ${this.denb || ""}</h2>
-    <img src="${this.irudia}" alt="${this.izena}">
-    <p><strong>Balorazioa:</strong></p>
-    <input type="number" id="nota-${unekoId}" min="1" max="5" value="${this.balorazioa}"> 
-    <p><strong>Iruzkina:</strong></p>
-    <textarea id="iruzkina-${unekoId}" rows="6" cols="50" placeholder="Iruzkina">${this.iruzkina}</textarea>
-    <button type="button" id="gorde-${unekoId}">Gorde Aldaketak</button>
-    <button type="button" id="ezabatu-${unekoId}">Ezabatu Karta</button>
-    <p id="text-${unekoId}"></p>
-  </div>`;
+    const unekoId = this.cardId;
+    return `
+      <div class="kudeatu" data-id="${unekoId}">
+        <h2>${this.izena} ${this.abizena || ""} ${this.denb || ""}</h2>
+        <img src="${this.irudia}" alt="${this.izena}">
+        <p><strong>Balorazioa:</strong></p>
+        <input type="number" id="nota-${unekoId}" min="1" max="5" value="${this.balorazioa}"> 
+        <p><strong>Iruzkina:</strong></p>
+        <textarea id="iruzkina-${unekoId}" rows="6" cols="50" placeholder="Iruzkina">${this.iruzkina}</textarea>
+        <button type="button" id="gorde-${unekoId}">Gorde Aldaketak</button>
+        <button type="button" id="ezabatu-${unekoId}">Ezabatu Karta</button>
+        <p id="text-${unekoId}"></p>
+      </div>
+    `;
   }
+
   // LocalStorage-rako objektua prestatu
   toStorageObject() {
     return {
       cardId: this.cardId,
-      season: this.denb,
-      id: this.id,
-      name: this.izena,
-      lastname: this.abizena,
-      photo: this.irudia,
-      age: this.adina,
-      nationality: this.nazionalitatea,
-      birth: {
-        date: this.jaiotzeData,
-        place: this.jaiotzeLekua,
-        country: this.jaiotzeHerrialdea
-      },
-      height: this.altuera,
-      weight: this.pisua,
-      injured: this.lesionatuta,
-      estadistikak: this.estatistikak,
+      denboraldia: this.denb,
+      apiId: this.id,
+      izena: this.izena,
+      abizena: this.abizena,
+      irudia: this.irudia,
+      adina: this.adina,
+      nazionalitatea: this.nazionalitatea,
+      jaiotzeData: this.jaiotzeData,
+      jaiotzeLekua: this.jaiotzeLekua,
+      jaiotzeHerrialdea: this.jaiotzeHerrialdea,
+      altuera: this.altuera,
+      pisua: this.pisua,
+      lesionatuta: this.lesionatuta,
+      taldea: this.taldea,
+      taldeLogo: this.taldeLogo,
+      posizioa: this.posizioa,
+      partidak: this.partidak,
+      hamaikakoa: this.hamaikakoa,
+      minutuak: this.minutuak,
+      golak: this.golak,
+      tiroak: this.tiroak,
+      asistentziak: this.asistentziak,
+      txartelHoriak: this.txartelHoriak,
+      txartelGorriak: this.txartelGorriak,
+      paseak: this.paseak,
+      paseGiltzarriak: this.paseGiltzarriak,
+      faltak: this.faltak,
       gordetakoData: this.gordetakoData.toISOString(),
       iruzkina: this.iruzkina,
       balorazioa: this.balorazioa

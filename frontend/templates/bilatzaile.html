@@ -1,12 +1,12 @@
 <h2>Bilatzaile</h2>
-<p>Kaixo, lehenengo aukeratu bilatu nahi duzun taldea aukeratu, gero Jokalariaren izena bilatu eta bere denboraldia (soilik 2022 eta 2024 arteko denboraldiak daude baimendutak)</p>
+<p>Kaixo, lehenengo aukeratu bilatu nahi duzun taldea aukeratu, gero Jokalariaren izena bilatu (kontuz tildeekin) eta bere denboraldia (2024 denboraldia dago baimendutak, barkatu eragozpenak)</p>
 <section id="bilaketa" class="panel">
   <h3>Bilaketa</h3>
   <form id="form-bilatzaile">
     <input type="text" id="jokalari-bilaketa" list="jokalari-historiala" autocomplete="off" placeholder="Jokalariaren Izena" required>
     <datalist id="jokalari-historiala"></datalist>
     <input type="number" id="denboraldi-bilaketa" autocomplete="off" placeholder="Adb: 2022" min="2022", max="2024" required>
-    <input type="number" id="talde-bilaketa-jokalaria" autocomplete="off" placeholder="Aukeratu taldea behean" required>
+    <input type="text" id="talde-bilaketa-jokalaria" autocomplete="off" placeholder="Aukeratu taldea behean" required>
     <button type="submit">Bilatu</button>
   </form>
   <p id="egoera-bilatzen"></p>
