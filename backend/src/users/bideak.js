@@ -1,0 +1,24 @@
+const express = require('express')
+const isAuthenticated = require('../middleware/auth')
+const { register, login, logout, update, profila } = require('./kontrolatzailea')
+
+const router = express.Router();
+
+router.post('/register', register)
+
+router.post('/login', login)
+
+router.post('/logout',isAuthenticated, logout) //soilik loggeatuta dauden erabiltzaileak
+
+router.post('/profila',isAuthenticated, update)
+
+router.get('/profila', isAuthenticated, profila)
+
+router.get('/register', (req,res)=> res.render('register'))
+
+router.get('/login', (req,res)=>res.render('login'))
+
+
+router.get('/',isAuthenticated, (req, res)=>{res.redirect('/profila')})
+
+module.exports = router;
