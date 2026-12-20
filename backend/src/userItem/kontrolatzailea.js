@@ -2,12 +2,24 @@ const UserItem = require('./UserItem')
 
 async function itemakLortu(req,res,next){
     try{
-        const userItem= await UserItem.find({user: req.session.userId}).populate('item')
-        res.status(200).json({
-            "success": true,
-            "data": userItem,
-            "message": "Bilaketa eginda"
-        })
+        const { q, ordena = 'data', dir = 'beherantz' } = req.query
+        let lista = (await UserItem.find({user: req.session.userId}).populate('item')).filter(u => u.item)
+
+        if (typeof q === 'string' && q.trim()) {
+            const t = q.trim().toLowerCase()
+            lista = lista.filter(u => `${u.item.izena} ${u.item.abizena || ''}`.toLowerCase().includes(t))
+        }
+
+        const balioa = {
+            izena: u => `${u.item.izena} ${u.item.abizena || ''}`.toLowerCase(),
+            balorazioa: u => u.rating ?? 0,
+            golak: u => u.item.golak ?? 0,
+            data: u => u.dateSaved.getTime()
+        }[ordena] || (u => u.dateSaved.getTime())
+        const n = dir === 'gorantz' ? 1 : -1
+        lista.sort((a, b) => { const x = balioa(a), y = balioa(b); return (x < y ? -1 : x > y ? 1 : 0) * n })
+
+        res.status(200).json({ success: true, data: lista, message: "Bilaketa eginda" })
     }catch(err){
         next(err)
     }

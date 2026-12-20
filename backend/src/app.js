@@ -7,6 +7,7 @@ const userRouter = require('./users/bideak')
 const userItemRouter = require('./userItem/bideak')
 const session = require('express-session')
 const MongoStore = require('connect-mongo').default;
+const isAuthenticated = require('./middleware/auth')
 
 require('dotenv').config({ path: path.join(__dirname, '../../.env') });
 
@@ -40,6 +41,7 @@ app.use(express.urlencoded({ extended: true })); //HTML-tik req.body-ra
 app.use('/', userRouter)
 app.use('/', indexRouter)
 app.use('/images', imagesRouter)
+app.use('/api', isAuthenticated)
 app.use('/api/items', itemRouter)
 app.use('/api/bilduma', userItemRouter)
 app.use(function(req, res, next) {

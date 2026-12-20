@@ -7,6 +7,8 @@ class Item {
 
     // Informazio orokorra
     this.id = idBase;
+    this.itemId = ApiDatuak.itemId || ApiDatuak._id;  
+    this.userItemId = ApiDatuak.userItemId;            
     this.izena = ApiDatuak.izena;
     this.abizena = ApiDatuak.abizena;
     this.irudia = ApiDatuak.irudia;
@@ -119,7 +121,7 @@ class Item {
   toBildumaKudeatu() {
     const unekoId = this.cardId;
     return `
-      <div class="kudeatu" data-id="${unekoId}">
+    <div class="kudeatu" data-id="${unekoId}" data-uid="${this.userItemId || ''}">
         <h2>${this.izena} ${this.abizena || ""} ${this.denb || ""}</h2>
         <img src="${this.irudia}" alt="${this.izena}">
         <p><strong>Balorazioa:</strong></p>
@@ -136,42 +138,26 @@ class Item {
   // LocalStorage-rako objektua prestatu
   toStorageObject() {
     return {
-      cardId: this.cardId,
-      denboraldia: this.denb,
-      apiId: this.id,
-      izena: this.izena,
-      abizena: this.abizena,
-      irudia: this.irudia,
-      adina: this.adina,
-      nazionalitatea: this.nazionalitatea,
-      jaiotzeData: this.jaiotzeData,
-      jaiotzeLekua: this.jaiotzeLekua,
-      jaiotzeHerrialdea: this.jaiotzeHerrialdea,
-      altuera: this.altuera,
-      pisua: this.pisua,
-      lesionatuta: this.lesionatuta,
-      taldea: this.taldea,
-      taldeLogo: this.taldeLogo,
-      posizioa: this.posizioa,
-      partidak: this.partidak,
-      hamaikakoa: this.hamaikakoa,
-      minutuak: this.minutuak,
-      golak: this.golak,
-      tiroak: this.tiroak,
-      asistentziak: this.asistentziak,
-      txartelHoriak: this.txartelHoriak,
-      txartelGorriak: this.txartelGorriak,
-      paseak: this.paseak,
-      paseGiltzarriak: this.paseGiltzarriak,
-      faltak: this.faltak,
-      gordetakoData: this.gordetakoData.toISOString(),
-      iruzkina: this.iruzkina,
-      balorazioa: this.balorazioa
+      item: this.itemId,
+      balorazioa: this.balorazioa,
+      iruzkina: this.iruzkina
     };
   }
+  
 
   // LocalStorage-tik objektua berreraiki
   static fromStorageObject(obj) {
+    if (obj.item) {
+      return new Item({
+        ...obj.item,
+        balorazioa: obj.rating,
+        iruzkina: obj.comment,
+        gordetakoData: obj.dateSaved,
+        userItemId: obj._id
+      });
+    }
     return new Item(obj);
   }
+
+  
 }

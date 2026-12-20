@@ -1,62 +1,63 @@
 const BILDUMA_GAKOA = 'bilduma';
 
 class bildumaStorage {
-  static async denakLortu() {
-    const json = await fetch('/api/bilduma')
-    const bilduma = await json.json()
-    if(bilduma.success && bilduma.data.length>0){
-      return bilduma.data
-    }else{
-      return []
+  static async denakLortu(aukerak={}) {
+    const params = new URLSearchParams();
+    if(aukerak.q!==undefined){
+      params.set('q', aukerak.q)
     }
+    if(aukerak.ordena!==undefined){
+      params.set('ordena', aukerak.ordena)
+    }
+    if(aukerak.dir!==undefined){
+      params.set('dir', aukerak.dir)
+    }
+    const katea = params.toString()
+    const json = await this.eskatu(`/api/bilduma?${katea}`)
+    const bilduma = await json.json()
+
+    return bilduma.success ? bilduma.data.filter(ui => ui.item) : []
   }
 
   static async gorde(item) {
-    
-      const json=await fetch('/api/bilduma', {method: "POST",
-      headers: {
-        "Content-Type": "application/json; charset=UTF-8",
-      },
-      body: JSON.stringify({item: item.cardId, iruzkina: item.iruzkina, balorazioa: item.balorazioa})
-    })
-    const erantzuna = await json.json();
-    if(!erantzuna.success){
-      return false
-    }
-    return true
+    const json = await this.eskatu('/api/bilduma', {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=UTF-8" },
+      body: JSON.stringify(item.toStorageObject())
+    });
+    const erantzuna = await json.json()
+    return erantzuna.success === true
   }
 
-  static async itemBezalaLortu() {
-    const bilduma = await bildumaStorage.denakLortu()
+  static async itemBezalaLortu(aukerak={}) {
+    const bilduma = await bildumaStorage.denakLortu(aukerak)
     return bilduma.map(item=>Item.fromStorageObject(item))
   }
 
   static async ezabatu(id) {
-    await fetch(`/api/bilduma/${id}`, {
+    await this.eskatu(`/api/bilduma/${id}`, {
       method: 'DELETE',
       headers: {
         'Content-Type': 'application/json',
       }
-    });
+    })
   }
 
   static async eguneratu(id, balorazioa, iruzkina){
-    await fetch(`/api/bilduma/${id}`, {
+    await this.eskatu(`/api/bilduma/${id}`, {
       method: 'PATCH', // Método HTTP en mayúsculas
       headers: {
         'Content-Type': 'application/json', // Indica que envías JSON
       },
       body: JSON.stringify({balorazioa: balorazioa, iruzkina:iruzkina}) 
-    });
+    })
   }
 
   static async hustu() {
-    await fetch(`/api/bilduma/`, {
-      method: 'DELETE',
+    await this.eskatu(`/api/bilduma/`, {method: 'DELETE',
       headers: {
         'Content-Type': 'application/json',
-      }
-    });
+      }});
   }
 
   static lortuHistoriala(gakoa) {
@@ -89,4 +90,14 @@ class bildumaStorage {
     const historiala = bildumaStorage.lortuHistoriala(gakoa);
     datalist.innerHTML = historiala.map(item => `<option value="${item.balioa}">${new Date(item.data).toLocaleDateString()}</option>`).join("");
   }
+
+    static async eskatu(url, aukerak = {}) {
+    const erantzuna = await fetch(url, aukerak);
+    if (erantzuna.status === 401) {
+      window.location.href = '/login';
+      throw new Error('Saioa iraungi da');
+    }
+    return erantzuna;
+  }
+
 }

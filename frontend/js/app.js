@@ -20,38 +20,14 @@ function erakutsiBilduma() {
 }
 
 async function aplikatuIragazkiak() {
-  const nireBilduma = await bildumaStorage.itemBezalaLortu();
 
-  const testua = (document.getElementById("jokalariaBilaketa").value || "").toLowerCase();
-  const filtratu = nireBilduma.filter(item =>
-    ((item.izena).toLowerCase()).startsWith(testua) ||
-    (((item.abizena || "")).toLowerCase()).startsWith(testua)
-  );
+  const q = (document.getElementById("jokalariaBilaketa").value || "").toLowerCase();
+  const ordena = document.getElementById("Ordenatu").value; 
+  const dir = document.getElementById("Ordena").value; 
 
-  const irizpidea = document.getElementById("Ordenatu").value; 
-  const norabidea = document.getElementById("Ordena").value; 
+  const nireBilduma = await bildumaStorage.itemBezalaLortu({q, ordena,dir});
 
-  const ordenatuta =filtratu.sort((a, b) => {
-    let emaitza = 0;
-
-    if (irizpidea === "izena") {
-      emaitza = a.izena.localeCompare(b.izena);
-    } else if (irizpidea === "balorazioa") {
-      emaitza = Number(a.balorazioa) - Number(b.balorazioa);
-    } else if (irizpidea === "golak") {
-      const golakA = a.golak;
-      const golakB = b.golak;
-      emaitza = golakA - golakB;
-    }
-    
-    if(norabidea==="gorantz"){
-      return emaitza;
-    }else{
-      return -emaitza;
-    } 
-  });
-
-  eguneratuBilduma(ordenatuta);
+  eguneratuBilduma(nireBilduma);
 }
 
 function eguneratuBilduma(bilduma) {
@@ -116,17 +92,18 @@ function erakutsiBildumaKudeatzailea(){
     const kromoa = event.target.closest(".kudeatu")
     if(!kromoa) return
     const unekoId = kromoa.dataset.id
+    const uid = kromoa.dataset.uid
     if(event.target.id === `gorde-${unekoId}`){
       const nota = lista.querySelector(`#nota-${unekoId}`)
       if(nota.value.trim()==="" || Number(nota.value)>5 || Number(nota.value)<1){
         nota.value="3";
       }
       const iruzkina=lista.querySelector(`#iruzkina-${unekoId}`).value
-      await bildumaStorage.eguneratu(unekoId,nota.value,iruzkina)
+      await bildumaStorage.eguneratu(uid,nota.value,iruzkina)
       lista.querySelector(`#text-${unekoId}`).textContent=`${kromoa.querySelector('h2').textContent} eguneratu da`
     }
     if(event.target.id === `ezabatu-${unekoId}`){
-      await bildumaStorage.ezabatu(unekoId)
+      await bildumaStorage.ezabatu(uid)
       eguneratuKudeatzailea()
     }
   })

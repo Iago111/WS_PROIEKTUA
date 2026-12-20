@@ -20,6 +20,6 @@ router.get('/register', (req,res)=> res.render('register'))
 router.get('/login', (req,res)=>res.render('login'))
 
 
-router.get('/',isAuthenticated, (req, res)=>{res.sendFile(path.join(__dirname, '../../../frontend/index.html'));})
+router.get(['/', '/index.html'], isAuthenticated, (req, res) => {res.sendFile(path.join(__dirname, '../../../frontend/index.html'));})
 
 module.exports = router;

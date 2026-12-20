@@ -56,30 +56,34 @@ async function logout(req, res, next) {
 async function update(req, res, next) {
     try {
         const { name, lastName, email, password } = req.body;
-        const update = { name, lastName, email };
-        if (password) {
-            const hash = await bcrypt.hash(password, 10);
-            update.password = hash;
-        }
-        const ok = await User.findOne({
-            email: email,
-            _id: { $ne: req.session.userId }
-        });
-        if (ok) {
-            return res.status(409).json({
-                success: false,
-                error: {
-                    code: "CONFLICT",
-                    message: "email hori badago hautatuta",
-                    details: ["email"]
-                }
-            });
+        const update = {};
+        
+        if (name && name.trim()) update.name = name.trim();
+        if (lastName && lastName.trim()) update.lastName = lastName.trim();
+        if (email && email.trim()) update.email = email.trim().toLowerCase();
+        if (password) update.password = await bcrypt.hash(password, 10);
+
+        if (update.email) {
+            if (!/^\S+@\S+\.\S+$/.test(update.email)) {
+                return res.status(400).json({
+                    success: false,
+                    error: { code: "VALIDATION_ERROR", message: "Email ez da baliozkoa", details: ["email"] }
+                });
+            }
+            const ok = await User.findOne({ email: update.email, _id: { $ne: req.session.userId } });
+            if (ok) {
+                return res.status(409).json({
+                    success: false,
+                    error: { code: "CONFLICT", message: "email hori badago hautatuta", details: ["email"] }
+                });
+            }
         }
         await User.updateOne(
             { _id: req.session.userId },
-            { $set: update }
+            { $set: update },
+            { runValidators: true }
         );
-        req.session.user = name;
+        if (update.name) req.session.user = update.name;
         res.redirect('/');
     } catch (err) {
         next(err);
