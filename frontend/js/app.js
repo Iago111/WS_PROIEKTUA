@@ -165,7 +165,7 @@ function erakutsiAtala(izena) {
   atala.classList.add('aktiboa');
 
   if (izena === 'bilduma') {
-    erakutsiBilduma();
+    aplikatuIragazkiak();
   }else if (izena=='kudeatuBilduma'){
     eguneratuKudeatzailea();
   }else if (izena=='estatistikak'){
