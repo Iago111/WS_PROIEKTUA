@@ -1,6 +1,6 @@
 const express = require('express')
 const {itemBalidazioa, idBalidazioa, erroreakEgiaztatu} = require('../middleware/balidazioa')
-const { getItems, getItemById } = require('./kontrolatzaile')
+const { getItems, getItemById } = require('./kontrolatzailea')
 
 const router = express.Router();
 

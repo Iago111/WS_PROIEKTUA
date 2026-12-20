@@ -4,6 +4,7 @@ var path = require('path');
 const logger = require('./middleware/logger')
 const itemRouter = require('./items/bideak');
 const userRouter = require('./users/bideak')
+const userItemRouter = require('./userItem/bideak')
 const session = require('express-session')
 const MongoStore = require('connect-mongo').default;
 
@@ -40,7 +41,7 @@ app.use('/', userRouter)
 app.use('/', indexRouter)
 app.use('/images', imagesRouter)
 app.use('/api/items', itemRouter)
-
+app.use('/api/bilduma', userItemRouter)
 app.use(function(req, res, next) {
   next(createError(404));
 });

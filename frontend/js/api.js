@@ -78,14 +78,14 @@ async function bilatuApi() {
           const balorazioa = document.getElementById("nota");
           const iruzkina = document.getElementById("iruzkina");
 
-          gordetzekoBotoia.addEventListener("click", function() {
+          gordetzekoBotoia.addEventListener("click", async function() {
             if(balorazioa.value.trim()==="" || Number(balorazioa.value)>5 || Number(balorazioa.value)<1){
               balorazioa.value="3";
             }
             player.balorazioa = balorazioa.value;
             player.iruzkina = iruzkina.value;
             const gordeTestua=document.getElementById("gorde")
-            const gorde =bildumaStorage.gorde(player);
+            const gorde =await bildumaStorage.gorde(player);
             if(gorde){
               gordeTestua.innerHTML=`<p>${player.izena} ${player.abizena} gorde da`
             }else{
@@ -201,7 +201,7 @@ async function bilatuApi() {
       emaitzak.innerHTML = player.toHTML(false);
       jokalariDatuak.innerHTML = player.toXehetasunHTML(true);
 
-      const gordeta = bildumaStorage.gorde(player);
+      const gordeta = await bildumaStorage.gorde(player);
       if (gordeta) {
         harrituEgoera.textContent = `${player.izena} ${player.abizena || ""} (${player.denboraldia || ""}) bilduman gorde da.`;
       } else {

@@ -1,9 +1,9 @@
 const isAuthenticated = (req, res, next) => {
-if (req.session.user) {
+if (req.session.userId) {
     next(); // jarraitu
 } else {
     if (req.originalUrl.startsWith('/api')){  /// api/bildua eta api/items kontzebatzen du
-        return res.status(401).json({error: 'logeatu mesedez'})
+        return res.status(401).json({ success: false, error: { code: "ERROR", message: "erregistratu", details: []  } })
     }
     res.redirect('/login'); // login-era
 }

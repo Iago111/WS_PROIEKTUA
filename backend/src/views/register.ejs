@@ -6,7 +6,7 @@
     <title>Erregistroa</title>
 </head>
 <body>
-
+    <% if (typeof error !== 'undefined' && error) { %> <p><%= error %></p> <% } %>
     <h3>Erregistroa</h3>
     <form action="/register" method="POST">
         <input type="text" name="username" placeholder="Izena" required>
@@ -15,6 +15,8 @@
         <input type="password" name="password" placeholder="Pasahitza" required>
         <button type="submit">Erregistratu</button>
     </form>
+
+    <a href="/login">Badekozu konturik? Logeatu</a>
 
 </body>
 </html>

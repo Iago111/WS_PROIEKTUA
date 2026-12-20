@@ -19,8 +19,8 @@ function erakutsiBilduma() {
   aplikatuIragazkiak();
 }
 
-function aplikatuIragazkiak() {
-  const nireBilduma = bildumaStorage.itemBezalaLortu();
+async function aplikatuIragazkiak() {
+  const nireBilduma = await bildumaStorage.itemBezalaLortu();
 
   const testua = (document.getElementById("jokalariaBilaketa").value || "").toLowerCase();
   const filtratu = nireBilduma.filter(item =>
@@ -39,8 +39,8 @@ function aplikatuIragazkiak() {
     } else if (irizpidea === "balorazioa") {
       emaitza = Number(a.balorazioa) - Number(b.balorazioa);
     } else if (irizpidea === "golak") {
-      const golakA = a.estatistikak.reduce((acc, x) => acc + (x.goals.total || 0), 0);
-      const golakB = b.estatistikak.reduce((acc, x) => acc + (x.goals.total || 0), 0);
+      const golakA = a.golak;
+      const golakB = b.golak;
       emaitza = golakA - golakB;
     }
     
@@ -111,7 +111,7 @@ function erakutsiBildumaKudeatzailea(){
   hustuBotoia.addEventListener("click",hustuBiltegia)
 
   const lista = document.getElementById("lista-kudeatu")
-  lista.addEventListener("click",function(event){
+  lista.addEventListener("click", async function(event){
 
     const kromoa = event.target.closest(".kudeatu")
     if(!kromoa) return
@@ -122,19 +122,19 @@ function erakutsiBildumaKudeatzailea(){
         nota.value="3";
       }
       const iruzkina=lista.querySelector(`#iruzkina-${unekoId}`).value
-      bildumaStorage.eguneratu(unekoId,nota.value,iruzkina)
+      await bildumaStorage.eguneratu(unekoId,nota.value,iruzkina)
       lista.querySelector(`#text-${unekoId}`).textContent=`${kromoa.querySelector('h2').textContent} eguneratu da`
     }
     if(event.target.id === `ezabatu-${unekoId}`){
-      bildumaStorage.ezabatu(unekoId)
+      await bildumaStorage.ezabatu(unekoId)
       eguneratuKudeatzailea()
     }
   })
   eguneratuKudeatzailea()
 }
-function eguneratuKudeatzailea(){
+async function eguneratuKudeatzailea(){
   const lista = document.getElementById("lista-kudeatu")
-  const bilduma=bildumaStorage.itemBezalaLortu();
+  const bilduma= await bildumaStorage.itemBezalaLortu();
   if(bilduma.length===0){
     lista.innerHTML=`<p>Ez daude kartarik</p>`
     return
@@ -142,9 +142,9 @@ function eguneratuKudeatzailea(){
   lista.innerHTML = bilduma.map(item=>item.toBildumaKudeatu()).join("")
 }
 
-function hustuBiltegia(){
+async function hustuBiltegia(){
   if (!confirm("Ziur zaude bilduma osoa ezabatu nahi duzula?")) return
-  bildumaStorage.hustu()
+  await bildumaStorage.hustu()
   eguneratuKudeatzailea()
 }
 
@@ -194,8 +194,8 @@ function erakutsiAtala(izena) {
   if (boton) boton.classList.add('active');
 }*/
 
-function kalkulatuEstatistikak(){
-  const nireBilduma = bildumaStorage.itemBezalaLortu();
+async function kalkulatuEstatistikak(){
+  const nireBilduma = await bildumaStorage.itemBezalaLortu();
 
   const guztira = document.getElementById("guztira");
   const batezBestekoa = document.getElementById("batezBestekoa");
@@ -254,17 +254,13 @@ function kalkulatuEstatistikak(){
   }).join("");
   //Gol gehien
   const jokalariGolak = nireBilduma.reduce((max, jokalaria) => {
-    if (!max.estatistikak) return jokalaria;
-    if (!jokalaria.estatistikak) return max;
-    const maxGolak = max.estatistikak.reduce((acc, x) => acc + (x.goals.total || 0), 0);
-    const jokalariGolak = jokalaria.estatistikak.reduce((acc, x) => acc + (x.goals.total || 0), 0);
+    const maxGolak = max.golak;
+    const jokalariGolak = jokalaria.golak;
     return jokalariGolak > maxGolak ? jokalaria : max;
   }, nireBilduma[0]);
 
   let golTotak = 0;
-  if (jokalariGolak.estatistikak) {
-    golTotak = jokalariGolak.estatistikak.reduce((acc, x) => acc + (x.goals.total || 0), 0);
-  }
+  golTotak = jokalariGolak.golak
   gehienGolak.textContent = `${jokalariGolak.izena} ${jokalariGolak.abizena} (${golTotak})`;
 }
 

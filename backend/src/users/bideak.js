@@ -1,3 +1,4 @@
+const path = require('path')
 const express = require('express')
 const isAuthenticated = require('../middleware/auth')
 const { register, login, logout, update, profila } = require('./kontrolatzailea')
@@ -19,6 +20,6 @@ router.get('/register', (req,res)=> res.render('register'))
 router.get('/login', (req,res)=>res.render('login'))
 
 
-router.get('/',isAuthenticated, (req, res)=>{res.redirect('/profila')})
+router.get('/',isAuthenticated, (req, res)=>{res.sendFile(path.join(__dirname, '../../../frontend/index.html'));})
 
 module.exports = router;

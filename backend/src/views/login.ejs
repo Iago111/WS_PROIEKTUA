@@ -6,13 +6,15 @@
     <title>Saioa hasi</title>
 </head>
 <body>
-
+    <% if (typeof error !== 'undefined' && error) { %> <p><%= error %></p> <% } %>
     <h3>Saioa hasi</h3>
     <form action="/login" method="POST">
         <input type="email" name="email" placeholder="Email" required>
         <input type="password" name="password" placeholder="Pasahitza" required>
         <button type="submit">Sartu</button>
     </form>
+
+    <a href="/register">Ez duzu konturik? Erregistratu</a>
 
 </body>
 </html>

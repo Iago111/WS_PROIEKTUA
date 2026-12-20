@@ -1,50 +1,62 @@
 const BILDUMA_GAKOA = 'bilduma';
 
 class bildumaStorage {
-  static denakLortu() {
-    const bilduma = localStorage.getItem(BILDUMA_GAKOA)
-    if(bilduma){
-      return JSON.parse(bilduma)
+  static async denakLortu() {
+    const json = await fetch('/api/bilduma')
+    const bilduma = await json.json()
+    if(bilduma.success && bilduma.data.length>0){
+      return bilduma.data
     }else{
       return []
     }
   }
 
-  static gorde(item) {
-    const bilduma=bildumaStorage.denakLortu()
-    const aurkitua = bilduma.find(x=>x.cardId===item.cardId) 
-    if(!aurkitua){
-      bilduma.push(item.toStorageObject())
-      localStorage.setItem(BILDUMA_GAKOA, JSON.stringify(bilduma))
-      return true
-    }else{
+  static async gorde(item) {
+    
+      const json=await fetch('/api/bilduma', {method: "POST",
+      headers: {
+        "Content-Type": "application/json; charset=UTF-8",
+      },
+      body: JSON.stringify({item: item.cardId, iruzkina: item.iruzkina, balorazioa: item.balorazioa})
+    })
+    const erantzuna = await json.json();
+    if(!erantzuna.success){
       return false
     }
+    return true
   }
 
-  static itemBezalaLortu() {
-    const bilduma = bildumaStorage.denakLortu()
+  static async itemBezalaLortu() {
+    const bilduma = await bildumaStorage.denakLortu()
     return bilduma.map(item=>Item.fromStorageObject(item))
   }
 
-  static ezabatu(id) {
-    const bilduma = bildumaStorage.denakLortu()
-    const bildumaBerria=bilduma.filter(item=>item.cardId!=id)
-    localStorage.setItem(BILDUMA_GAKOA, JSON.stringify(bildumaBerria))
+  static async ezabatu(id) {
+    await fetch(`/api/bilduma/${id}`, {
+      method: 'DELETE',
+      headers: {
+        'Content-Type': 'application/json',
+      }
+    });
   }
 
-  static eguneratu(id, balorazioa, iruzkina){
-    const bilduma = bildumaStorage.denakLortu()
-    const aurkitua = bilduma.find(x=>x.cardId===id) 
-    if (aurkitua){  
-      aurkitua.balorazioa=balorazioa
-      aurkitua.iruzkina=iruzkina
-      localStorage.setItem(BILDUMA_GAKOA, JSON.stringify(bilduma))
-    }
+  static async eguneratu(id, balorazioa, iruzkina){
+    await fetch(`/api/bilduma/${id}`, {
+      method: 'PATCH', // Método HTTP en mayúsculas
+      headers: {
+        'Content-Type': 'application/json', // Indica que envías JSON
+      },
+      body: JSON.stringify({balorazioa: balorazioa, iruzkina:iruzkina}) 
+    });
   }
 
-  static hustu() {
-    localStorage.removeItem(BILDUMA_GAKOA);
+  static async hustu() {
+    await fetch(`/api/bilduma/`, {
+      method: 'DELETE',
+      headers: {
+        'Content-Type': 'application/json',
+      }
+    });
   }
 
   static lortuHistoriala(gakoa) {
