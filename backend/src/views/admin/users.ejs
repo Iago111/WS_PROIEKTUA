@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erabiltzaileak</title>
+    <style>table{border-collapse:collapse} td,th{border:1px solid #ccc;padding:4px 8px} img{width:40px} .errorea{color:#b00}</style>
+</head>
+<body>
+    <h1>Erabiltzaileak</h1>
+    <a href="/admin">Administrazioa</a>
+
+    <form id="iragazkiak">
+        <input id="bilatu" name="q" placeholder="Izena, abizena edo email" maxlength="60">
+        <select name="role"><option value="">Rol guztiak</option><option value="user">user</option><option value="admin">admin</option></select>
+        <button type="submit">Bilatu</button>
+        <button type="button" id="berria-botoia">Erabiltzaile berria</button>
+    </form>
+
+    <p id="mezua"></p>
+    <table>
+        <thead><tr><th>Izena</th><th>Email</th><th>Rola</th><th>Sortua</th><th></th></tr></thead>
+        <tbody id="erabiltzaileak"></tbody>
+    </table>
+
+    <section id="formularioa-atala" hidden>
+        <h2 id="formularioa-titulua">Erabiltzaile berria</h2>
+        <form id="erabiltzaile-formularioa">
+            <input type="hidden" name="id">
+            <input name="name" placeholder="Izena" required maxlength="30">
+            <input name="lastName" placeholder="Abizena" maxlength="60">
+            <input name="email" type="email" placeholder="Email" required>
+            <select name="role"><option value="user">user</option><option value="admin">admin</option></select>
+            <input name="password" type="password" placeholder="Pasahitza" minlength="6">
+            <small id="pasahitz-oharra"></small>
+            <p id="formularioa-erroreak" class="errorea"></p>
+            <button type="submit">Gorde</button>
+            <button type="button" id="utzi-botoia">Utzi</button>
+        </form>
+    </section>
+
+    <section id="bilduma-atala" hidden>
+        <h2 id="bilduma-titulua"></h2>
+        <table>
+            <thead><tr><th></th><th>Jokalaria</th><th>Taldea</th><th>Balorazioa</th><th>Iruzkina</th><th>Data</th></tr></thead>
+            <tbody id="bilduma"></tbody>
+        </table>
+    </section>
+
+    <script>const NIRE_ID = "<%= nireId %>";</script>
+    <script src="/public/js/admin-users.js"></script>
+</body>
+</html>

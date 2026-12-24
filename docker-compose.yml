@@ -23,6 +23,8 @@ services:
       - PORT=3000
       - MONGODB_URI=mongodb://database:27017/katalogoa
       - SESSION_SECRET=${SESSION_SECRET:-garapen-sekretua-aldatu}
+      - ADMIN_EMAIL=${ADMIN_EMAIL:-admin@admin.com}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-admin}
     depends_on:
       database:
         condition: service_healthy

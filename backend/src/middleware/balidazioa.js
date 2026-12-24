@@ -1,4 +1,5 @@
-const {query, param, validationResult } = require('express-validator');
+const {query, param, body, validationResult } = require('express-validator');
+const Item = require('../items/Item')
 
 const idBalidazioa = [
     param("id").isMongoId().withMessage("Id baliogabea")
@@ -21,4 +22,71 @@ const erroreakEgiaztatu = (req, res, next) => {
   next(err);
 };
 
-module.exports = { idBalidazioa, itemBalidazioa, erroreakEgiaztatu };
+
+// 4. milestonea: /api/users (admin)
+const ROLAK = ['user', 'admin']
+
+const userZerrendaBalidazioa = [
+    query("q").optional().isString().trim().isLength({max:60}),
+    query("role").optional().isIn(ROLAK).withMessage(`role: ${ROLAK.join(', ')}`)
+]
+
+const userDatuak = [
+    body("name").isString().trim().notEmpty().withMessage("Izena derrigorrezkoa da").isLength({max:30}),
+    body("lastName").optional().isString().trim().isLength({max:60}),
+    body("email").isString().trim().isEmail().withMessage("Email ez da baliozkoa").toLowerCase(),
+    body("role").isIn(ROLAK).withMessage(`role: ${ROLAK.join(', ')}`)
+]
+
+const userSortuBalidazioa = [
+    ...userDatuak,
+    body("password").isString().isLength({min:6}).withMessage("Pasahitzak gutxienez 6 karaktere")
+]
+
+// PUT: pasahitza aukerakoa (hutsik → ez aldatu)
+const userOrdezkatuBalidazioa = [
+    ...idBalidazioa,
+    ...userDatuak,
+    body("password").optional({values:'falsy'}).isString().isLength({min:6}).withMessage("Pasahitzak gutxienez 6 karaktere")
+]
+
+
+// 5. milestonea: katalogoaren kudeaketa (multipart: dena testu gisa iristen da)
+const POSIZIOAK = Item.schema.path('posizioa').enumValues
+const ESTATISTIKAK = ['partidak', 'hamaikakoa', 'minutuak', 'golak', 'tiroak', 'asistentziak',
+    'txartelHoriak', 'txartelGorriak', 'paseak', 'paseGiltzarriak', 'faltak']
+
+const testua = (eremua, max) => body(eremua).isString().trim().isLength({max}).withMessage(`${eremua}: gehienez ${max} karaktere`)
+const zenbakia = (eremua, min, max) => body(eremua).isInt({min, max}).withMessage(`${eremua}: ${min} eta ${max} artean`).toInt()
+
+// osoa=true: POST eta PUT (jokalari osoa); false: PATCH (bidalitako eremuak bakarrik)
+function itemDatuak(osoa) {
+    const behar = (araua) => osoa ? araua.notEmpty().withMessage("Derrigorrezkoa") : araua.optional()
+    const aukerakoa = (araua) => araua.optional({values:'falsy'})
+    return [
+        behar(testua("izena", 100)),
+        behar(testua("taldea", 100)),
+        behar(zenbakia("denboraldia", 2000, 2100)),
+        behar(body("posizioa").isIn(POSIZIOAK).withMessage(`posizioa: ${POSIZIOAK.join(', ')}`)),
+        aukerakoa(testua("abizena", 100)),
+        aukerakoa(zenbakia("adina", 14, 60)),
+        aukerakoa(testua("nazionalitatea", 60)),
+        aukerakoa(body("jaiotzeData").isISO8601().withMessage("jaiotzeData: UUUU-HH-EE")),
+        aukerakoa(testua("jaiotzeLekua", 80)),
+        aukerakoa(testua("jaiotzeHerrialdea", 60)),
+        aukerakoa(testua("altuera", 20)),
+        aukerakoa(testua("pisua", 20)),
+        body("lesionatuta").optional().isBoolean().withMessage("lesionatuta: true edo false").toBoolean(),
+        ...ESTATISTIKAK.map(e => aukerakoa(zenbakia(e, 0, 100000)))
+    ]
+}
+
+const itemSortuBalidazioa = itemDatuak(true)
+const itemOrdezkatuBalidazioa = [...idBalidazioa, ...itemDatuak(true)]
+const itemAldatuBalidazioa = [...idBalidazioa, ...itemDatuak(false)]
+
+module.exports = {
+    idBalidazioa, itemBalidazioa, erroreakEgiaztatu,
+    userZerrendaBalidazioa, userSortuBalidazioa, userOrdezkatuBalidazioa,
+    itemSortuBalidazioa, itemOrdezkatuBalidazioa, itemAldatuBalidazioa
+};

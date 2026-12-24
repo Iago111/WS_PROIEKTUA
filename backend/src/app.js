@@ -8,6 +8,9 @@ const userItemRouter = require('./userItem/bideak')
 const session = require('express-session')
 const MongoStore = require('connect-mongo').default;
 const isAuthenticated = require('./middleware/auth')
+const { isAdmin } = require('./middleware/auth')
+const adminRouter = require('./admin/bideak')
+const userApiRouter = require('./users/apiBideak')
 
 require('dotenv').config({ path: path.join(__dirname, '../../.env') });
 
@@ -41,9 +44,12 @@ app.use(express.urlencoded({ extended: true })); //HTML-tik req.body-ra
 app.use('/', userRouter)
 app.use('/', indexRouter)
 app.use('/images', imagesRouter)
+app.use('/public', express.static(path.join(__dirname, '../public'))) // admin orrien JavaScript-a
+app.use('/admin', isAuthenticated, isAdmin, adminRouter)
 app.use('/api', isAuthenticated)
 app.use('/api/items', itemRouter)
 app.use('/api/bilduma', userItemRouter)
+app.use('/api/users', isAdmin, userApiRouter)
 app.use(function(req, res, next) {
   next(createError(404));
 });
