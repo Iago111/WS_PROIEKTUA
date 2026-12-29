@@ -76,7 +76,9 @@ function itemDatuak(osoa) {
         aukerakoa(testua("jaiotzeHerrialdea", 60)),
         aukerakoa(testua("altuera", 20)),
         aukerakoa(testua("pisua", 20)),
-        body("lesionatuta").optional().isBoolean().withMessage("lesionatuta: true edo false").toBoolean(),
+        osoa
+        ? body("lesionatuta").optional().isBoolean().withMessage("lesionatuta: true edo false").toBoolean()
+        : body("lesionatuta").optional({ values: 'falsy' }).isBoolean().withMessage("lesionatuta: true edo false").toBoolean(),
         ...ESTATISTIKAK.map(e => aukerakoa(zenbakia(e, 0, 100000)))
     ]
 }
