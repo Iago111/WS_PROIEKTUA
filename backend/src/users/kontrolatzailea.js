@@ -1,8 +1,13 @@
 const User = require('./User');
 const bcrypt = require('bcryptjs');
+const { validationResult } = require('express-validator');
 
 async function register(req, res, next) {
     try {
+        const result = validationResult(req);
+        if (!result.isEmpty()) {
+            return res.status(400).render('register', { error: result.array()[0].msg });
+        }
         const { username, lastname, email, password } = req.body;
         const ok = await User.findOne({ email: email });
         if (ok) {
@@ -53,8 +58,24 @@ async function logout(req, res, next) {
     }
 }
 
+// Profilaren formularioa berriro erakutsi, errorearekin
+async function profilaErrorea(req, res, status, error) {
+    const user = await User.findById(req.session.userId);
+    if (!user) return res.redirect('/login');
+    res.status(status).render('profila', {
+        name: user.name,
+        lastName: user.lastName,
+        email: user.email,
+        error: error
+    });
+}
+
 async function update(req, res, next) {
     try {
+        const result = validationResult(req);
+        if (!result.isEmpty()) {
+            return await profilaErrorea(req, res, 400, result.array()[0].msg);
+        }
         const { name, lastName, email, password } = req.body;
         const update = {};
         
@@ -72,10 +93,7 @@ async function update(req, res, next) {
             }
             const ok = await User.findOne({ email: update.email, _id: { $ne: req.session.userId } });
             if (ok) {
-                return res.status(409).json({
-                    success: false,
-                    error: { code: "CONFLICT", message: "email hori badago hautatuta", details: ["email"] }
-                });
+                return await profilaErrorea(req, res, 409, "email hori badago hautatuta");
             }
         }
         await User.updateOne(

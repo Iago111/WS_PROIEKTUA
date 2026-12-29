@@ -8,5 +8,7 @@ router.get('/', (req, res) => res.render('admin/index'))
 
 router.get('/users', (req, res) => res.render('admin/users', { nireId: req.session.userId }))
 
+router.get('/items', (req, res) => res.render('admin/items', { posizioak: Item.schema.path('posizioa').enumValues }))
+
 
 module.exports = router;

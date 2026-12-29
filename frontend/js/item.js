@@ -16,7 +16,7 @@ class Item {
     this.nazionalitatea = ApiDatuak.nazionalitatea;
 
     // Jaiotzaren informazioa
-    this.jaiotzeData = ApiDatuak.jaiotzeData;
+    this.jaiotzeData = ApiDatuak.jaiotzeData?.slice(0, 10); // ISO data: UUUU-HH-EE
     this.jaiotzeLekua = ApiDatuak.jaiotzeLekua;
     this.jaiotzeHerrialdea = ApiDatuak.jaiotzeHerrialdea;
 

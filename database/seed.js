@@ -11,6 +11,13 @@ async function seed(){
     try{  
         await mongoose.connect(config.mongodbUri)
 
+        // Katalogoa beteta badago, ez kargatu ezer: ezabatutakoak berriro agertuko lirateke
+        const kopurua = await Item.countDocuments()
+        if (kopurua > 0) {
+            console.log('Seed: katalogoa beteta dago, ez da ezer kargatu')
+            return
+        }
+
         const bidea = path.join(__dirname, 'data/items.json')
         const edukia = fs.readFileSync(bidea, 'utf-8')
 

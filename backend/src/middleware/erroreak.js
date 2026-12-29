@@ -26,7 +26,7 @@ module.exports = (err,req,res,next) =>{
     } else if (err.name === 'MulterError') {
         status = 400
         code = "INVALID FILE"
-        message = err.code === 'LIMIT_FILE_SIZE' ? "Irudiak gehienez 2 MB" : err.message
+        message = err.code === 'LIMIT_FILE_SIZE' ? "Irudiak gehienez 5 MB" : err.message
     } else if (status === 404 && !code) {
         code = "NOT FOUND"
     }

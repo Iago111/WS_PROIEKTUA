@@ -1,6 +1,13 @@
 const multer = require('multer');
 const path = require('path');
 
+// Luzapena fitxategiaren motatik hartzen da, ez izenetik
+const LUZAPENAK = {
+    'image/jpeg': '.jpg',
+    'image/png': '.png',
+    'image/webp': '.webp',
+    'image/gif': '.gif'
+};
 const imagesDir = path.join(__dirname, '../../public/images');
 
 const storage = multer.diskStorage({
@@ -8,7 +15,7 @@ const storage = multer.diskStorage({
         cb(null, imagesDir);
     },
     filename: function (req, file, cb) {
-        const ext = path.extname(file.originalname).toLowerCase();
+        const ext = LUZAPENAK[file.mimetype];
         const uniqueSuffix = Date.now() + '-' + Math.round(Math.random() * 1e9);
         cb(null, `item-${uniqueSuffix}${ext}`);
     }

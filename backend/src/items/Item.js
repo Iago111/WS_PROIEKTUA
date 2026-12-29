@@ -12,6 +12,7 @@ const itemSchema = new mongoose.Schema(
       type: String,
       required: [true, 'izena derrigorrezkoa da'],
       trim: true,
+      minlength: 2,
       maxlength: 100,
     },
     abizena: {
@@ -41,8 +42,7 @@ const itemSchema = new mongoose.Schema(
       trim: true,
     },
     jaiotzeData: {
-      type: String,
-      trim: true,
+      type: Date,
     },
     jaiotzeLekua: {
       type: String,
@@ -68,6 +68,8 @@ const itemSchema = new mongoose.Schema(
       type: String,
       required: [true, 'taldea derrigorrezkoa da'],
       trim: true,
+      minlength: 2,
+      maxlength: 100,
     },
     taldeLogo: {
       type: String,

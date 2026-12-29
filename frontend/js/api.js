@@ -46,7 +46,7 @@ async function bilatuApi() {
 
     
     try {
-      const erantzuna = await fetch(`/api/items?izena=${encodeURIComponent(jokalaria)}&denboraldia=${denboraldia}&taldea=${encodeURIComponent(taldeBilaketa.value)}`); //URL berria
+      const erantzuna = await bildumaStorage.eskatu(`/api/items?izena=${encodeURIComponent(jokalaria)}&denboraldia=${denboraldia}&taldea=${encodeURIComponent(taldeBilaketa.value)}`); //URL berria
 
       const data = await erantzuna.json();
 
@@ -127,7 +127,7 @@ async function bilatuApi() {
     taldeEmaitzak.innerHTML = "";
     console.log(taldea);
     try {
-      const erantzuna = await fetch(`/api/items?taldea=${encodeURIComponent(taldea)}`);
+      const erantzuna = await bildumaStorage.eskatu(`/api/items?taldea=${encodeURIComponent(taldea)}`);
 
       const taldeData = await erantzuna.json();
 
@@ -151,7 +151,7 @@ async function bilatuApi() {
       taldeak.forEach(talde => {
         taldeEmaitzak.insertAdjacentHTML("beforeend", `
           <div class="item-card">
-            <img src="${talde.logo}" alt="${talde.izena}">
+            <img src="${talde.logo || ""}" alt="${talde.izena}">
             <h3>${talde.izena}</h3>
           </div>
         `);
@@ -176,7 +176,7 @@ async function bilatuApi() {
     harrituEgoera.textContent = `Ausazko jokalaria bilatzen...`;
 
     try {
-      const erantzuna = await fetch(`/api/items`);
+      const erantzuna = await bildumaStorage.eskatu(`/api/items`);
 
       const data = await erantzuna.json();
       if (!data.success) {

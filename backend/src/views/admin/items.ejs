@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalogoa</title>
+    <style>table{border-collapse:collapse} td,th{border:1px solid #ccc;padding:4px 8px} img{width:40px} .errorea{color:#b00} #item-formularioa label{display:block;margin-top:6px}</style>
+</head>
+<body>
+    <h1>Katalogoa</h1>
+    <a href="/admin">Administrazioa</a>
+
+    <form id="iragazkiak">
+        <input name="izena" placeholder="Jokalariaren izena" maxlength="20">
+        <input name="taldea" placeholder="Taldea" maxlength="20">
+        <button type="submit">Bilatu</button>
+        <button type="button" id="berria-botoia">Jokalari berria</button>
+    </form>
+
+    <section id="formularioa-atala" hidden>
+        <h2 id="formularioa-titulua">Jokalari berria</h2>
+        <form id="item-formularioa" enctype="multipart/form-data">
+            <input type="hidden" name="id">
+            <label>Izena * <input name="izena" required minlength="2" maxlength="100"></label>
+            <label>Abizena <input name="abizena" maxlength="100"></label>
+            <label>Taldea * <input name="taldea" required minlength="2" maxlength="100"></label>
+            <label>Denboraldia * <input name="denboraldia" type="number" min="2000" max="2100" value="2024" required></label>
+            <label>Posizioa *
+                <select name="posizioa" required><option value="">-</option><% posizioak.forEach(p => { %><option><%= p %></option><% }) %></select>
+            </label>
+            <label>Adina <input name="adina" type="number" min="14" max="60"></label>
+            <label>Nazionalitatea <input name="nazionalitatea" maxlength="60"></label>
+            <label>Jaiotze-data <input name="jaiotzeData" type="date"></label>
+            <label>Jaiotze-lekua <input name="jaiotzeLekua" maxlength="80"></label>
+            <label>Jaiotze-herrialdea <input name="jaiotzeHerrialdea" maxlength="60"></label>
+            <label>Altuera <input name="altuera" placeholder="184 cm" maxlength="20"></label>
+            <label>Pisua <input name="pisua" placeholder="79 kg" maxlength="20"></label>
+            <label>Partidak <input name="partidak" type="number" min="0"></label>
+            <label>Golak <input name="golak" type="number" min="0"></label>
+            <label>Asistentziak <input name="asistentziak" type="number" min="0"></label>
+            <label>Minutuak <input name="minutuak" type="number" min="0"></label>
+            <label>Hamaikakoan <input name="hamaikakoa" type="number" min="0"></label>
+            <label>Tiroak <input name="tiroak" type="number" min="0"></label>
+            <label>Txartel horiak <input name="txartelHoriak" type="number" min="0"></label>
+            <label>Txartel gorriak <input name="txartelGorriak" type="number" min="0"></label>
+            <label>Paseak <input name="paseak" type="number" min="0"></label>
+            <label>Pase giltzarriak <input name="paseGiltzarriak" type="number" min="0"></label>
+            <label>Faltak <input name="faltak" type="number" min="0"></label>
+            <label><input type="checkbox" name="lesionatuta" value="true"> Lesionatuta</label>
+            <label>Irudia (JPG, PNG, WEBP edo GIF, gehienez 5 MB) <span id="irudi-oharra">*</span>
+                <input name="irudia" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+            </label>
+            <p id="formularioa-erroreak" class="errorea"></p>
+            <button type="submit">Gorde</button>
+            <button type="button" id="utzi-botoia">Utzi</button>
+        </form>
+    </section>
+
+    <p id="mezua"></p>
+    <table>
+        <thead><tr><th></th><th>Jokalaria</th><th>Taldea</th><th>Posizioa</th><th>Golak</th><th>apiId</th><th></th></tr></thead>
+        <tbody id="itemak"></tbody>
+    </table>
+
+    <script src="/public/js/admin-items.js"></script>
+</body>
+</html>

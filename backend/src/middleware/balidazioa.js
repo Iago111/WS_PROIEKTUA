@@ -5,10 +5,19 @@ const idBalidazioa = [
     param("id").isMongoId().withMessage("Id baliogabea")
 ]
 
+const BILAKETA_EREMUAK = ['izena', 'taldea', 'nazionalitatea', 'posizioa']
+const ORDENA_EREMUAK = ['izena', 'abizena', 'taldea', 'adina', 'partidak', 'minutuak', 'golak', 'asistentziak']
+
 const itemBalidazioa = [
     query("denboraldia").optional().isInt({min:2000,max:2100}),
     query("izena").optional().isString().trim().notEmpty().isLength({min:1, max:20}),
     query("taldea").optional().isString().trim().notEmpty().isLength({min:1,max:20}),
+    query("q").optional().isString().trim().isLength({max:60}),
+    query("eremua").optional().isIn(BILAKETA_EREMUAK).withMessage(`eremua: ${BILAKETA_EREMUAK.join(', ')}`),
+    query("ordena").optional().isIn(ORDENA_EREMUAK).withMessage(`ordena: ${ORDENA_EREMUAK.join(', ')}`),
+    query("dir").optional().isIn(['asc', 'desc']).withMessage("dir: asc, desc"),
+    query("limit").optional().isInt({min:1,max:500}).withMessage("limit: 1 eta 500 artean"),
+    query("page").optional().isInt({min:1,max:100000}).withMessage("page: 1 edo handiagoa"),
 ]
 
 const erroreakEgiaztatu = (req, res, next) => {
@@ -50,6 +59,26 @@ const userOrdezkatuBalidazioa = [
     body("password").optional({values:'falsy'}).isString().isLength({min:6}).withMessage("Pasahitzak gutxienez 6 karaktere")
 ]
 
+// 3. milestonea: erregistroa eta profila
+const erregistroBalidazioa = [
+    body("username").isString().trim().notEmpty().withMessage("Izena derrigorrezkoa da").isLength({max:30}).withMessage("Izena: gehienez 30 karaktere"),
+    body("lastname").isString().trim().notEmpty().withMessage("Abizena derrigorrezkoa da").isLength({max:60}).withMessage("Abizena: gehienez 60 karaktere"),
+    body("email").isString().trim().isEmail().withMessage("Email ez da baliozkoa").toLowerCase(),
+    body("password").isString().isLength({min:6}).withMessage("Pasahitzak gutxienez 6 karaktere")
+]
+
+// Hutsik utzitako eremuak ez dira aldatzen
+const profilaBalidazioa = [
+    body("name").optional({values:'falsy'}).isString().trim().isLength({max:30}).withMessage("Izena: gehienez 30 karaktere"),
+    body("lastName").optional({values:'falsy'}).isString().trim().isLength({max:60}).withMessage("Abizena: gehienez 60 karaktere"),
+    body("email").optional({values:'falsy'}).isString().trim().isEmail().withMessage("Email ez da baliozkoa").toLowerCase(),
+    body("password").optional({values:'falsy'}).isString().isLength({min:6}).withMessage("Pasahitzak gutxienez 6 karaktere")
+]
+
+const userItemBalidazioa = [
+    body("item").isMongoId().withMessage("item: id baliogabea")
+]
+
 
 // 5. milestonea: katalogoaren kudeaketa (multipart: dena testu gisa iristen da)
 const POSIZIOAK = Item.schema.path('posizioa').enumValues
@@ -62,7 +91,8 @@ const zenbakia = (eremua, min, max) => body(eremua).isInt({min, max}).withMessag
 // osoa=true: POST eta PUT (jokalari osoa); false: PATCH (bidalitako eremuak bakarrik)
 function itemDatuak(osoa) {
     const behar = (araua) => osoa ? araua.notEmpty().withMessage("Derrigorrezkoa") : araua.optional()
-    const aukerakoa = (araua) => araua.optional({values:'falsy'})
+    // formularioak hutsik bidaltzen ditu eremuak; PATCHen, aldiz, 0 eta "" benetako balioak dira
+    const aukerakoa = (araua) => osoa ? araua.optional({values:'falsy'}) : araua.optional()
     return [
         behar(testua("izena", 100)),
         behar(testua("taldea", 100)),
@@ -76,9 +106,7 @@ function itemDatuak(osoa) {
         aukerakoa(testua("jaiotzeHerrialdea", 60)),
         aukerakoa(testua("altuera", 20)),
         aukerakoa(testua("pisua", 20)),
-        osoa
-        ? body("lesionatuta").optional().isBoolean().withMessage("lesionatuta: true edo false").toBoolean()
-        : body("lesionatuta").optional({ values: 'falsy' }).isBoolean().withMessage("lesionatuta: true edo false").toBoolean(),
+        body("lesionatuta").optional().isBoolean().withMessage("lesionatuta: true edo false").toBoolean(),
         ...ESTATISTIKAK.map(e => aukerakoa(zenbakia(e, 0, 100000)))
     ]
 }
@@ -89,6 +117,7 @@ const itemAldatuBalidazioa = [...idBalidazioa, ...itemDatuak(false)]
 
 module.exports = {
     idBalidazioa, itemBalidazioa, erroreakEgiaztatu,
+    erregistroBalidazioa, profilaBalidazioa, userItemBalidazioa,
     userZerrendaBalidazioa, userSortuBalidazioa, userOrdezkatuBalidazioa,
     itemSortuBalidazioa, itemOrdezkatuBalidazioa, itemAldatuBalidazioa
 };

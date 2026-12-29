@@ -1,4 +1,5 @@
 const UserItem = require('./UserItem')
+const Item = require('../items/Item')
 
 async function itemakLortu(req,res,next){
     try{
@@ -27,6 +28,16 @@ async function itemakLortu(req,res,next){
 
 async function itemGehitu(req,res, next){
     try{    
+        const item = await Item.findById(req.body.item)
+        if(!item){
+            return res.status(404).json({
+                    success: false,
+                    error: {
+                        code: "NOT FOUND",
+                        message: "Item ez da aurkitu",
+                        details: []
+                    }})
+        }
         const ok = await UserItem.findOne({$and: [{item: req.body.item}, {user: req.session.userId}]}) 
         if(ok){
             return res.status(409).json({
