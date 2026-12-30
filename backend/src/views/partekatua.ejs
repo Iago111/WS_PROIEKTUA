@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Partekatutako bilduma</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <main>
+    <% if (!izena) { %>
+        <h1>Esteka hau ez dago erabilgarri</h1>
+        <p>Okerra da, edo jabeak desaktibatu egin du.</p>
+    <% } else { %>
+        <h1><%= izena %>: bilduma</h1>
+        <p><%= bilduma.length %> jokalari</p>
+        <% bilduma.forEach(u => { %>
+        <article class="panel">
+            <img src="<%= u.item.irudia %>" alt="" width="80">
+            <h2><%= u.item.izena %> <%= u.item.abizena %></h2>
+            <p><%= u.item.taldea %> · <%= u.item.posizioa %> · <%= u.item.golak %> gol</p>
+            <p>Balorazioa: <%= u.rating %>/5</p>
+            <% if (u.comment) { %><p><%= u.comment %></p><% } %>
+        </article>
+        <% }) %>
+    <% } %>
+    </main>
+</body>
+</html>

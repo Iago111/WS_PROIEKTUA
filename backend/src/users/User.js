@@ -32,6 +32,12 @@ const UserSchema = new mongoose.Schema({
         required: true,
         enum: ['user','admin'],
         default: 'user'
+    },
+    partekatzeId:{ // bilduma partekatzeko estekarena; ez badago, ez dago partekatuta
+        type: String,
+        unique: true,
+        sparse: true,
+        select: false
     }
 
 }, {

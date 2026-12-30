@@ -16,7 +16,37 @@ function erakutsiBilduma() {
   ordenatuSelect.addEventListener("change", aplikatuIragazkiak);
   ordenaSelect.addEventListener("change", aplikatuIragazkiak);
 
+  document.getElementById("partekatu-botoia").addEventListener("click", () => partekatzeaEguneratu("POST"));
+  document.getElementById("partekatu-kendu").addEventListener("click", () => partekatzeaEguneratu("DELETE"));
+  document.getElementById("partekatu-kopiatu").addEventListener("click", estekaKopiatu);
+  partekatzeaEguneratu();
+
   aplikatuIragazkiak();
+}
+
+async function partekatzeaEguneratu(metodoa) {
+  const mezua = document.getElementById("partekatu-mezua");
+  try {
+    const id = await bildumaStorage.partekatu(metodoa);
+    const esteka = document.getElementById("partekatu-url");
+    esteka.href = id ? `/partekatua/${id}` : "";
+    esteka.textContent = id ? esteka.href : "";
+    document.getElementById("partekatu-esteka").hidden = !id;
+    document.getElementById("partekatu-botoia").hidden = Boolean(id);
+    mezua.textContent = metodoa === "DELETE" ? "Esteka desaktibatuta" : "";
+  } catch (error) {
+    mezua.textContent = `Errorea: ${error.message}`;
+  }
+}
+
+async function estekaKopiatu() {
+  const mezua = document.getElementById("partekatu-mezua");
+  try {
+    await navigator.clipboard.writeText(document.getElementById("partekatu-url").href);
+    mezua.textContent = "Kopiatuta";
+  } catch (error) {
+    mezua.textContent = "Ezin izan da kopiatu: hautatu esteka eskuz";
+  }
 }
 
 async function aplikatuIragazkiak() {

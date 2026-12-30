@@ -115,9 +115,15 @@ const itemSortuBalidazioa = itemDatuak(true)
 const itemOrdezkatuBalidazioa = [...idBalidazioa, ...itemDatuak(true)]
 const itemAldatuBalidazioa = [...idBalidazioa, ...itemDatuak(false)]
 
+// 6. milestonea: AAren iradokizunak
+const iradokizunBalidazioa = [
+    body("izena").isString().trim().isLength({min:2, max:200}).withMessage("Izena: 2 eta 200 karaktere artean")
+]
+
 module.exports = {
     idBalidazioa, itemBalidazioa, erroreakEgiaztatu,
     erregistroBalidazioa, profilaBalidazioa, userItemBalidazioa,
     userZerrendaBalidazioa, userSortuBalidazioa, userOrdezkatuBalidazioa,
-    itemSortuBalidazioa, itemOrdezkatuBalidazioa, itemAldatuBalidazioa
+    itemSortuBalidazioa, itemOrdezkatuBalidazioa, itemAldatuBalidazioa,
+    iradokizunBalidazioa
 };

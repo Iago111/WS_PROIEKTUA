@@ -11,6 +11,8 @@ const isAuthenticated = require('./middleware/auth')
 const { isAdmin } = require('./middleware/auth')
 const adminRouter = require('./admin/bideak')
 const userApiRouter = require('./users/apiBideak')
+const partekatu = require('./partekatu/bideak')
+const iradokizunRouter = require('./iradokizunak/bideak')
 
 require('dotenv').config({ path: path.join(__dirname, '../../.env') });
 
@@ -45,11 +47,14 @@ app.use('/', userRouter)
 app.use('/', indexRouter)
 app.use('/images', imagesRouter)
 app.use('/public', express.static(path.join(__dirname, '../public'))) // admin orrien JavaScript-a
+app.use('/partekatua', partekatu.orriRouter) // saiorik gabe
 app.use('/admin', isAuthenticated, isAdmin, adminRouter)
 app.use('/api', isAuthenticated)
 app.use('/api/items', itemRouter)
 app.use('/api/bilduma', userItemRouter)
 app.use('/api/users', isAdmin, userApiRouter)
+app.use('/api/partekatu', partekatu.apiRouter)
+app.use('/api/iradokizunak', isAdmin, iradokizunRouter)
 app.use(function(req, res, next) {
   next(createError(404));
 });

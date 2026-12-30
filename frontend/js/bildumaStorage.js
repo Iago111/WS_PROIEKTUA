@@ -60,6 +60,14 @@ class bildumaStorage {
       }});
   }
 
+  // metodoa: GET (egoera), POST (esteka sortu), DELETE (desaktibatu)
+  static async partekatu(metodoa = 'GET') {
+    const erantzuna = await this.eskatu('/api/partekatu', { method: metodoa });
+    const json = await erantzuna.json();
+    if (!json.success) throw new Error(json.error.message);
+    return json.data.id;
+  }
+
   static lortuHistoriala(gakoa) {
     const historiala = localStorage.getItem(gakoa);
     if(historiala) {

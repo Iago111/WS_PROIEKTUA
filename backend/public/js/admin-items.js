@@ -9,12 +9,14 @@ const EREMUAK = ["izena", "abizena", "taldea", "denboraldia", "posizioa", "adina
   "jaiotzeData", "jaiotzeLekua", "jaiotzeHerrialdea", "altuera", "pisua", "partidak", "golak",
   "asistentziak", "minutuak", "hamaikakoa", "tiroak", "txartelHoriak", "txartelGorriak", "paseak",
   "paseGiltzarriak", "faltak"];
+const iradokiBotoia = document.getElementById("iradoki-botoia");
+const iradokiMezua = document.getElementById("iradoki-mezua");
 let itemak = [];
 
 const ihes = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-async function api(bidea, aukerak = {}) {
-  const erantzuna = await fetch(`/api/items${bidea}`, aukerak);
+async function api(bidea, aukerak = {}, oinarria = "/api/items") {
+  const erantzuna = await fetch(`${oinarria}${bidea}`, aukerak);
   if (erantzuna.status === 401) window.location.href = "/login";
   const json = await erantzuna.json();
   if (!json.success) {
@@ -66,6 +68,8 @@ function irekiFormularioa(item) {
   }
   form.elements.lesionatuta.checked = Boolean(item?.lesionatuta);
   form.elements.irudia.required = !item;
+  iradokiBotoia.hidden = Boolean(item);
+  iradokiMezua.textContent = "";
   document.getElementById("irudi-oharra").textContent = item ? "(irudi berria aukeratuz gero, PUT: dena ordezkatzen da)" : "*";
   document.getElementById("formularioa-titulua").textContent = item ? `Editatu: ${item.izena} ${item.abizena || ""}` : "Jokalari berria";
   formAtala.hidden = false;
@@ -121,6 +125,31 @@ form.addEventListener("submit", async (e) => {
     mezua.textContent = id ? "✅ Jokalaria eguneratuta" : "✅ Jokalaria sortuta";
   } catch (err) {
     formErroreak.textContent = err.message;
+  }
+});
+
+// AAren proposamenak: hutsik dauden eremuak bete, administratzaileak berrikusteko
+iradokiBotoia.addEventListener("click", async () => {
+  const izena = `${form.elements.izena.value} ${form.elements.abizena.value}`.trim();
+  iradokiBotoia.disabled = true;
+  iradokiMezua.textContent = "Galdetzen...";
+  try {
+    const { data } = await api("", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ izena })
+    }, "/api/iradokizunak");
+    Object.entries(data).forEach(([eremua, balioa]) => {
+      // izen osoa "Izena" eremuan idatzi bada, AAk izena eta abizena banatzen ditu
+      if (eremua === "izena" || !form.elements[eremua].value) form.elements[eremua].value = balioa;
+    });
+    iradokiMezua.textContent = Object.keys(data).length
+      ? "Beteta. Berrikusi datuak gorde aurretik: AAk huts egin dezake."
+      : "AAk ez du jokalari hori ezagutzen.";
+  } catch (err) {
+    iradokiMezua.textContent = err.message;
+  } finally {
+    iradokiBotoia.disabled = false;
   }
 });
 
